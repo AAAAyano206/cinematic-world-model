@@ -1,0 +1,54 @@
+[
+  {
+    "name": "loop2-0",
+    "observed": {
+      "frames": 480,
+      "seconds": 4,
+      "render_seconds": 15.17,
+      "shutter": 0.006523066638185423,
+      "light": 1.0865383677621425,
+      "mist": 1.3,
+      "minimum_frame_difference": 3.206355251736111,
+      "turns_479": [
+        22.12650517337217,
+        22.12703589378671
+      ],
+      "reverse": 0,
+      "angle_p95_deg": 0.07587985070995305,
+      "angle_max_deg": 0.16307697482468245,
+      "step_error_p95": 0.10409467002601999,
+      "spoke_rms": 31.44237176233756,
+      "spoke_min_corr": 0.9500536993025315,
+      "contact_p95": 7.263095238095237,
+      "door_min_corr": 0.9328033155716305
+    },
+    "ok": true,
+    "loss": 0.22665925201700032
+  },
+  {
+    "name": "loop2-1",
+    "observed": {
+      "frames": 480,
+      "seconds": 4,
+      "render_seconds": 20.7,
+      "shutter": 0.006695591625497072,
+      "light": 1.1213582611919255,
+      "mist": 1.3,
+      "minimum_frame_difference": 3.190595703125,
+      "turns_479": [
+        22.12677116731572,
+        22.126906474096828
+      ],
+      "reverse": 0,
+      "angle_p95_deg": 0.09220522207223684,
+      "angle_max_deg": 0.15919814173459976,
+      "step_error_p95": 0.10674358444647111,
+      "spoke_rms": 31.097392782548134,
+      "spoke_min_corr": 0.9485048235086808,
+      "contact_p95": 7.1202380952380935,
+      "door_min_corr": 0.9296331885069169
+    },
+    "ok": true,
+    "loss": 0.0770119657753705
+  }
+]
