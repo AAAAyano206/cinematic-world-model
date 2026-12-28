@@ -1,0 +1,36 @@
+[
+  {
+    "name": "source",
+    "az": -94.0,
+    "height": 2.47,
+    "fill": 0.88,
+    "actor_min": 1.0,
+    "other_min": 0.2857151242774346,
+    "at_side": [
+      1.0,
+      0.766226588756635
+    ],
+    "touch_edge_frames": 0,
+    "least_motion": 3.8116377314814813,
+    "bottom_max": 133982,
+    "pass": false
+  },
+  {
+    "name": "orbit0",
+    "az": -103.171,
+    "height": 4.269,
+    "fill": 0.88,
+    "actor_min": 1.0,
+    "other_min": 0.6289145463285502,
+    "at_side": [
+      1.0,
+      0.7807040281820937
+    ],
+    "touch_edge_frames": 0,
+    "least_motion": 3.5941319444444444,
+    "bottom_max": 108208,
+    "pass": true,
+    "parent": "source",
+    "regressions": []
+  }
+]
