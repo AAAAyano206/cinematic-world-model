@@ -33,3 +33,17 @@ python3 acquire.py "$CAPTURE" new
 python3 evolve.py "$CAPTURE" additional_views new eval
 python3 freeze.py "$CAPTURE" additional_views new eval
 ```
+
+## 再留出六个新视角
+
+[六个新增实拍对照](results/reserve.jpg) · [逐机位数据](results/reserve.json) · [复核结果](results/regression.json)。图像来源和处理许可同上。依次为实拍、八源最近方向、旧颜色固定、仅锁定旧来源与目标观察方向夹角小于等于 15° 的像素。新六张仅在评估阶段读取，按采集编号的最大空档依次选取，排除原有源帧、先前留出和首次试取帧。计分仅覆盖网格内有有效颜色的同一组像素，不声称完整轮廓或玻璃已恢复。
+
+阈值在看这六张照片前设置。选择性冻结在五张的误差与最近方向一致到四位小数，剩下一张 70.0357 → 70.0368，没有收益。全量冻结在三张改善，三张退步。00238 上全量冻结反而更好，00127 的后轮在全量冻结下错位。没有采用逐张偷看答案再挑最好看的策略。追加的事后审计 reject.py 按所有机位均无退步、且至少一个有改善的规则否决两项改写。程序没有自主生成该规则或代码，不能据此宣称已实现自主递归研究。
+
+```sh
+python3 reserve.py unseen
+python3 angle.py "$CAPTURE" new unseen eval
+python3 reject.py
+```
+
+最后一条复读随仓发布的 results/reserve.json。复现实测时先对比 eval/reserve.json。三张对照中方向接近的部件一致，并不代表玻璃内外光路和车轮三维结构正确。若没有新的面和独立内部实拍，继续增加相近角度只能填已有表面。
