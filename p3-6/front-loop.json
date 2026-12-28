@@ -1,0 +1,68 @@
+[
+  {
+    "id": "front-0",
+    "cost": 16.461506351201855,
+    "retain": true,
+    "winner": "front-0",
+    "measure": {
+      "name": "front-0",
+      "sha256": "26556bfdd681341b99d685ec590c86c08961caa16eeb8cf152e97f833684da6a",
+      "stage": 6,
+      "driver": "NVIDIA GeForce RTX 5090",
+      "torch": "2.14.1+cu130",
+      "seconds": 16.511220156913623,
+      "view": 2,
+      "gain": 1.0,
+      "exposure": 0.0042,
+      "min_corr": 0.855511339313157,
+      "mean_corr": [
+        0.9769840383678222,
+        0.955656737497009
+      ],
+      "rms": 27.062926683140287,
+      "foot_p95": 6.763095238095237,
+      "max_cond": 2.126000144488638,
+      "border_px": 232.17342761228497,
+      "reverse": 0,
+      "max_err": 0.26401169299654764,
+      "worst": 386,
+      "min_delta": 4.357358940972222,
+      "max_delta": 6.918024088541666,
+      "frames": 480,
+      "valid": true
+    }
+  },
+  {
+    "id": "front-1",
+    "cost": 0.2106769554154706,
+    "retain": true,
+    "winner": "front-1",
+    "measure": {
+      "name": "front-1",
+      "sha256": "098bbddf0deae3d2ba605aa98651c70ba177faff41c79e598f98025a93373f33",
+      "stage": 6,
+      "driver": "NVIDIA GeForce RTX 5090",
+      "torch": "2.14.1+cu130",
+      "seconds": 10.955028814030811,
+      "view": 2,
+      "gain": 1.0,
+      "exposure": 0.00168,
+      "min_corr": 0.9559621891697354,
+      "mean_corr": [
+        0.9840882290983183,
+        0.9749209341805769
+      ],
+      "rms": 38.30878641390224,
+      "foot_p95": 6.880952380952381,
+      "max_cond": 2.126000144488638,
+      "border_px": 232.17342761228497,
+      "reverse": 0,
+      "max_err": 0.07041349582725438,
+      "worst": 5,
+      "min_delta": 4.456100260416667,
+      "max_delta": 7.016723090277778,
+      "frames": 480,
+      "valid": true
+    }
+  }
+]
