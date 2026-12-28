@@ -1,0 +1,570 @@
+{
+  "tune": {
+    "search": {
+      "source": "finish",
+      "development": [
+        9652971,
+        9652972,
+        9652973
+      ],
+      "reasons": {
+        "slide": 2,
+        "vault": 1,
+        "roll-repaint": 3,
+        "precontact-change": 3,
+        "outside-peak": 3,
+        "roll-registration": 3,
+        "roll": 1,
+        "outside-total": 2,
+        "new-edges": 2
+      },
+      "config": {
+        "metal": 0.998,
+        "projection": 0.0,
+        "innovation": 0.0,
+        "skin": 0.36,
+        "near": 0.24,
+        "temporal": 0.52,
+        "stretch": 1.85,
+        "orthogonal": 1.0,
+        "detail": 0.23,
+        "contact": 0.23,
+        "lamp": 0.6,
+        "history": 0.02
+      },
+      "operators": [
+        "gain",
+        "temporal",
+        "hold-slide",
+        "roof-buffer",
+        "lambert"
+      ],
+      "enumerated": 1080,
+      "remaining": 288,
+      "frontier": 44,
+      "index": 19,
+      "objectives": [
+        0.02328974509078574,
+        1.1978206562652218,
+        1.089661362553597,
+        1.0024932899374,
+        1.0635956204379562
+      ],
+      "measured_configurations": 1
+    },
+    "guard": {
+      "tag": "tune",
+      "eligible": false,
+      "rows": [
+        {
+          "seed": 9652971,
+          "transfer_ratio": 0.6916318936353948,
+          "forgone": [
+            [
+              "roll",
+              "split",
+              15.047,
+              20.052
+            ],
+            [
+              "impact",
+              "revise",
+              4.997,
+              6.836
+            ],
+            [
+              "unsupported_peak",
+              "revise",
+              13,
+              105
+            ],
+            [
+              "unsupported_total",
+              "revise",
+              48,
+              277
+            ]
+          ],
+          "veto": [
+            "roll",
+            "roll-repaint",
+            "outside-peak",
+            "new-edges",
+            "roll-registration",
+            "structure-loss",
+            "motion-roll",
+            "motion-contact",
+            "motion-slide",
+            "motion-wheel"
+          ],
+          "admissible": false
+        },
+        {
+          "seed": 9652972,
+          "transfer_ratio": 0.6595756153819331,
+          "forgone": [
+            [
+              "roll",
+              "adapt",
+              19.9145,
+              36.324
+            ],
+            [
+              "unsupported_total",
+              "parts",
+              238,
+              383
+            ]
+          ],
+          "veto": [
+            "roll",
+            "roll-repaint",
+            "precontact-change",
+            "outside-peak",
+            "new-edges",
+            "roll-registration",
+            "structure-loss",
+            "motion-roll",
+            "motion-contact",
+            "motion-slide",
+            "motion-wheel"
+          ],
+          "admissible": false
+        },
+        {
+          "seed": 9652973,
+          "transfer_ratio": 0.6034645565030167,
+          "forgone": [
+            [
+              "roll",
+              "split",
+              30.624,
+              42.444
+            ],
+            [
+              "unsupported_total",
+              "bridge",
+              436,
+              559
+            ]
+          ],
+          "veto": [
+            "roll",
+            "roll-repaint",
+            "precontact-change",
+            "outside-peak",
+            "outside-total",
+            "new-edges",
+            "roll-registration",
+            "structure-loss",
+            "motion-roll",
+            "motion-contact",
+            "motion-slide",
+            "motion-wheel",
+            "wheel-centre"
+          ],
+          "admissible": false
+        },
+        {
+          "seed": 9653171,
+          "transfer_ratio": 0.6061148189169735,
+          "forgone": [
+            [
+              "roll",
+              "parts",
+              15.2395,
+              30.4335
+            ]
+          ],
+          "veto": [
+            "roll",
+            "vault",
+            "roll-repaint",
+            "precontact-change",
+            "new-edges",
+            "lost-underbody-detail",
+            "roll-registration",
+            "structure-loss",
+            "motion-roll",
+            "motion-contact",
+            "motion-slide",
+            "motion-wheel"
+          ],
+          "admissible": false
+        },
+        {
+          "seed": 9653172,
+          "transfer_ratio": 0.555559051219083,
+          "forgone": [
+            [
+              "roll",
+              "adapt",
+              17.2365,
+              28.1885
+            ],
+            [
+              "impact",
+              "finish",
+              5.0,
+              6.394
+            ],
+            [
+              "unsupported_peak",
+              "revise",
+              13,
+              51
+            ],
+            [
+              "unsupported_total",
+              "revise",
+              78,
+              319
+            ]
+          ],
+          "veto": [
+            "slide",
+            "roll-repaint",
+            "precontact-change",
+            "outside-peak",
+            "outside-total",
+            "roll-registration",
+            "no-landing-win",
+            "structure-loss",
+            "motion-roll",
+            "motion-contact",
+            "motion-slide",
+            "motion-wheel",
+            "wheel-centre"
+          ],
+          "admissible": false
+        },
+        {
+          "seed": 9653173,
+          "transfer_ratio": 0.6072802675059249,
+          "forgone": [
+            [
+              "roll",
+              "split",
+              8.7135,
+              21.111
+            ],
+            [
+              "impact",
+              "parts",
+              4.997,
+              6.0
+            ],
+            [
+              "unsupported_peak",
+              "parts",
+              97,
+              160
+            ],
+            [
+              "unsupported_total",
+              "parts",
+              193,
+              524
+            ]
+          ],
+          "veto": [
+            "roll",
+            "roll-repaint",
+            "precontact-change",
+            "outside-peak",
+            "outside-total",
+            "roll-registration",
+            "no-landing-win",
+            "structure-loss",
+            "motion-roll",
+            "motion-contact",
+            "motion-slide",
+            "motion-wheel"
+          ],
+          "admissible": false
+        }
+      ],
+      "visual_review_required": true
+    }
+  },
+  "refine": {
+    "search": {
+      "source": "tune",
+      "development": [
+        9652971,
+        9652972,
+        9652973
+      ],
+      "reasons": {
+        "roll": 3,
+        "roll-repaint": 3,
+        "outside-peak": 3,
+        "new-edges": 3,
+        "roll-registration": 3,
+        "precontact-change": 2,
+        "outside-total": 1
+      },
+      "config": {
+        "metal": 0.998,
+        "projection": 0.17,
+        "innovation": 0.0,
+        "skin": 0.7,
+        "near": 0.24,
+        "temporal": 0.52,
+        "stretch": 1.85,
+        "orthogonal": 1.0,
+        "detail": 0.23,
+        "contact": 0.23,
+        "lamp": 0.6,
+        "history": 0.02
+      },
+      "operators": [
+        "gain",
+        "temporal",
+        "hold-slide",
+        "roof-buffer",
+        "lambert",
+        "tangent",
+        "core",
+        "metals-only"
+      ],
+      "enumerated": 1080,
+      "remaining": 216,
+      "frontier": 54,
+      "index": 37,
+      "objectives": [
+        0.32369732930047956,
+        1.2390631090583701,
+        1.11645403445883,
+        1.0017570832982206,
+        1.0784660467465979
+      ],
+      "measured_configurations": 1
+    },
+    "guard": {
+      "tag": "refine",
+      "eligible": false,
+      "rows": [
+        {
+          "seed": 9652971,
+          "transfer_ratio": 0.6983483486056696,
+          "forgone": [
+            [
+              "impact",
+              "revise",
+              4.997,
+              7.197
+            ],
+            [
+              "slide",
+              "parts",
+              4.9065,
+              7.5
+            ],
+            [
+              "unsupported_peak",
+              "revise",
+              13,
+              112
+            ],
+            [
+              "unsupported_total",
+              "revise",
+              48,
+              300
+            ]
+          ],
+          "veto": [
+            "slide",
+            "car",
+            "roll-repaint",
+            "outside-peak",
+            "new-edges",
+            "roll-registration",
+            "structure-loss",
+            "motion-roll",
+            "motion-contact",
+            "motion-slide",
+            "motion-wheel",
+            "wheel-centre"
+          ],
+          "admissible": false
+        },
+        {
+          "seed": 9652972,
+          "transfer_ratio": 0.6540128725153324,
+          "forgone": [
+            [
+              "roll",
+              "adapt",
+              19.9145,
+              51.668
+            ],
+            [
+              "unsupported_total",
+              "parts",
+              238,
+              399
+            ]
+          ],
+          "veto": [
+            "roll",
+            "slide",
+            "roll-repaint",
+            "new-edges",
+            "roll-registration",
+            "structure-loss",
+            "motion-roll",
+            "motion-contact",
+            "motion-wheel",
+            "wheel-centre"
+          ],
+          "admissible": false
+        },
+        {
+          "seed": 9652973,
+          "transfer_ratio": 0.6153556293145196,
+          "forgone": [
+            [
+              "roll",
+              "split",
+              30.624,
+              36.138
+            ],
+            [
+              "unsupported_total",
+              "bridge",
+              436,
+              505
+            ]
+          ],
+          "veto": [
+            "roll-repaint",
+            "precontact-change",
+            "outside-peak",
+            "new-edges",
+            "roll-registration",
+            "structure-loss",
+            "motion-roll",
+            "motion-contact",
+            "motion-slide",
+            "motion-wheel",
+            "wheel-centre"
+          ],
+          "admissible": false
+        },
+        {
+          "seed": 9653171,
+          "transfer_ratio": 0.6069717686709688,
+          "forgone": [
+            [
+              "impact",
+              "bridge",
+              4.197,
+              4.997
+            ],
+            [
+              "white",
+              "revise",
+              17.281472730769224,
+              17.80733503846154
+            ]
+          ],
+          "veto": [
+            "slide",
+            "roll-repaint",
+            "lost-underbody-detail",
+            "roll-registration",
+            "no-landing-win",
+            "structure-loss",
+            "motion-roll",
+            "motion-contact",
+            "motion-slide",
+            "motion-wheel"
+          ],
+          "admissible": false
+        },
+        {
+          "seed": 9653172,
+          "transfer_ratio": 0.5620751963898173,
+          "forgone": [
+            [
+              "roll",
+              "adapt",
+              17.2365,
+              29.5355
+            ],
+            [
+              "impact",
+              "finish",
+              5.0,
+              7.0
+            ],
+            [
+              "unsupported_peak",
+              "revise",
+              13,
+              54
+            ],
+            [
+              "unsupported_total",
+              "revise",
+              78,
+              275
+            ]
+          ],
+          "veto": [
+            "impact",
+            "slide",
+            "roll-repaint",
+            "precontact-change",
+            "outside-peak",
+            "new-edges",
+            "roll-registration",
+            "no-landing-win",
+            "structure-loss",
+            "motion-roll",
+            "motion-contact",
+            "motion-slide",
+            "motion-wheel",
+            "wheel-centre"
+          ],
+          "admissible": false
+        },
+        {
+          "seed": 9653173,
+          "transfer_ratio": 0.6212065107429211,
+          "forgone": [
+            [
+              "roll",
+              "split",
+              8.7135,
+              11.6925
+            ],
+            [
+              "unsupported_total",
+              "parts",
+              193,
+              410
+            ]
+          ],
+          "veto": [
+            "slide",
+            "vault",
+            "car",
+            "roll-repaint",
+            "precontact-change",
+            "roll-registration",
+            "no-landing-win",
+            "structure-loss",
+            "motion-roll",
+            "motion-contact",
+            "motion-wheel"
+          ],
+          "admissible": false
+        }
+      ],
+      "visual_review_required": true
+    }
+  }
+}
