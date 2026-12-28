@@ -2,7 +2,7 @@
 from pathlib import Path
 import subprocess as sp,sys,json
 import numpy as np
-w=Path(sys.argv[1]);src,name,host,gpu=sys.argv[2:6]
+w=Path(sys.argv[1]).resolve();src,name,host,gpu=sys.argv[2:6]
 root=Path(__file__).resolve().parent
 def measure(label):
     j=json.loads((w/(label+'.json')).read_text())
@@ -36,8 +36,21 @@ for k in range(2):
     if last['pass']:break
     params=propose(last)
     tag=name+str(k)
-    cmd=['bash',str(w/'job'),host,gpu,'42',tag,'hold','3',*map(str,params),'4','1']
-    sp.run(cmd,check=True);sp.run(['bash',str(w/'analyze'),tag],check=True)
+    if host=='archive':
+        # Rerun decisions over measured results without hardware.
+        raw=json.loads((w/(tag+'.json')).read_text())
+        assert np.allclose(params,[raw['az'],raw['height'],raw['fill']])
+    elif host=='local':
+        import os
+        env=dict(os.environ,CUDA_VISIBLE_DEVICES=gpu)
+        clip=w/(tag+'.mp4')
+        if clip.exists():raise FileExistsError(clip)
+        sp.run([sys.executable,'-B',str(w/'render.py'),'42',tag,'hold','3',*map(str,params),'4','1'],check=True,env=env)
+        sp.run([sys.executable,'-B',str(root/'readback.py'),str(clip)],check=True)
+        sp.run(['bash',str(root/'conform.sh'),str(clip),str(w/(tag+'-slow.mp4'))],check=True)
+    else:
+        cmd=['bash',str(w/'job'),host,gpu,'42',tag,'hold','3',*map(str,params),'4','1']
+        sp.run(cmd,check=True);sp.run(['bash',str(w/'analyze'),tag],check=True)
     now=measure(tag)
     now['parent']=last['name']
     now['regressions']=[key for key in ('actor_min','other_min') if now[key]+.015<last[key]]
