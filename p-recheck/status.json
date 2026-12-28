@@ -1,0 +1,127 @@
+{
+  "total": 12,
+  "passed": 2,
+  "active": "P3",
+  "remaining": 10,
+  "phases": [
+    {
+      "phase": "P1",
+      "title": "六角静态身份",
+      "status": "passed",
+      "blocked_by": null,
+      "reasons": []
+    },
+    {
+      "phase": "P2",
+      "title": "单车侧跟",
+      "status": "passed",
+      "blocked_by": null,
+      "reasons": []
+    },
+    {
+      "phase": "P3",
+      "title": "单车操控",
+      "status": "rework",
+      "blocked_by": null,
+      "reasons": [
+        "未通过或缺证据 转向、甩尾、反打回正",
+        "尚无整阶段通过裁定"
+      ]
+    },
+    {
+      "phase": "P4",
+      "title": "双车接触",
+      "status": "blocked",
+      "blocked_by": "P3",
+      "reasons": [
+        "未通过或缺证据 身份、超车、并线、逼迫、侧碰与近失可辨、追尾反馈",
+        "尚无整阶段通过裁定"
+      ]
+    },
+    {
+      "phase": "P5",
+      "title": "车损与运动耦合",
+      "status": "blocked",
+      "blocked_by": "P3",
+      "reasons": [
+        "未通过或缺证据 分区、承力与屈服、卸载冻结、表面一致、侧碰、追尾、反事实",
+        "尚无整阶段通过裁定"
+      ]
+    },
+    {
+      "phase": "P6",
+      "title": "结构破坏",
+      "status": "blocked",
+      "blocked_by": "P3",
+      "reasons": [
+        "未通过或缺证据 承力结构、部件脱落、钣金、玻璃、旧伤继承、单镜可辨",
+        "尚无整阶段通过裁定"
+      ]
+    },
+    {
+      "phase": "P7",
+      "title": "连续碰撞与翻覆",
+      "status": "blocked",
+      "blocked_by": "P3",
+      "reasons": [
+        "未通过或缺证据 二次接触、旧伤、轮地载荷、翻滚、顶压、滑行、底盘、破坏可读",
+        "尚无整阶段通过裁定"
+      ]
+    },
+    {
+      "phase": "P8",
+      "title": "四秒联合精修",
+      "status": "blocked",
+      "blocked_by": "P3",
+      "reasons": [
+        "未通过或缺证据 实测三维与座舱、轮胎接触、材料外观与损伤、机位一致、双索金库与动作因果、主镜和独立机位、实拍观感",
+        "缺少审片或源媒体",
+        "尚无整阶段通过裁定"
+      ]
+    },
+    {
+      "phase": "P9",
+      "title": "十三秒连续动作",
+      "status": "blocked",
+      "blocked_by": "P3",
+      "reasons": [
+        "未通过或缺证据 入场至滑停、双车松索、金库与警车、独立机位",
+        "缺少审片或源媒体",
+        "尚无整阶段通过裁定"
+      ]
+    },
+    {
+      "phase": "P10",
+      "title": "六十四秒追逐",
+      "status": "blocked",
+      "blocked_by": "P3",
+      "reasons": [
+        "未通过或缺证据 剧情、动作连续、人物与车辆、声音、主镜和剪辑",
+        "缺少审片或源媒体",
+        "尚无整阶段通过裁定"
+      ]
+    },
+    {
+      "phase": "P11",
+      "title": "跨模板复验",
+      "status": "blocked",
+      "blocked_by": "P3",
+      "reasons": [
+        "未通过或缺证据 冻结工艺、日间城市、连续弯道、夜间街口",
+        "缺少审片或源媒体",
+        "尚无整阶段通过裁定"
+      ]
+    },
+    {
+      "phase": "P12",
+      "title": "五分钟叙事",
+      "status": "blocked",
+      "blocked_by": "P3",
+      "reasons": [
+        "未通过或缺证据 剧情因果、车辆和人物、跨镜车损、对白声音、完整片与慢放、禁止循环凑时长",
+        "缺少审片或源媒体",
+        "尚无整阶段通过裁定"
+      ]
+    }
+  ]
+}
