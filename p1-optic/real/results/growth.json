@@ -1,0 +1,677 @@
+[
+  {
+    "sources": [
+      "00000",
+      "00184",
+      "00391",
+      "00594"
+    ],
+    "holdout": {
+      "00806": {
+        "projected_pixels": 59658,
+        "colored_pixels": 57101,
+        "geometry_color_coverage": 0.957139025780281,
+        "source_pixels": {
+          "00000": 50599,
+          "00184": 1684,
+          "00391": 1189,
+          "00594": 3629
+        },
+        "silhouette_iou": 0.8058261609760711,
+        "silhouette_recall": 0.8060221912883652,
+        "silhouette_precision": 0.9996982801971236,
+        "reference_pixels": 73993,
+        "reference_color_coverage": 0.771559471841931,
+        "mae_rgb_255": 28.830665031821102,
+        "psnr_db": 14.645879238751313,
+        "shared_baseline_rmse": 47.233,
+        "shared_result_rmse": 47.233
+      },
+      "01013": {
+        "projected_pixels": 47985,
+        "colored_pixels": 46552,
+        "geometry_color_coverage": 0.9701365009898927,
+        "source_pixels": {
+          "00000": 95,
+          "00184": 43688,
+          "00391": 1910,
+          "00594": 859
+        },
+        "silhouette_iou": 0.8461006612654458,
+        "silhouette_recall": 0.8500035620146755,
+        "silhouette_precision": 0.9946024799416484,
+        "reference_pixels": 56148,
+        "reference_color_coverage": 0.8247488779653772,
+        "mae_rgb_255": 52.27750424692638,
+        "psnr_db": 10.67995818793478,
+        "shared_baseline_rmse": 74.566,
+        "shared_result_rmse": 74.566
+      },
+      "00291": {
+        "projected_pixels": 60060,
+        "colored_pixels": 45100,
+        "geometry_color_coverage": 0.7509157509157509,
+        "source_pixels": {
+          "00000": 3059,
+          "00184": 10721,
+          "00391": 30517,
+          "00594": 803
+        },
+        "silhouette_iou": 0.7920939376228681,
+        "silhouette_recall": 0.7966228492038047,
+        "silhouette_precision": 0.9928737928737928,
+        "reference_pixels": 74856,
+        "reference_color_coverage": 0.598709522282783,
+        "mae_rgb_255": 45.75369465455817,
+        "psnr_db": 11.209753883350334,
+        "shared_baseline_rmse": 70.154,
+        "shared_result_rmse": 70.154
+      },
+      "00529": {
+        "projected_pixels": 118818,
+        "colored_pixels": 107435,
+        "geometry_color_coverage": 0.9041980171354509,
+        "source_pixels": {
+          "00000": 8898,
+          "00184": 2533,
+          "00391": 2658,
+          "00594": 93346
+        }
+      },
+      "00765": {
+        "projected_pixels": 57614,
+        "colored_pixels": 56542,
+        "geometry_color_coverage": 0.9813934113236367,
+        "source_pixels": {
+          "00000": 3305,
+          "00184": 199,
+          "00391": 52942,
+          "00594": 96
+        },
+        "silhouette_iou": 0.8357632101234089,
+        "silhouette_recall": 0.8562975873773049,
+        "silhouette_precision": 0.9721074738778769,
+        "reference_pixels": 65406,
+        "reference_color_coverage": 0.8451518209338593,
+        "mae_rgb_255": 22.059577649939097,
+        "psnr_db": 15.914870117047268,
+        "shared_baseline_rmse": 40.813,
+        "shared_result_rmse": 40.813
+      },
+      "01000": {
+        "projected_pixels": 43284,
+        "colored_pixels": 42467,
+        "geometry_color_coverage": 0.9811246650032345,
+        "source_pixels": {
+          "00000": 345,
+          "00184": 40009,
+          "00391": 996,
+          "00594": 1117
+        },
+        "silhouette_iou": 0.8220715990453461,
+        "silhouette_recall": 0.8256659059965099,
+        "silhouette_precision": 0.9947324646520654,
+        "reference_pixels": 52147,
+        "reference_color_coverage": 0.8103821888123958,
+        "mae_rgb_255": 40.528636897860025,
+        "psnr_db": 12.182986829582843,
+        "shared_baseline_rmse": 62.718,
+        "shared_result_rmse": 62.718
+      }
+    }
+  },
+  {
+    "sources": [
+      "00000",
+      "00184",
+      "00391",
+      "00594",
+      "00689"
+    ],
+    "holdout": {
+      "00806": {
+        "projected_pixels": 59658,
+        "colored_pixels": 57194,
+        "geometry_color_coverage": 0.9586979114284756,
+        "source_pixels": {
+          "00000": 50599,
+          "00184": 1666,
+          "00391": 1189,
+          "00594": 3599,
+          "00689": 141
+        },
+        "silhouette_iou": 0.8058261609760711,
+        "silhouette_recall": 0.8060221912883652,
+        "silhouette_precision": 0.9996982801971236,
+        "reference_pixels": 73993,
+        "reference_color_coverage": 0.7728163474923303,
+        "mae_rgb_255": 29.124209409556453,
+        "psnr_db": 14.516239570946553,
+        "shared_baseline_rmse": 47.233,
+        "shared_result_rmse": 47.301
+      },
+      "01013": {
+        "projected_pixels": 47985,
+        "colored_pixels": 46738,
+        "geometry_color_coverage": 0.9740127123059289,
+        "source_pixels": {
+          "00000": 80,
+          "00184": 43688,
+          "00391": 1378,
+          "00594": 859,
+          "00689": 733
+        },
+        "silhouette_iou": 0.8461006612654458,
+        "silhouette_recall": 0.8500035620146755,
+        "silhouette_precision": 0.9946024799416484,
+        "reference_pixels": 56148,
+        "reference_color_coverage": 0.8280437415402151,
+        "mae_rgb_255": 52.57739157866059,
+        "psnr_db": 10.640118356874668,
+        "shared_baseline_rmse": 74.566,
+        "shared_result_rmse": 74.786
+      },
+      "00291": {
+        "projected_pixels": 60060,
+        "colored_pixels": 46519,
+        "geometry_color_coverage": 0.7745421245421246,
+        "source_pixels": {
+          "00000": 3017,
+          "00184": 9856,
+          "00391": 5875,
+          "00594": 263,
+          "00689": 27508
+        },
+        "silhouette_iou": 0.7920939376228681,
+        "silhouette_recall": 0.7966228492038047,
+        "silhouette_precision": 0.9928737928737928,
+        "reference_pixels": 74856,
+        "reference_color_coverage": 0.6173052260339853,
+        "mae_rgb_255": 35.776147503733036,
+        "psnr_db": 12.58137026383843,
+        "shared_baseline_rmse": 70.154,
+        "shared_result_rmse": 59.897
+      },
+      "00529": {
+        "projected_pixels": 118818,
+        "colored_pixels": 107923,
+        "geometry_color_coverage": 0.9083051389520106,
+        "source_pixels": {
+          "00000": 8842,
+          "00184": 2533,
+          "00391": 1874,
+          "00594": 93346,
+          "00689": 1328
+        }
+      },
+      "00765": {
+        "projected_pixels": 57614,
+        "colored_pixels": 56680,
+        "geometry_color_coverage": 0.98378866247787,
+        "source_pixels": {
+          "00000": 3305,
+          "00184": 173,
+          "00391": 52942,
+          "00594": 68,
+          "00689": 192
+        },
+        "silhouette_iou": 0.8357632101234089,
+        "silhouette_recall": 0.8562975873773049,
+        "silhouette_precision": 0.9721074738778769,
+        "reference_pixels": 65406,
+        "reference_color_coverage": 0.8464972632480201,
+        "mae_rgb_255": 22.261616635961904,
+        "psnr_db": 15.827403164486878,
+        "shared_baseline_rmse": 40.813,
+        "shared_result_rmse": 40.925
+      },
+      "01000": {
+        "projected_pixels": 43284,
+        "colored_pixels": 42549,
+        "geometry_color_coverage": 0.9830191294704741,
+        "source_pixels": {
+          "00000": 301,
+          "00184": 40009,
+          "00391": 218,
+          "00594": 1117,
+          "00689": 904
+        },
+        "silhouette_iou": 0.8220715990453461,
+        "silhouette_recall": 0.8256659059965099,
+        "silhouette_precision": 0.9947324646520654,
+        "reference_pixels": 52147,
+        "reference_color_coverage": 0.8119546666155292,
+        "mae_rgb_255": 40.429008919644474,
+        "psnr_db": 12.210145863518525,
+        "shared_baseline_rmse": 62.718,
+        "shared_result_rmse": 62.535
+      }
+    }
+  },
+  {
+    "sources": [
+      "00000",
+      "00184",
+      "00391",
+      "00594",
+      "00689",
+      "00903"
+    ],
+    "holdout": {
+      "00806": {
+        "projected_pixels": 59658,
+        "colored_pixels": 57750,
+        "geometry_color_coverage": 0.9680177008951021,
+        "source_pixels": {
+          "00000": 50599,
+          "00184": 641,
+          "00391": 1189,
+          "00594": 1882,
+          "00689": 21,
+          "00903": 3418
+        },
+        "silhouette_iou": 0.8058261609760711,
+        "silhouette_recall": 0.8060221912883652,
+        "silhouette_precision": 0.9996982801971236,
+        "reference_pixels": 73993,
+        "reference_color_coverage": 0.780330571810847,
+        "mae_rgb_255": 30.2211388027734,
+        "psnr_db": 14.18224455403469,
+        "shared_baseline_rmse": 47.233,
+        "shared_result_rmse": 47.807
+      },
+      "01013": {
+        "projected_pixels": 47985,
+        "colored_pixels": 46891,
+        "geometry_color_coverage": 0.9772012087110555,
+        "source_pixels": {
+          "00000": 22,
+          "00184": 43688,
+          "00391": 1337,
+          "00594": 859,
+          "00689": 732,
+          "00903": 253
+        },
+        "silhouette_iou": 0.8461006612654458,
+        "silhouette_recall": 0.8500035620146755,
+        "silhouette_precision": 0.9946024799416484,
+        "reference_pixels": 56148,
+        "reference_color_coverage": 0.830626202179953,
+        "mae_rgb_255": 52.594357962748546,
+        "psnr_db": 10.637389040607859,
+        "shared_baseline_rmse": 74.566,
+        "shared_result_rmse": 74.744
+      },
+      "00291": {
+        "projected_pixels": 60060,
+        "colored_pixels": 48151,
+        "geometry_color_coverage": 0.8017149517149517,
+        "source_pixels": {
+          "00000": 3007,
+          "00184": 9856,
+          "00391": 5874,
+          "00594": 263,
+          "00689": 27508,
+          "00903": 1643
+        },
+        "silhouette_iou": 0.7920939376228681,
+        "silhouette_recall": 0.7966228492038047,
+        "silhouette_precision": 0.9928737928737928,
+        "reference_pixels": 74856,
+        "reference_color_coverage": 0.6388666239179224,
+        "mae_rgb_255": 37.39826722149036,
+        "psnr_db": 12.341018732791307,
+        "shared_baseline_rmse": 70.154,
+        "shared_result_rmse": 59.867
+      },
+      "00529": {
+        "projected_pixels": 118818,
+        "colored_pixels": 118584,
+        "geometry_color_coverage": 0.9980306014240267,
+        "source_pixels": {
+          "00000": 531,
+          "00184": 77,
+          "00391": 132,
+          "00594": 428,
+          "00689": 351,
+          "00903": 117065
+        }
+      },
+      "00765": {
+        "projected_pixels": 57614,
+        "colored_pixels": 56718,
+        "geometry_color_coverage": 0.9844482243899052,
+        "source_pixels": {
+          "00000": 3305,
+          "00184": 58,
+          "00391": 52942,
+          "00594": 15,
+          "00689": 181,
+          "00903": 217
+        },
+        "silhouette_iou": 0.8357632101234089,
+        "silhouette_recall": 0.8562975873773049,
+        "silhouette_precision": 0.9721074738778769,
+        "reference_pixels": 65406,
+        "reference_color_coverage": 0.8467113108889093,
+        "mae_rgb_255": 22.24936800288913,
+        "psnr_db": 15.83064830725846,
+        "shared_baseline_rmse": 40.813,
+        "shared_result_rmse": 40.893
+      },
+      "01000": {
+        "projected_pixels": 43284,
+        "colored_pixels": 42751,
+        "geometry_color_coverage": 0.9876859809629425,
+        "source_pixels": {
+          "00000": 157,
+          "00184": 40009,
+          "00391": 200,
+          "00594": 1117,
+          "00689": 851,
+          "00903": 417
+        },
+        "silhouette_iou": 0.8220715990453461,
+        "silhouette_recall": 0.8256659059965099,
+        "silhouette_precision": 0.9947324646520654,
+        "reference_pixels": 52147,
+        "reference_color_coverage": 0.8155982127447409,
+        "mae_rgb_255": 40.58722657199063,
+        "psnr_db": 12.188845310761431,
+        "shared_baseline_rmse": 62.718,
+        "shared_result_rmse": 62.621
+      }
+    }
+  },
+  {
+    "sources": [
+      "00000",
+      "00184",
+      "00391",
+      "00594",
+      "00689",
+      "00903",
+      "00710"
+    ],
+    "holdout": {
+      "00806": {
+        "projected_pixels": 59658,
+        "colored_pixels": 57773,
+        "geometry_color_coverage": 0.9684032317543331,
+        "source_pixels": {
+          "00000": 50599,
+          "00184": 641,
+          "00391": 1189,
+          "00594": 1881,
+          "00689": 17,
+          "00903": 3342,
+          "00710": 104
+        },
+        "silhouette_iou": 0.8058261609760711,
+        "silhouette_recall": 0.8060221912883652,
+        "silhouette_precision": 0.9996982801971236,
+        "reference_pixels": 73993,
+        "reference_color_coverage": 0.7806414120254619,
+        "mae_rgb_255": 30.375783387001835,
+        "psnr_db": 14.127620245347753,
+        "shared_baseline_rmse": 47.233,
+        "shared_result_rmse": 48.141
+      },
+      "01013": {
+        "projected_pixels": 47985,
+        "colored_pixels": 46891,
+        "geometry_color_coverage": 0.9772012087110555,
+        "source_pixels": {
+          "00000": 20,
+          "00184": 43688,
+          "00391": 1267,
+          "00594": 859,
+          "00689": 732,
+          "00903": 246,
+          "00710": 79
+        },
+        "silhouette_iou": 0.8461006612654458,
+        "silhouette_recall": 0.8500035620146755,
+        "silhouette_precision": 0.9946024799416484,
+        "reference_pixels": 56148,
+        "reference_color_coverage": 0.830626202179953,
+        "mae_rgb_255": 52.64360249867776,
+        "psnr_db": 10.630103471788194,
+        "shared_baseline_rmse": 74.566,
+        "shared_result_rmse": 74.807
+      },
+      "00291": {
+        "projected_pixels": 60060,
+        "colored_pixels": 48165,
+        "geometry_color_coverage": 0.801948051948052,
+        "source_pixels": {
+          "00000": 3007,
+          "00184": 9851,
+          "00391": 5842,
+          "00594": 258,
+          "00689": 27508,
+          "00903": 1641,
+          "00710": 58
+        },
+        "silhouette_iou": 0.7920939376228681,
+        "silhouette_recall": 0.7966228492038047,
+        "silhouette_precision": 0.9928737928737928,
+        "reference_pixels": 74856,
+        "reference_color_coverage": 0.6390536496740409,
+        "mae_rgb_255": 37.358307028729506,
+        "psnr_db": 12.3501190496047,
+        "shared_baseline_rmse": 70.154,
+        "shared_result_rmse": 59.798
+      },
+      "00529": {
+        "projected_pixels": 118818,
+        "colored_pixels": 118584,
+        "geometry_color_coverage": 0.9980306014240267,
+        "source_pixels": {
+          "00000": 531,
+          "00184": 77,
+          "00391": 132,
+          "00594": 428,
+          "00689": 351,
+          "00903": 117065,
+          "00710": 0
+        }
+      },
+      "00765": {
+        "projected_pixels": 57614,
+        "colored_pixels": 56795,
+        "geometry_color_coverage": 0.9857847051063977,
+        "source_pixels": {
+          "00000": 3305,
+          "00184": 58,
+          "00391": 52942,
+          "00594": 14,
+          "00689": 117,
+          "00903": 197,
+          "00710": 162
+        },
+        "silhouette_iou": 0.8357632101234089,
+        "silhouette_recall": 0.8562975873773049,
+        "silhouette_precision": 0.9721074738778769,
+        "reference_pixels": 65406,
+        "reference_color_coverage": 0.8478885729137999,
+        "mae_rgb_255": 22.331842688930163,
+        "psnr_db": 15.808705220739466,
+        "shared_baseline_rmse": 40.813,
+        "shared_result_rmse": 40.908
+      },
+      "01000": {
+        "projected_pixels": 43284,
+        "colored_pixels": 42751,
+        "geometry_color_coverage": 0.9876859809629425,
+        "source_pixels": {
+          "00000": 126,
+          "00184": 40009,
+          "00391": 171,
+          "00594": 1117,
+          "00689": 851,
+          "00903": 417,
+          "00710": 60
+        },
+        "silhouette_iou": 0.8220715990453461,
+        "silhouette_recall": 0.8256659059965099,
+        "silhouette_precision": 0.9947324646520654,
+        "reference_pixels": 52147,
+        "reference_color_coverage": 0.8155982127447409,
+        "mae_rgb_255": 40.5003174155322,
+        "psnr_db": 12.215906252115431,
+        "shared_baseline_rmse": 62.718,
+        "shared_result_rmse": 62.424
+      }
+    }
+  },
+  {
+    "sources": [
+      "00000",
+      "00184",
+      "00391",
+      "00594",
+      "00689",
+      "00903",
+      "00710",
+      "01041"
+    ],
+    "holdout": {
+      "00806": {
+        "projected_pixels": 59658,
+        "colored_pixels": 58412,
+        "geometry_color_coverage": 0.979114284756445,
+        "source_pixels": {
+          "00000": 50599,
+          "00184": 593,
+          "00391": 1189,
+          "00594": 1585,
+          "00689": 17,
+          "00903": 3342,
+          "00710": 104,
+          "01041": 983
+        },
+        "silhouette_iou": 0.8058261609760711,
+        "silhouette_recall": 0.8060221912883652,
+        "silhouette_precision": 0.9996982801971236,
+        "reference_pixels": 73993,
+        "reference_color_coverage": 0.7892773640749801,
+        "mae_rgb_255": 30.81576228717545,
+        "psnr_db": 14.061228371080833,
+        "shared_baseline_rmse": 47.233,
+        "shared_result_rmse": 48.105
+      },
+      "01013": {
+        "projected_pixels": 47985,
+        "colored_pixels": 47831,
+        "geometry_color_coverage": 0.9967906637490882,
+        "source_pixels": {
+          "00000": 4,
+          "00184": 43688,
+          "00391": 1238,
+          "00594": 859,
+          "00689": 502,
+          "00903": 174,
+          "00710": 74,
+          "01041": 1292
+        },
+        "silhouette_iou": 0.8461006612654458,
+        "silhouette_recall": 0.8500035620146755,
+        "silhouette_precision": 0.9946024799416484,
+        "reference_pixels": 56148,
+        "reference_color_coverage": 0.8472608107145402,
+        "mae_rgb_255": 52.13688023767482,
+        "psnr_db": 10.7001051747183,
+        "shared_baseline_rmse": 74.566,
+        "shared_result_rmse": 74.749
+      },
+      "00291": {
+        "projected_pixels": 60060,
+        "colored_pixels": 59188,
+        "geometry_color_coverage": 0.9854811854811855,
+        "source_pixels": {
+          "00000": 26,
+          "00184": 46,
+          "00391": 2040,
+          "00594": 12,
+          "00689": 27508,
+          "00903": 47,
+          "00710": 41,
+          "01041": 29468
+        },
+        "silhouette_iou": 0.7920939376228681,
+        "silhouette_recall": 0.7966228492038047,
+        "silhouette_precision": 0.9928737928737928,
+        "reference_pixels": 74856,
+        "reference_color_coverage": 0.7854413807844395,
+        "mae_rgb_255": 34.233030019559486,
+        "psnr_db": 12.78875860702936,
+        "shared_baseline_rmse": 70.154,
+        "shared_result_rmse": 55.903
+      },
+      "00529": {
+        "projected_pixels": 118818,
+        "colored_pixels": 118644,
+        "geometry_color_coverage": 0.998535575417866,
+        "source_pixels": {
+          "00000": 522,
+          "00184": 77,
+          "00391": 129,
+          "00594": 428,
+          "00689": 231,
+          "00903": 117065,
+          "00710": 0,
+          "01041": 192
+        }
+      },
+      "00765": {
+        "projected_pixels": 57614,
+        "colored_pixels": 57202,
+        "geometry_color_coverage": 0.9928489603221439,
+        "source_pixels": {
+          "00000": 3305,
+          "00184": 50,
+          "00391": 52942,
+          "00594": 4,
+          "00689": 117,
+          "00903": 195,
+          "00710": 162,
+          "01041": 427
+        },
+        "silhouette_iou": 0.8357632101234089,
+        "silhouette_recall": 0.8562975873773049,
+        "silhouette_precision": 0.9721074738778769,
+        "reference_pixels": 65406,
+        "reference_color_coverage": 0.8512063113475828,
+        "mae_rgb_255": 22.525810971009808,
+        "psnr_db": 15.754806763868299,
+        "shared_baseline_rmse": 40.813,
+        "shared_result_rmse": 40.909
+      },
+      "01000": {
+        "projected_pixels": 43284,
+        "colored_pixels": 43108,
+        "geometry_color_coverage": 0.9959338323629979,
+        "source_pixels": {
+          "00000": 97,
+          "00184": 40009,
+          "00391": 164,
+          "00594": 1117,
+          "00689": 684,
+          "00903": 336,
+          "00710": 59,
+          "01041": 642
+        },
+        "silhouette_iou": 0.8220715990453461,
+        "silhouette_recall": 0.8256659059965099,
+        "silhouette_precision": 0.9947324646520654,
+        "reference_pixels": 52147,
+        "reference_color_coverage": 0.822425067597369,
+        "mae_rgb_255": 40.54735312176961,
+        "psnr_db": 12.218846979778998,
+        "shared_baseline_rmse": 62.718,
+        "shared_result_rmse": 62.385
+      }
+    }
+  }
+]
