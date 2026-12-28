@@ -1,0 +1,18 @@
+[
+  {
+    "tag": "open-0",
+    "az": 43.0,
+    "lens": 150,
+    "edge": 0.0,
+    "wheel": 2.2534837884613523e-10,
+    "visibility": 0.8970969730863925,
+    "copper": 302,
+    "motion": 2.725173611111111,
+    "touch": 0.747857598386643,
+    "exposed": 77,
+    "framing": true,
+    "contact": true,
+    "step": 2.2393007467592176,
+    "accept": true
+  }
+]

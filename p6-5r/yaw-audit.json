@@ -1,0 +1,50 @@
+[
+  {
+    "tag": "yaw-0",
+    "az": 95.0,
+    "lens": 161,
+    "edge": 1188.76025390625,
+    "wheel": 0.0,
+    "visibility": 0.9990140646759565,
+    "copper": 417,
+    "motion": 2.8303356481481483,
+    "touch": 5.0,
+    "exposed": 137,
+    "framing": false,
+    "contact": false,
+    "step": -3.7199999999999998,
+    "accept": false
+  },
+  {
+    "tag": "yaw-1",
+    "az": 91.28,
+    "lens": 119,
+    "edge": 794.5043334960938,
+    "wheel": 0.0,
+    "visibility": 0.9972456904263771,
+    "copper": 382,
+    "motion": 2.8569849537037038,
+    "touch": -1.0,
+    "exposed": 135,
+    "framing": false,
+    "contact": true,
+    "step": 0.0,
+    "accept": false
+  },
+  {
+    "tag": "yaw-2",
+    "az": 91.28,
+    "lens": 98,
+    "edge": 461.6611328125,
+    "wheel": 1.0,
+    "visibility": 0.9972233664380917,
+    "copper": 382,
+    "motion": 2.8569849537037038,
+    "touch": 0.0,
+    "exposed": 135,
+    "framing": false,
+    "contact": true,
+    "step": -0.62,
+    "accept": false
+  }
+]

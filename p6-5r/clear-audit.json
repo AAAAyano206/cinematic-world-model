@@ -1,0 +1,34 @@
+[
+  {
+    "tag": "clear-0",
+    "az": 63.0,
+    "lens": 173,
+    "edge": 1041.033447265625,
+    "wheel": 1.1267418942306762e-10,
+    "visibility": 0.8282831527157926,
+    "copper": 853,
+    "motion": 3.0637268518518517,
+    "touch": 0.36939196941281155,
+    "exposed": 77,
+    "framing": false,
+    "contact": false,
+    "step": -10.0,
+    "accept": false
+  },
+  {
+    "tag": "clear-1",
+    "az": 53.0,
+    "lens": 128,
+    "edge": 0.0,
+    "wheel": 2.2534837884613523e-10,
+    "visibility": 0.8675478260010376,
+    "copper": 540,
+    "motion": 2.865931712962963,
+    "touch": 0.5578142702579498,
+    "exposed": 69,
+    "framing": true,
+    "contact": true,
+    "step": -4.032129081487657,
+    "accept": true
+  }
+]

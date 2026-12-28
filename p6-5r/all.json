@@ -1,0 +1,998 @@
+[
+  {
+    "level": 128,
+    "gain": 0.98,
+    "mode": "auto",
+    "stage": 20,
+    "driver": "NVIDIA GeForce RTX 5090",
+    "torch": "2.14.1+cu130",
+    "seconds": 31.81125663081184,
+    "view": 2,
+    "az": 53.0,
+    "height": 1.73,
+    "fill": 0.9,
+    "exposure": 0.00168,
+    "name": "clear-1",
+    "frames": 480,
+    "sha256": "8bc49e0d609aa866a53a0f03580273c3f7cfe0089f993156ce2ab35a8d2924f6",
+    "min_visible": [
+      0.8675478260010376,
+      1.0
+    ],
+    "min_visible_frame": [
+      219,
+      0
+    ],
+    "copper_min_px": 527,
+    "min_motion": 2.865636574074074,
+    "max_motion": 5.680671296296296,
+    "edge_px_max": 0.0,
+    "wheel_alignment": {
+      "a0": {
+        "samples": 480,
+        "median": 0.9759498024595039,
+        "p05": 0.9325256941941837
+      },
+      "a1": {
+        "samples": 393,
+        "median": 0.966754426983514,
+        "p05": 0.9131503022236112
+      },
+      "b0": {
+        "samples": 480,
+        "median": 0.9726968577563332,
+        "p05": 0.8981232606775983
+      },
+      "b1": {
+        "samples": 480,
+        "median": 0.9574750458719687,
+        "p05": 0.8158246262529237
+      }
+    },
+    "engine": "final.py"
+  },
+  {
+    "level": 173,
+    "gain": 0.98,
+    "mode": "auto",
+    "stage": 20,
+    "driver": "NVIDIA GeForce RTX 5090",
+    "torch": "2.14.1+cu130",
+    "seconds": 17.61231373483315,
+    "view": 2,
+    "az": 63.0,
+    "height": 1.73,
+    "fill": 0.9,
+    "exposure": 0.00168,
+    "name": "clear-0",
+    "frames": 480,
+    "sha256": "0b4449c2a4c4b55d17a90e47d83f4246f54d3562e949ab2470ab488bff55a129",
+    "min_visible": [
+      0.8282831527157926,
+      1.0
+    ],
+    "min_visible_frame": [
+      218,
+      0
+    ],
+    "copper_min_px": 841,
+    "min_motion": 3.0639930555555557,
+    "max_motion": 7.530306712962963,
+    "edge_px_max": 1041.033447265625,
+    "wheel_alignment": {
+      "a0": {
+        "samples": 480,
+        "median": 0.9783839792318012,
+        "p05": 0.9363504251957653
+      },
+      "a1": {
+        "samples": 372,
+        "median": 0.9699458492351949,
+        "p05": 0.9129726867020309
+      },
+      "b0": {
+        "samples": 480,
+        "median": 0.9777153744644937,
+        "p05": 0.949395358637525
+      },
+      "b1": {
+        "samples": 480,
+        "median": 0.9653195117747286,
+        "p05": 0.8518729847173535
+      }
+    },
+    "engine": "final.py"
+  },
+  {
+    "level": 150,
+    "gain": 0.98,
+    "mode": "auto",
+    "stage": 20,
+    "driver": "NVIDIA GeForce RTX 5090",
+    "torch": "2.14.1+cu130",
+    "seconds": 17.72016664990224,
+    "view": 2,
+    "az": 43.0,
+    "height": 1.94,
+    "fill": 0.9,
+    "exposure": 0.00168,
+    "name": "open-0",
+    "frames": 480,
+    "sha256": "18a1fadebdae4980910851c9f0023ce4564f54703807d66b7d164cf8504a3442",
+    "min_visible": [
+      0.8970969730863925,
+      1.0
+    ],
+    "min_visible_frame": [
+      219,
+      0
+    ],
+    "copper_min_px": 297,
+    "min_motion": 2.72453125,
+    "max_motion": 5.841961805555556,
+    "edge_px_max": 0.0,
+    "wheel_alignment": {
+      "a0": {
+        "samples": 480,
+        "median": 0.97630664311646,
+        "p05": 0.9336049635256612
+      },
+      "a1": {
+        "samples": 413,
+        "median": 0.9633407652783655,
+        "p05": 0.9082983756717843
+      },
+      "b0": {
+        "samples": 480,
+        "median": 0.9667564010315186,
+        "p05": 0.7498303960917917
+      },
+      "b1": {
+        "samples": 377,
+        "median": 0.9492744325811858,
+        "p05": 0.6917660369162785
+      }
+    },
+    "engine": "final.py"
+  },
+  {
+    "level": 144,
+    "gain": 0.98,
+    "mode": "auto",
+    "stage": 22,
+    "driver": "NVIDIA GeForce RTX 5090",
+    "torch": "2.14.1+cu130",
+    "seconds": 15.520621777977794,
+    "view": 3,
+    "az": 88.0,
+    "height": 1.6,
+    "fill": 0.91,
+    "exposure": 0.00168,
+    "name": "field-0",
+    "frames": 480,
+    "sha256": "f268b0289c8143daf31aa7eccadc5f646549ea1a17d718c8f909ae8ce1bee1ec",
+    "min_visible": [
+      1.0,
+      0.9950760433842057
+    ],
+    "min_visible_frame": [
+      0,
+      216
+    ],
+    "copper_min_px": 360,
+    "min_motion": 2.7821180555555554,
+    "max_motion": 8.069600694444444,
+    "edge_px_max": 1001.5322265625,
+    "wheel_alignment": {
+      "a0": {
+        "samples": 360,
+        "median": 0.8932909585763988,
+        "p05": 0.8727856314635003
+      },
+      "a1": {
+        "samples": 480,
+        "median": 0.8990447252904734,
+        "p05": 0.8859745288136626
+      },
+      "b0": {
+        "samples": 480,
+        "median": 0.8824308091015547,
+        "p05": 0.8636553480386885
+      },
+      "b1": {
+        "samples": 368,
+        "median": 0.8857270828535198,
+        "p05": 0.8658767028483756
+      }
+    },
+    "screen_gap": [
+      725.0,
+      -12.0,
+      215,
+      541.0
+    ],
+    "engine": "final.py"
+  },
+  {
+    "level": 106,
+    "gain": 0.98,
+    "mode": "auto",
+    "stage": 22,
+    "driver": "NVIDIA GeForce RTX 5090",
+    "torch": "2.14.1+cu130",
+    "seconds": 28.336264642886817,
+    "view": 3,
+    "az": 90.48,
+    "height": 1.6,
+    "fill": 0.91,
+    "exposure": 0.00168,
+    "name": "field-1",
+    "frames": 480,
+    "sha256": "a7851ce00b15f623e61f15d722f767ab3db78e75c52b009dd72bfff79830b127",
+    "min_visible": [
+      1.0,
+      0.9968011516786833
+    ],
+    "min_visible_frame": [
+      0,
+      216
+    ],
+    "copper_min_px": 381,
+    "min_motion": 2.778275462962963,
+    "max_motion": 7.081527777777778,
+    "edge_px_max": 650.7807006835938,
+    "wheel_alignment": {
+      "a0": {
+        "samples": 433,
+        "median": 0.9007676082214526,
+        "p05": 0.8820550594506885
+      },
+      "a1": {
+        "samples": 480,
+        "median": 0.9027230261742548,
+        "p05": 0.8870189968472211
+      },
+      "b0": {
+        "samples": 480,
+        "median": 0.8843758285685253,
+        "p05": 0.8667412218417828
+      },
+      "b1": {
+        "samples": 465,
+        "median": 0.8936588874426254,
+        "p05": 0.8626531428046668
+      }
+    },
+    "screen_gap": [
+      726.0,
+      -6.0,
+      215,
+      556.0
+    ],
+    "engine": "final.py"
+  },
+  {
+    "level": 98,
+    "gain": 0.98,
+    "mode": "auto",
+    "stage": 22,
+    "driver": "NVIDIA GeForce RTX 5090",
+    "torch": "2.14.1+cu130",
+    "seconds": 41.14993190485984,
+    "view": 3,
+    "az": 90.48,
+    "height": 1.6,
+    "fill": 0.91,
+    "exposure": 0.00168,
+    "name": "field-2",
+    "frames": 480,
+    "sha256": "ca54834f346f0bc97a8a501fed54ff5c109e37e2ad7f65a0a6b2eae8b9e48f47",
+    "min_visible": [
+      1.0,
+      0.9967742327608256
+    ],
+    "min_visible_frame": [
+      0,
+      216
+    ],
+    "copper_min_px": 381,
+    "min_motion": 2.778275462962963,
+    "max_motion": 6.654751157407407,
+    "edge_px_max": 461.5205993652344,
+    "wheel_alignment": {
+      "a0": {
+        "samples": 480,
+        "median": 0.901382765722244,
+        "p05": 0.8842902529680527
+      },
+      "a1": {
+        "samples": 480,
+        "median": 0.9035228241071687,
+        "p05": 0.8873634534152745
+      },
+      "b0": {
+        "samples": 480,
+        "median": 0.885016393356465,
+        "p05": 0.8664031828386305
+      },
+      "b1": {
+        "samples": 480,
+        "median": 0.89545062124261,
+        "p05": 0.8791281468430415
+      }
+    },
+    "screen_gap": [
+      726.0,
+      -6.0,
+      216,
+      556.0
+    ],
+    "engine": "final.py"
+  },
+  {
+    "level": 161,
+    "gain": 0.98,
+    "mode": "auto",
+    "stage": 22,
+    "driver": "NVIDIA GeForce RTX 5090",
+    "torch": "2.14.1+cu130",
+    "seconds": 16.179973495192826,
+    "view": 3,
+    "az": 95.0,
+    "height": 1.85,
+    "fill": 0.91,
+    "exposure": 0.00168,
+    "name": "yaw-0",
+    "frames": 480,
+    "sha256": "114c796fcfd32e6f00e827510e41f2efe7ecb11dd44499992df68e2676282b3b",
+    "min_visible": [
+      1.0,
+      0.9990140646759565
+    ],
+    "min_visible_frame": [
+      0,
+      216
+    ],
+    "copper_min_px": 415,
+    "min_motion": 2.831747685185185,
+    "max_motion": 8.166012731481482,
+    "edge_px_max": 1188.76025390625,
+    "wheel_alignment": {
+      "a0": {
+        "samples": 312,
+        "median": 0.8792554531997461,
+        "p05": 0.7388272170621535
+      },
+      "a1": {
+        "samples": 480,
+        "median": 0.8850223167690351,
+        "p05": 0.8710512082188906
+      },
+      "b0": {
+        "samples": 480,
+        "median": 0.8988593312186101,
+        "p05": 0.881530607442095
+      },
+      "b1": {
+        "samples": 352,
+        "median": 0.8989530392147267,
+        "p05": 0.8798518497000132
+      }
+    },
+    "screen_gap": [
+      725.0,
+      -3.0,
+      215,
+      582.0
+    ],
+    "engine": "final.py"
+  },
+  {
+    "level": 119,
+    "gain": 0.98,
+    "mode": "auto",
+    "stage": 22,
+    "driver": "NVIDIA GeForce RTX 5090",
+    "torch": "2.14.1+cu130",
+    "seconds": 30.125105638988316,
+    "view": 3,
+    "az": 91.28,
+    "height": 1.85,
+    "fill": 0.91,
+    "exposure": 0.00168,
+    "name": "yaw-1",
+    "frames": 480,
+    "sha256": "a180f50a64bfd3b1e0114281986db7cdc93b240fe8976bd4b322f3fe138f8d64",
+    "min_visible": [
+      1.0,
+      0.9972456904263771
+    ],
+    "min_visible_frame": [
+      0,
+      216
+    ],
+    "copper_min_px": 383,
+    "min_motion": 2.85453125,
+    "max_motion": 7.320827546296297,
+    "edge_px_max": 794.5043334960938,
+    "wheel_alignment": {
+      "a0": {
+        "samples": 396,
+        "median": 0.8970096767465945,
+        "p05": 0.8792043309271533
+      },
+      "a1": {
+        "samples": 480,
+        "median": 0.8891410942061566,
+        "p05": 0.8790896724166517
+      },
+      "b0": {
+        "samples": 480,
+        "median": 0.8946174051188376,
+        "p05": 0.87501529136353
+      },
+      "b1": {
+        "samples": 410,
+        "median": 0.8874266255775087,
+        "p05": 0.869194527265671
+      }
+    },
+    "screen_gap": [
+      725.0,
+      -7.0,
+      216,
+      560.0
+    ],
+    "engine": "final.py"
+  },
+  {
+    "level": 98,
+    "gain": 0.98,
+    "mode": "auto",
+    "stage": 22,
+    "driver": "NVIDIA GeForce RTX 5090",
+    "torch": "2.14.1+cu130",
+    "seconds": 43.68794809514657,
+    "view": 3,
+    "az": 91.28,
+    "height": 1.85,
+    "fill": 0.91,
+    "exposure": 0.00168,
+    "name": "yaw-2",
+    "frames": 480,
+    "sha256": "91e1b5207914fe429dfbd17561d1ce85aa90ef0e4711901c862d3be7af1c2741",
+    "min_visible": [
+      1.0,
+      0.9972233664380917
+    ],
+    "min_visible_frame": [
+      0,
+      216
+    ],
+    "copper_min_px": 383,
+    "min_motion": 2.85453125,
+    "max_motion": 6.6956597222222225,
+    "edge_px_max": 461.6611328125,
+    "wheel_alignment": {
+      "a0": {
+        "samples": 480,
+        "median": 0.898876197360703,
+        "p05": 0.883901199582065
+      },
+      "a1": {
+        "samples": 480,
+        "median": 0.8919239596078004,
+        "p05": 0.8788795456505851
+      },
+      "b0": {
+        "samples": 480,
+        "median": 0.8962205663494174,
+        "p05": 0.8750340165154187
+      },
+      "b1": {
+        "samples": 480,
+        "median": 0.8898218378276938,
+        "p05": 0.873027452871799
+      }
+    },
+    "screen_gap": [
+      725.0,
+      -5.0,
+      215,
+      560.0
+    ],
+    "engine": "final.py"
+  },
+  {
+    "level": 4,
+    "gain": 0.98,
+    "mode": "hold",
+    "stage": 22,
+    "driver": "NVIDIA GeForce RTX 5090",
+    "torch": "2.14.1+cu130",
+    "seconds": 17.9482204108499,
+    "view": 3,
+    "az": 91.0,
+    "height": 1.51,
+    "fill": 0.94,
+    "exposure": 0.00168,
+    "name": "runoff",
+    "frames": 480,
+    "sha256": "a34f72f07cb6f4553d5c5b554778898c8b2f98b0eb090dbf80afc866f09fb614",
+    "min_visible": [
+      1.0,
+      0.9971247790741244
+    ],
+    "min_visible_frame": [
+      0,
+      216
+    ],
+    "copper_min_px": 419,
+    "min_motion": 2.820590277777778,
+    "max_motion": 7.207922453703704,
+    "edge_px_max": 0.0,
+    "wheel_alignment": {
+      "a0": {
+        "samples": 480,
+        "median": 0.8974376247019922,
+        "p05": 0.8880231239310594
+      },
+      "a1": {
+        "samples": 480,
+        "median": 0.8986346452813523,
+        "p05": 0.8861635782201545
+      },
+      "b0": {
+        "samples": 480,
+        "median": 0.9084481197148936,
+        "p05": 0.8883509622317247
+      },
+      "b1": {
+        "samples": 480,
+        "median": 0.8968739712038725,
+        "p05": 0.8845649464455918
+      }
+    },
+    "screen_gap": [
+      755.0,
+      -6.0,
+      215,
+      580.0
+    ],
+    "engine": "final.py"
+  },
+  {
+    "level": 4,
+    "gain": 0.98,
+    "mode": "close",
+    "stage": 22,
+    "driver": "NVIDIA GeForce RTX 5090",
+    "torch": "2.14.1+cu130",
+    "seconds": 15.445651531917974,
+    "view": 3,
+    "az": 91.0,
+    "height": 1.51,
+    "fill": 0.94,
+    "exposure": 0.00168,
+    "name": "under",
+    "frames": 480,
+    "sha256": "f3f88e47ac0183179f954352a31cd29894104bb04c145ba089f483d1db615bac",
+    "min_visible": [
+      1.0,
+      0.9954010857779931
+    ],
+    "min_visible_frame": [
+      0,
+      216
+    ],
+    "copper_min_px": 144,
+    "min_motion": 2.9936574074074076,
+    "max_motion": 9.671099537037037,
+    "edge_px_max": 1676.330810546875,
+    "wheel_alignment": {
+      "a1": {
+        "samples": 381,
+        "median": 0.9503486388924738,
+        "p05": 0.9446258593748457
+      },
+      "b0": {
+        "samples": 390,
+        "median": 0.9520211577549627,
+        "p05": 0.9254937548284112
+      },
+      "a0": {
+        "samples": 50,
+        "median": 0.7564619770025799,
+        "p05": 0.7179146232328656
+      },
+      "b1": {
+        "samples": 42,
+        "median": 0.8493332871293575,
+        "p05": 0.837125420102691
+      }
+    },
+    "screen_gap": [
+      1058.0,
+      -13.0,
+      215,
+      616.0
+    ],
+    "engine": "final.py"
+  },
+  {
+    "level": 4,
+    "gain": 0.98,
+    "mode": "road",
+    "stage": 22,
+    "driver": "NVIDIA GeForce RTX 5090",
+    "torch": "2.14.1+cu130",
+    "seconds": 15.69345108489506,
+    "view": 3,
+    "az": 91.0,
+    "height": 1.6,
+    "fill": 0.94,
+    "exposure": 0.00168,
+    "name": "heel",
+    "frames": 480,
+    "sha256": "f69b6e122b02f5e71191049293f6f14f2e5857ff44830f97fb9bdb61b1abd88e",
+    "min_visible": [
+      0.0,
+      0.99577931162118
+    ],
+    "min_visible_frame": [
+      93,
+      216
+    ],
+    "copper_min_px": 424,
+    "min_motion": 2.8205381944444445,
+    "max_motion": 9.294976851851851,
+    "edge_px_max": 1838.760986328125,
+    "wheel_alignment": {
+      "a0": {
+        "samples": 152,
+        "median": 0.898692197515834,
+        "p05": 0.8847389363380855
+      },
+      "a1": {
+        "samples": 293,
+        "median": 0.8932436601303125,
+        "p05": 0.8745927626714617
+      },
+      "b0": {
+        "samples": 480,
+        "median": 0.8938960039407364,
+        "p05": 0.8790228199653817
+      },
+      "b1": {
+        "samples": 170,
+        "median": 0.8967065513902273,
+        "p05": 0.8702666401579205
+      }
+    },
+    "screen_gap": [
+      755.0,
+      -13.0,
+      215,
+      580.0
+    ],
+    "engine": "final.py"
+  },
+  {
+    "level": 4,
+    "gain": 0.98,
+    "mode": "hold",
+    "stage": 20,
+    "driver": "NVIDIA GeForce RTX 5090",
+    "torch": "2.14.1+cu130",
+    "seconds": 20.228109915042296,
+    "view": 2,
+    "az": 48.0,
+    "height": 1.48,
+    "fill": 0.92,
+    "exposure": 0.00168,
+    "name": "out",
+    "frames": 480,
+    "sha256": "2002ed09f8d679f987eec0e2f4c3d71ca7af2bc7c68d17cf35360e766cb89cdb",
+    "min_visible": [
+      0.8814798592180728,
+      1.0
+    ],
+    "min_visible_frame": [
+      219,
+      0
+    ],
+    "copper_min_px": 413,
+    "min_motion": 2.758958333333333,
+    "max_motion": 5.557077546296297,
+    "edge_px_max": 0.0,
+    "wheel_alignment": {
+      "a0": {
+        "samples": 480,
+        "median": 0.9757043425965568,
+        "p05": 0.9372177304972994
+      },
+      "a1": {
+        "samples": 403,
+        "median": 0.9649325074697772,
+        "p05": 0.9117359926491742
+      },
+      "b0": {
+        "samples": 480,
+        "median": 0.9705334282667761,
+        "p05": 0.8474427212001996
+      },
+      "b1": {
+        "samples": 480,
+        "median": 0.9525276763723765,
+        "p05": 0.7344661244318768
+      }
+    },
+    "engine": "final.py"
+  },
+  {
+    "level": 4,
+    "gain": 0.98,
+    "mode": "detaildoor",
+    "stage": 20,
+    "driver": "NVIDIA GeForce RTX 5090",
+    "torch": "2.14.1+cu130",
+    "seconds": 20.283516441006213,
+    "view": 2,
+    "az": 48.0,
+    "height": 1.48,
+    "fill": 0.92,
+    "exposure": 0.00168,
+    "name": "rim",
+    "frames": 480,
+    "sha256": "cfe666a042ec26953b8e61e4079248db4988422d0e857ce3562862053ae3d50a",
+    "min_visible": [
+      0.8466026096940792,
+      1.0
+    ],
+    "min_visible_frame": [
+      219,
+      0
+    ],
+    "copper_min_px": 418,
+    "min_motion": 2.764947916666667,
+    "max_motion": 8.702673611111111,
+    "edge_px_max": 2266.231689453125,
+    "wheel_alignment": {
+      "a0": {
+        "samples": 480,
+        "median": 0.9805994052628275,
+        "p05": 0.9380282369919525
+      },
+      "a1": {
+        "samples": 409,
+        "median": 0.9700225534238954,
+        "p05": 0.9083326251895201
+      },
+      "b0": {
+        "samples": 316,
+        "median": 0.9693724547980462,
+        "p05": 0.8272531208948968
+      },
+      "b1": {
+        "samples": 191,
+        "median": 0.7818232466403955,
+        "p05": 0.7211339765090456
+      }
+    },
+    "engine": "final.py"
+  },
+  {
+    "level": 4,
+    "gain": 0.98,
+    "mode": "door",
+    "stage": 20,
+    "driver": "NVIDIA GeForce RTX 5090",
+    "torch": "2.14.1+cu130",
+    "seconds": 20.326663271989673,
+    "view": 2,
+    "az": 48.0,
+    "height": 1.48,
+    "fill": 0.92,
+    "exposure": 0.00168,
+    "name": "quarter",
+    "frames": 480,
+    "sha256": "bd741afc0af9200cbec6467214fc36dfb77348668f154929242d2c31256dbcb8",
+    "min_visible": [
+      0.8689459605079176,
+      1.0
+    ],
+    "min_visible_frame": [
+      219,
+      0
+    ],
+    "copper_min_px": 410,
+    "min_motion": 2.7533101851851853,
+    "max_motion": 7.864143518518518,
+    "edge_px_max": 1554.359130859375,
+    "wheel_alignment": {
+      "a0": {
+        "samples": 480,
+        "median": 0.9797696256631689,
+        "p05": 0.9368247567952451
+      },
+      "a1": {
+        "samples": 407,
+        "median": 0.9698098167022284,
+        "p05": 0.9094969601888606
+      },
+      "b0": {
+        "samples": 480,
+        "median": 0.9729042822102061,
+        "p05": 0.8455188211577361
+      },
+      "b1": {
+        "samples": 205,
+        "median": 0.8005078543926374,
+        "p05": 0.7234331626858117
+      }
+    },
+    "engine": "final.py"
+  },
+  {
+    "level": 4,
+    "gain": 0.98,
+    "mode": "hold",
+    "stage": 16,
+    "driver": "NVIDIA GeForce RTX 5090",
+    "torch": "2.14.1+cu130",
+    "seconds": 18.451313907979056,
+    "view": 2,
+    "az": 48.0,
+    "height": 1.48,
+    "fill": 0.92,
+    "exposure": 0.00168,
+    "name": "holdout",
+    "frames": 480,
+    "sha256": "1aacf35db400d851f3d06383b233c89d9599383baf98a39dcc0b4e496aaa7a42",
+    "min_visible": [
+      0.8875073431520037,
+      1.0
+    ],
+    "min_visible_frame": [
+      223,
+      0
+    ],
+    "copper_min_px": 784,
+    "min_motion": 3.1730324074074074,
+    "max_motion": 5.5338715277777775,
+    "edge_px_max": 0.0,
+    "wheel_alignment": {
+      "a0": {
+        "samples": 480,
+        "median": 0.9758749420565047,
+        "p05": 0.9558534618064151
+      },
+      "a1": {
+        "samples": 404,
+        "median": 0.9653358816629386,
+        "p05": 0.9372050595170829
+      },
+      "b0": {
+        "samples": 480,
+        "median": 0.9709433898895835,
+        "p05": 0.9461679634373438
+      },
+      "b1": {
+        "samples": 480,
+        "median": 0.9538958689419013,
+        "p05": 0.900914959876214
+      }
+    },
+    "engine": "final.py"
+  },
+  {
+    "level": 4,
+    "gain": 0.98,
+    "mode": "safe",
+    "stage": 20,
+    "driver": "NVIDIA GeForce RTX 5090",
+    "torch": "2.14.1+cu130",
+    "seconds": 18.56217807997018,
+    "view": 2,
+    "az": 48.0,
+    "height": 1.48,
+    "fill": 0.92,
+    "exposure": 0.00168,
+    "name": "intact",
+    "frames": 480,
+    "sha256": "f9e543114fbb61799fbc897264a6da5b3f34c56412f9c3673b722424d9f88ceb",
+    "min_visible": [
+      0.8814798592180728,
+      1.0
+    ],
+    "min_visible_frame": [
+      219,
+      0
+    ],
+    "copper_min_px": 413,
+    "min_motion": 2.761672453703704,
+    "max_motion": 5.560949074074074,
+    "edge_px_max": 0.0,
+    "wheel_alignment": {
+      "a0": {
+        "samples": 480,
+        "median": 0.9756970685898771,
+        "p05": 0.9379872553810914
+      },
+      "a1": {
+        "samples": 403,
+        "median": 0.9648687712795614,
+        "p05": 0.9132227630451083
+      },
+      "b0": {
+        "samples": 480,
+        "median": 0.970608745701117,
+        "p05": 0.84880854789368
+      },
+      "b1": {
+        "samples": 480,
+        "median": 0.9524477260310287,
+        "p05": 0.736064835803734
+      }
+    },
+    "engine": "final.py"
+  },
+  {
+    "level": 4,
+    "gain": 0.98,
+    "mode": "weld",
+    "stage": 22,
+    "driver": "NVIDIA GeForce RTX 5090",
+    "torch": "2.14.1+cu130",
+    "seconds": 18.584790972992778,
+    "view": 3,
+    "az": 91.0,
+    "height": 1.51,
+    "fill": 0.94,
+    "exposure": 0.00168,
+    "name": "mount",
+    "frames": 480,
+    "sha256": "9ce98f059ccb408d5f1aa39be3caea381eb15ce2c4cc2a4a9fc7fbcf635dc32d",
+    "min_visible": [
+      1.0,
+      0.9971306384909824
+    ],
+    "min_visible_frame": [
+      0,
+      216
+    ],
+    "copper_min_px": 419,
+    "min_motion": 2.820590277777778,
+    "max_motion": 7.209820601851852,
+    "edge_px_max": 0.0,
+    "wheel_alignment": {
+      "a0": {
+        "samples": 480,
+        "median": 0.8975628720736092,
+        "p05": 0.8878917219091096
+      },
+      "a1": {
+        "samples": 480,
+        "median": 0.899079070123267,
+        "p05": 0.8861635782201545
+      },
+      "b0": {
+        "samples": 480,
+        "median": 0.9084991644007494,
+        "p05": 0.8882425191002487
+      },
+      "b1": {
+        "samples": 480,
+        "median": 0.8970331578591468,
+        "p05": 0.8846138189018384
+      }
+    },
+    "screen_gap": [
+      755.0,
+      -6.0,
+      215,
+      580.0
+    ],
+    "engine": "final.py"
+  }
+]
