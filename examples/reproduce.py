@@ -19,7 +19,14 @@ def reproduce(output, checkpoint):
             source = Path(folder) / "input.json"
             source.write_text(json.dumps(data), encoding="utf-8")
         subprocess.run(
-            [sys.executable, "-m", "cinematic_world_model", str(source), "--out", str(output)],
+            [
+                sys.executable,
+                "-m",
+                "cinematic_world_model",
+                str(source),
+                "--out",
+                str(output),
+            ],
             check=True,
         )
 
@@ -27,6 +34,8 @@ def reproduce(output, checkpoint):
 if __name__ == "__main__":
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--out", required=True, type=Path)
-    parser.add_argument("--checkpoint", type=Path, help="published factor32.pt for CPU inference")
+    parser.add_argument(
+        "--checkpoint", type=Path, help="published factor32.pt for CPU inference"
+    )
     args = parser.parse_args()
     reproduce(args.out, args.checkpoint)
