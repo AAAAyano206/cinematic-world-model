@@ -1,0 +1,68 @@
+{
+  "00806": {
+    "region": "outline",
+    "pixels": 73993,
+    "added": 1311,
+    "new_rmse": 113.712,
+    "old_changed": 0,
+    "updated_rmse": 50.522,
+    "locked_rmse": 49.711,
+    "initial_coverage": 0.771559471841931,
+    "final_coverage": 0.7892773640749801
+  },
+  "01013": {
+    "region": "outline",
+    "pixels": 56148,
+    "added": 1264,
+    "new_rmse": 59.912,
+    "old_changed": 0,
+    "updated_rmse": 74.393,
+    "locked_rmse": 74.214,
+    "initial_coverage": 0.8247488779653772,
+    "final_coverage": 0.8472608107145402
+  },
+  "00291": {
+    "region": "outline",
+    "pixels": 74856,
+    "added": 13978,
+    "new_rmse": 66.115,
+    "old_changed": 0,
+    "updated_rmse": 58.493,
+    "locked_rmse": 69.215,
+    "initial_coverage": 0.598709522282783,
+    "final_coverage": 0.7854413807844395
+  },
+  "00529": {
+    "region": "proxy",
+    "pixels": 118818,
+    "added": 11209,
+    "new_rmse": 76.922,
+    "old_changed": 0,
+    "updated_rmse": 44.534,
+    "locked_rmse": 58.96,
+    "initial_coverage": 0.9041980171354509,
+    "final_coverage": 0.998535575417866
+  },
+  "00765": {
+    "region": "outline",
+    "pixels": 65406,
+    "added": 396,
+    "new_rmse": 96.757,
+    "old_changed": 0,
+    "updated_rmse": 41.572,
+    "locked_rmse": 41.478,
+    "initial_coverage": 0.8451518209338593,
+    "final_coverage": 0.8512063113475828
+  },
+  "01000": {
+    "region": "outline",
+    "pixels": 52147,
+    "added": 628,
+    "new_rmse": 67.278,
+    "old_changed": 0,
+    "updated_rmse": 62.459,
+    "locked_rmse": 62.787,
+    "initial_coverage": 0.8103821888123958,
+    "final_coverage": 0.822425067597369
+  }
+}

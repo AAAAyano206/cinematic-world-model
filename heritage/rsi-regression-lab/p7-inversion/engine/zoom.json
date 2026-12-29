@@ -1,0 +1,54 @@
+[
+  {
+    "name": "safeview",
+    "az": -85.0,
+    "height": 1.51,
+    "fill": 0.85,
+    "actor_min": 1.0,
+    "other_min": 0.017367635913259176,
+    "at_side": [
+      1.0,
+      0.7199411362601724
+    ],
+    "touch_edge_frames": 0,
+    "least_motion": 3.480515046296296,
+    "bottom_max": 152042,
+    "pass": false
+  },
+  {
+    "name": "zoom0",
+    "az": -97.392,
+    "height": 3.765,
+    "fill": 0.85,
+    "actor_min": 1.0,
+    "other_min": 0.4861999289434052,
+    "at_side": [
+      1.0,
+      0.7693884767678617
+    ],
+    "touch_edge_frames": 0,
+    "least_motion": 3.897204861111111,
+    "bottom_max": 115432,
+    "pass": false,
+    "parent": "safeview",
+    "regressions": []
+  },
+  {
+    "name": "zoom1",
+    "az": -104.158,
+    "height": 5.223,
+    "fill": 0.85,
+    "actor_min": 1.0,
+    "other_min": 0.7323518985195632,
+    "at_side": [
+      1.0,
+      0.7812071128620097
+    ],
+    "touch_edge_frames": 0,
+    "least_motion": 3.7035011574074073,
+    "bottom_max": 99003,
+    "pass": true,
+    "parent": "zoom0",
+    "regressions": []
+  }
+]

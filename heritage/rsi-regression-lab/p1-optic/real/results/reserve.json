@@ -1,0 +1,50 @@
+{
+  "00127": {
+    "visible": 101327,
+    "locked": 0,
+    "closest": 47.1411,
+    "fixed": 53.8712,
+    "selective": 47.1411,
+    "sha256": "7429010f0b953f38c5db09463c2843720ecc0c698179fd9b3cac684bf8ec4e96"
+  },
+  "00238": {
+    "visible": 44333,
+    "locked": 4,
+    "closest": 70.0357,
+    "fixed": 54.5163,
+    "selective": 70.0368,
+    "sha256": "988f5a702384389e23bfee36deda95791645bd37250b014acc1f3d9ce28b408b"
+  },
+  "00340": {
+    "visible": 136513,
+    "locked": 0,
+    "closest": 54.5365,
+    "fixed": 59.6416,
+    "selective": 54.5365,
+    "sha256": "aec49ebd4e34e75c1083314e3e4551b010007e5a135c096f0b50292b8e4887e1"
+  },
+  "00458": {
+    "visible": 55951,
+    "locked": 8919,
+    "closest": 72.5794,
+    "fixed": 72.094,
+    "selective": 72.5794,
+    "sha256": "0c8707c333c9ba5cdcf159452b53495fc879d76812030507eb8b3700410583d1"
+  },
+  "01127": {
+    "visible": 101934,
+    "locked": 613,
+    "closest": 55.9235,
+    "fixed": 56.0129,
+    "selective": 55.9235,
+    "sha256": "5e2a9984effdb09dc41e11c6e47d944bd7b68622dc93aec2c29bd6e35cb07f1c"
+  },
+  "01212": {
+    "visible": 47684,
+    "locked": 40139,
+    "closest": 63.2256,
+    "fixed": 62.6068,
+    "selective": 63.2256,
+    "sha256": "794136078464195f3416515037066d5d07903c16d4e4cca4a996a78b8334708e"
+  }
+}

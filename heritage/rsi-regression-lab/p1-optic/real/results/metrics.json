@@ -1,0 +1,170 @@
+{
+  "source_ids": [
+    "00000",
+    "00184",
+    "00391",
+    "00594"
+  ],
+  "holdout_ids": [
+    "00806",
+    "01013",
+    "00291",
+    "00529",
+    "00765",
+    "01000"
+  ],
+  "raw_vertices": 23808,
+  "raw_faces": 44910,
+  "vehicle_faces": 15096,
+  "ground_y_ax_bz_c": [
+    0.009252578304594606,
+    0.038727467183583206,
+    -0.5618905265666646
+  ],
+  "width": 480,
+  "holdout": {
+    "00806": {
+      "projected_pixels": 59658,
+      "colored_pixels": 57101,
+      "geometry_color_coverage": 0.957139025780281,
+      "source_pixels": {
+        "00000": 50599,
+        "00184": 1684,
+        "00391": 1189,
+        "00594": 3629
+      },
+      "silhouette_iou": 0.8058261609760711,
+      "silhouette_recall": 0.8060221912883652,
+      "silhouette_precision": 0.9996982801971236,
+      "reference_pixels": 73993,
+      "reference_color_coverage": 0.771559471841931,
+      "mae_rgb_255": 28.830665031821102,
+      "psnr_db": 14.645879238751313,
+      "silhouette_iou_if_world_x_shifted_25cm": 0.6920228094916917,
+      "camera_angles_about_vehicle_center_deg": {
+        "00000": 4.818106790375968,
+        "00184": 149.1839780717186,
+        "00391": 34.19769358920732,
+        "00594": 144.2646948453476
+      }
+    },
+    "01013": {
+      "projected_pixels": 47985,
+      "colored_pixels": 46552,
+      "geometry_color_coverage": 0.9701365009898927,
+      "source_pixels": {
+        "00000": 95,
+        "00184": 43688,
+        "00391": 1910,
+        "00594": 859
+      },
+      "silhouette_iou": 0.8461006612654458,
+      "silhouette_recall": 0.8500035620146755,
+      "silhouette_precision": 0.9946024799416484,
+      "reference_pixels": 56148,
+      "reference_color_coverage": 0.8247488779653772,
+      "mae_rgb_255": 52.27750424692638,
+      "psnr_db": 10.67995818793478,
+      "silhouette_iou_if_world_x_shifted_25cm": 0.7442413099285368,
+      "camera_angles_about_vehicle_center_deg": {
+        "00000": 159.01621610801206,
+        "00184": 10.295002074703127,
+        "00391": 151.63690585063438,
+        "00594": 15.491741108708014
+      }
+    },
+    "00291": {
+      "projected_pixels": 60060,
+      "colored_pixels": 45100,
+      "geometry_color_coverage": 0.7509157509157509,
+      "source_pixels": {
+        "00000": 3059,
+        "00184": 10721,
+        "00391": 30517,
+        "00594": 803
+      },
+      "silhouette_iou": 0.7920939376228681,
+      "silhouette_recall": 0.7966228492038047,
+      "silhouette_precision": 0.9928737928737928,
+      "reference_pixels": 74856,
+      "reference_color_coverage": 0.598709522282783,
+      "mae_rgb_255": 45.75369465455817,
+      "psnr_db": 11.209753883350334,
+      "silhouette_iou_if_world_x_shifted_25cm": 0.7276391507093958,
+      "camera_angles_about_vehicle_center_deg": {
+        "00000": 133.51740720163045,
+        "00184": 63.053909365192546,
+        "00391": 102.96903622364472,
+        "00594": 68.27887394409252
+      }
+    },
+    "00529": {
+      "projected_pixels": 118818,
+      "colored_pixels": 107435,
+      "geometry_color_coverage": 0.9041980171354509,
+      "source_pixels": {
+        "00000": 8898,
+        "00184": 2533,
+        "00391": 2658,
+        "00594": 93346
+      },
+      "camera_angles_about_vehicle_center_deg": {
+        "00000": 80.73435555788761,
+        "00184": 75.73373582448573,
+        "00391": 111.4902091778233,
+        "00594": 70.22397803806382
+      }
+    },
+    "00765": {
+      "projected_pixels": 57614,
+      "colored_pixels": 56542,
+      "geometry_color_coverage": 0.9813934113236367,
+      "source_pixels": {
+        "00000": 3305,
+        "00184": 199,
+        "00391": 52942,
+        "00594": 96
+      },
+      "silhouette_iou": 0.8357632101234089,
+      "silhouette_recall": 0.8562975873773049,
+      "silhouette_precision": 0.9721074738778769,
+      "reference_pixels": 65406,
+      "reference_color_coverage": 0.8451518209338593,
+      "mae_rgb_255": 22.059577649939097,
+      "psnr_db": 15.914870117047268,
+      "silhouette_iou_if_world_x_shifted_25cm": 0.7530808336216763,
+      "camera_angles_about_vehicle_center_deg": {
+        "00000": 27.845979137335238,
+        "00184": 160.62509213934504,
+        "00391": 4.079918179278334,
+        "00594": 160.84753576901684
+      }
+    },
+    "01000": {
+      "projected_pixels": 43284,
+      "colored_pixels": 42467,
+      "geometry_color_coverage": 0.9811246650032345,
+      "source_pixels": {
+        "00000": 345,
+        "00184": 40009,
+        "00391": 996,
+        "00594": 1117
+      },
+      "silhouette_iou": 0.8220715990453461,
+      "silhouette_recall": 0.8256659059965099,
+      "silhouette_precision": 0.9947324646520654,
+      "reference_pixels": 52147,
+      "reference_color_coverage": 0.8103821888123958,
+      "mae_rgb_255": 40.528636897860025,
+      "psnr_db": 12.182986829582843,
+      "silhouette_iou_if_world_x_shifted_25cm": 0.7391751203821777,
+      "camera_angles_about_vehicle_center_deg": {
+        "00000": 152.83267131916412,
+        "00184": 2.007516797187719,
+        "00391": 158.04860131792412,
+        "00594": 5.904598380527803
+      }
+    }
+  },
+  "seconds": 4.06
+}

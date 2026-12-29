@@ -1,0 +1,41 @@
+[
+  {
+    "tag": "climb-0",
+    "angle": 129.0,
+    "event_frame": 214,
+    "edge": -39.0,
+    "min_edge": -40.0,
+    "color": 1234,
+    "delta": 3.4665104166666665,
+    "support": 0.9687413596514054,
+    "error": -34.0,
+    "guard": true,
+    "accept": false
+  },
+  {
+    "tag": "climb-1",
+    "angle": 143.78,
+    "event_frame": 214,
+    "edge": -10.0,
+    "min_edge": -11.0,
+    "color": 1245,
+    "delta": 3.35640625,
+    "support": 0.9933499565872393,
+    "error": -5.0,
+    "guard": true,
+    "accept": false
+  },
+  {
+    "tag": "climb-2",
+    "angle": 146.33,
+    "event_frame": 214,
+    "edge": -5.0,
+    "min_edge": -6.0,
+    "color": 1279,
+    "delta": 3.235190972222222,
+    "support": 0.9964917175620649,
+    "error": 0.0,
+    "guard": true,
+    "accept": true
+  }
+]

@@ -1,0 +1,18 @@
+[
+  {
+    "tag": "newfield-0",
+    "az": 90.48,
+    "lens": 140,
+    "edge": 0.0,
+    "wheel": 0.998765230178833,
+    "visibility": 0.9967732785134898,
+    "copper": 349,
+    "motion": 2.7876273148148147,
+    "touch": -2.0,
+    "exposed": 128,
+    "framing": true,
+    "contact": true,
+    "step": 0.62,
+    "accept": true
+  }
+]

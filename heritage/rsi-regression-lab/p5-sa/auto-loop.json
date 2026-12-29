@@ -1,0 +1,28 @@
+[
+  {
+    "tag": "auto-0",
+    "angle": 155.0,
+    "event_frame": 214,
+    "edge": 13.0,
+    "min_edge": 12.0,
+    "color": 1345,
+    "delta": 3.12390625,
+    "support": 1.0,
+    "error": 18.0,
+    "guard": true,
+    "accept": false
+  },
+  {
+    "tag": "auto-1",
+    "angle": 147.17,
+    "event_frame": 214,
+    "edge": -3.0,
+    "min_edge": -5.0,
+    "color": 1302,
+    "delta": 3.3180729166666665,
+    "support": 0.9974503548139843,
+    "error": 2.0,
+    "guard": true,
+    "accept": true
+  }
+]

@@ -1,0 +1,18 @@
+[
+  {
+    "tag": "newyaw-0",
+    "az": 91.28,
+    "lens": 140,
+    "edge": 0.0,
+    "wheel": 0.9981096386909485,
+    "visibility": 0.9972479469133669,
+    "copper": 373,
+    "motion": 2.836730324074074,
+    "touch": -1.0,
+    "exposed": 129,
+    "framing": true,
+    "contact": true,
+    "step": 0.0,
+    "accept": true
+  }
+]

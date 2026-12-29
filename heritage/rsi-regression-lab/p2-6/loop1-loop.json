@@ -1,0 +1,80 @@
+[
+  {
+    "name": "loop1-0",
+    "observed": {
+      "frames": 480,
+      "seconds": 4,
+      "render_seconds": 15.4,
+      "shutter": 0.005814146646729796,
+      "light": 1.0605768574334997,
+      "mist": 0.8,
+      "minimum_frame_difference": 3.3301410590277776,
+      "turns_479": [
+        22.126938873686157,
+        22.12671456787935
+      ],
+      "reverse": 0,
+      "angle_p95_deg": 0.07687444615828819,
+      "angle_max_deg": 0.14114099280919756,
+      "step_error_p95": 0.09462146373396293,
+      "spoke_rms": 32.94159999970169,
+      "spoke_min_corr": 0.9550229233019428,
+      "contact_p95": 6.977380952380951,
+      "door_min_corr": 0.9335560505791521
+    },
+    "ok": true,
+    "loss": 0.6165210115084636
+  },
+  {
+    "name": "loop1-1",
+    "observed": {
+      "frames": 480,
+      "seconds": 4,
+      "render_seconds": 21.28,
+      "shutter": 0.006344203446648356,
+      "light": 1.0881122698659385,
+      "mist": 0.8,
+      "minimum_frame_difference": 3.240708550347222,
+      "turns_479": [
+        22.126865277273726,
+        22.126945425125044
+      ],
+      "reverse": 0,
+      "angle_p95_deg": 0.07468001671327766,
+      "angle_max_deg": 0.1387663006172221,
+      "step_error_p95": 0.1028339035034321,
+      "spoke_rms": 31.793349571306926,
+      "spoke_min_corr": 0.9496285681335782,
+      "contact_p95": 7.167857142857142,
+      "door_min_corr": 0.9306322364773792
+    },
+    "ok": true,
+    "loss": 0.2709821223743156
+  },
+  {
+    "name": "loop1-2",
+    "observed": {
+      "frames": 480,
+      "seconds": 4,
+      "render_seconds": 26.95,
+      "shutter": 0.0065607878796151466,
+      "light": 1.103367663070931,
+      "mist": 0.8,
+      "minimum_frame_difference": 3.228043619791667,
+      "turns_479": [
+        22.126834546256486,
+        22.12694144047364
+      ],
+      "reverse": 0,
+      "angle_p95_deg": 0.07880158905748676,
+      "angle_max_deg": 0.1543595826366015,
+      "step_error_p95": 0.09885838987453661,
+      "spoke_rms": 31.366441958740232,
+      "spoke_min_corr": 0.9502872727570544,
+      "contact_p95": 7.1202380952380935,
+      "door_min_corr": 0.9297954901291331
+    },
+    "ok": true,
+    "loss": 0.147520292267719
+  }
+]

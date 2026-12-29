@@ -1,0 +1,50 @@
+[
+  {
+    "tag": "field-0",
+    "az": 88.0,
+    "lens": 144,
+    "edge": 1001.5322265625,
+    "wheel": 0.0,
+    "visibility": 0.9950760433842057,
+    "copper": 362,
+    "motion": 2.784392361111111,
+    "touch": -5.0,
+    "exposed": 133,
+    "framing": false,
+    "contact": false,
+    "step": 2.48,
+    "accept": false
+  },
+  {
+    "tag": "field-1",
+    "az": 90.48,
+    "lens": 106,
+    "edge": 650.7807006835938,
+    "wheel": 0.0,
+    "visibility": 0.9968011516786833,
+    "copper": 382,
+    "motion": 2.7794328703703703,
+    "touch": -1.0,
+    "exposed": 134,
+    "framing": false,
+    "contact": true,
+    "step": 0.0,
+    "accept": false
+  },
+  {
+    "tag": "field-2",
+    "az": 90.48,
+    "lens": 98,
+    "edge": 461.5205993652344,
+    "wheel": 1.0,
+    "visibility": 0.9967742327608256,
+    "copper": 382,
+    "motion": 2.7794328703703703,
+    "touch": -1.0,
+    "exposed": 134,
+    "framing": false,
+    "contact": true,
+    "step": 0.0,
+    "accept": false
+  }
+]

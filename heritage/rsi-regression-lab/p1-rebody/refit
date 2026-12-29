@@ -1,0 +1,15 @@
+set -eu
+w=.runtime/p1reset;r=research/2026-12-28-rebody
+cp "$r"/code/*.py $w/build/
+seed=step8
+for n in 1 2 3;do
+ cand=fit$n
+ python3 $r/code/fit.py $w $seed $w/$cand
+ cp $w/$cand/learned.py $w/build/
+ bash $w/send orbit.py wells.py forecourt.py learned.py 2>$w/send$n.log
+ bash $w/launch "$cand" camry 10 1280 32 q b0480,481,482,483,484,485 b5486,487,488,489
+ bash $w/fetch "$cand" b
+ test -e $w/$cand/0489.jpg || exit 1
+ seed=$cand
+done
+python3 $r/code/fit.py $w $seed $w/score-only
