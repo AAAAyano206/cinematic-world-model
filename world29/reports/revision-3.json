@@ -1,0 +1,147 @@
+[
+  {
+    "generation": 1,
+    "priority": "off_load_sequences",
+    "measured": {
+      "a_m": 0.017976943403482437,
+      "b_m": 0.002711349865421653,
+      "roll_deg": 1.6204068660736084,
+      "curb_roll_deg": 3.220562219619751,
+      "end_deg": 10.434164047241211,
+      "wrong_end": 2,
+      "true_inverted": 26,
+      "pred_inverted": 26,
+      "false_no_curb": 0,
+      "memory_mm": 0.1855589896440506,
+      "roof_peak_mm": 2.1722805500030518,
+      "door_after_1_6_mm": 0.0,
+      "off_load_sequences": 2,
+      "early_roof": 0,
+      "no_roof_crush": 0,
+      "onset_mae": [
+        0.0,
+        0.0,
+        1.5625
+      ],
+      "missing": [
+        0,
+        0,
+        0
+      ],
+      "spurious": [
+        0,
+        0,
+        0
+      ],
+      "event_f1": [
+        1.0,
+        0.9820971867007673,
+        0.9721979367022207
+      ],
+      "precursor_m": 0.0
+    },
+    "regress": [
+      "a_m",
+      "roll_deg",
+      "end_deg",
+      "memory_mm"
+    ],
+    "accepted": false
+  },
+  {
+    "generation": 2,
+    "priority": "off_load_sequences",
+    "measured": {
+      "a_m": 0.017333446070551872,
+      "b_m": 0.0027081009466201067,
+      "roll_deg": 1.6248347759246826,
+      "curb_roll_deg": 3.2308783531188965,
+      "end_deg": 10.303009033203125,
+      "wrong_end": 3,
+      "true_inverted": 26,
+      "pred_inverted": 27,
+      "false_no_curb": 0,
+      "memory_mm": 0.21021674573421478,
+      "roof_peak_mm": 1.522593379020691,
+      "door_after_1_6_mm": 0.0,
+      "off_load_sequences": 1,
+      "early_roof": 0,
+      "no_roof_crush": 0,
+      "onset_mae": [
+        0.0,
+        0.0,
+        1.5625
+      ],
+      "missing": [
+        0,
+        0,
+        0
+      ],
+      "spurious": [
+        0,
+        0,
+        0
+      ],
+      "event_f1": [
+        1.0,
+        0.9820971867007673,
+        0.971993698582181
+      ],
+      "precursor_m": 0.0
+    },
+    "regress": [
+      "a_m",
+      "roll_deg",
+      "end_deg",
+      "memory_mm"
+    ],
+    "accepted": false
+  },
+  {
+    "generation": 3,
+    "priority": "wrong_end",
+    "measured": {
+      "a_m": 0.01670568250119686,
+      "b_m": 0.0025101006031036377,
+      "roll_deg": 1.5870100259780884,
+      "curb_roll_deg": 3.155060291290283,
+      "end_deg": 9.939687728881836,
+      "wrong_end": 3,
+      "true_inverted": 26,
+      "pred_inverted": 27,
+      "false_no_curb": 0,
+      "memory_mm": 0.16027164459228516,
+      "roof_peak_mm": 1.5908558368682861,
+      "door_after_1_6_mm": 0.0,
+      "off_load_sequences": 6,
+      "early_roof": 0,
+      "no_roof_crush": 0,
+      "onset_mae": [
+        0.0,
+        0.0,
+        0.625
+      ],
+      "missing": [
+        0,
+        0,
+        0
+      ],
+      "spurious": [
+        0,
+        0,
+        0
+      ],
+      "event_f1": [
+        1.0,
+        0.9820971867007673,
+        0.9783459431254892
+      ],
+      "precursor_m": 0.0
+    },
+    "regress": [
+      "a_m",
+      "memory_mm"
+    ],
+    "accepted": false
+  }
+]
