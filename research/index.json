@@ -63,6 +63,13 @@
       "limitation": "投影区响应与结构变形分开评判。",
       "evidence": "https://github.com/AAAAyano206/epic-scene-replication/tree/main/research/2026-12-29-coupled/review/driven-local.json",
       "release": false
+    },
+    "coupled_pressure": {
+      "report": "https://github.com/AAAAyano206/epic-scene-replication/tree/main/research/2026-12-29-coupled",
+      "experiment": "同时输入四个轮心和顶框，锁定噪声与速度写入时段",
+      "limitation": "验证写入与最终可见作用分开。",
+      "evidence": "https://github.com/AAAAyano206/epic-scene-replication/tree/main/research/2026-12-29-coupled/review/pressure-local.json",
+      "release": false
     }
   }
 ]

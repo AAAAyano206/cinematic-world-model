@@ -17,3 +17,5 @@
 [四秒轮端与顶载 · Field](https://github.com/AAAAyano206/epic-scene-replication/tree/main/research/2026-12-29-coupled)　84 条局部条件正时和错时，解码区域对照。正时投影顶框变化 1.35，错时 1.40，无法确认结构压溃。 [配套证据](https://github.com/AAAAyano206/epic-scene-replication/tree/main/research/2026-12-29-coupled/review/fuse-local.json)。P1 退回，跨模板待验证。
 
 [四秒轮端与顶载 · Load](https://github.com/AAAAyano206/epic-scene-replication/tree/main/research/2026-12-29-coupled)　低机位空操作与末步单因素对照，223 行被写入。投影区响应与结构变形分开评判。 [配套证据](https://github.com/AAAAyano206/epic-scene-replication/tree/main/research/2026-12-29-coupled/review/driven-local.json)。P1 退回，跨模板待验证。
+
+[四秒轮端与顶载 · Pressure](https://github.com/AAAAyano206/epic-scene-replication/tree/main/research/2026-12-29-coupled)　同时输入四个轮心和顶框，锁定噪声与速度写入时段。验证写入与最终可见作用分开。 [配套证据](https://github.com/AAAAyano206/epic-scene-replication/tree/main/research/2026-12-29-coupled/review/pressure-local.json)。P1 退回，跨模板待验证。

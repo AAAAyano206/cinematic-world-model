@@ -1,0 +1,996 @@
+{
+ "reference": "passive",
+ "physical_windows_for": "pressure",
+ "grid": [
+  42,
+  24
+ ],
+ "radius_cells": 1.8,
+ "summary": {
+  "early": {
+   "frames": 35,
+   "pressure": {
+    "whole": 1.89801,
+    "out": 1.89801
+   }
+  },
+  "wheel": {
+   "frames": 12,
+   "pressure": {
+    "whole": 1.92713,
+    "out": 1.8713,
+    "projected": 3.38031
+   }
+  },
+  "roof": {
+   "frames": 21,
+   "pressure": {
+    "whole": 1.7421,
+    "out": 1.75795,
+    "projected": 1.33979
+   }
+  }
+ },
+ "records": [
+  {
+   "frame": 0,
+   "kind": "early",
+   "cells": 0,
+   "pressure": {
+    "whole": 1.8108300910424933,
+    "out": 1.8108300910424933,
+    "projected": null
+   }
+  },
+  {
+   "frame": 1,
+   "kind": "early",
+   "cells": 0,
+   "pressure": {
+    "whole": 1.9024929470486112,
+    "out": 1.9024929470486112,
+    "projected": null
+   }
+  },
+  {
+   "frame": 2,
+   "kind": "early",
+   "cells": 0,
+   "pressure": {
+    "whole": 1.8436004800140542,
+    "out": 1.8436004800140542,
+    "projected": null
+   }
+  },
+  {
+   "frame": 3,
+   "kind": "early",
+   "cells": 0,
+   "pressure": {
+    "whole": 1.8439938176876651,
+    "out": 1.8439938176876651,
+    "projected": null
+   }
+  },
+  {
+   "frame": 4,
+   "kind": "early",
+   "cells": 0,
+   "pressure": {
+    "whole": 1.8586906957878635,
+    "out": 1.8586906957878635,
+    "projected": null
+   }
+  },
+  {
+   "frame": 5,
+   "kind": "early",
+   "cells": 0,
+   "pressure": {
+    "whole": 1.9095181258267195,
+    "out": 1.9095181258267195,
+    "projected": null
+   }
+  },
+  {
+   "frame": 6,
+   "kind": "early",
+   "cells": 0,
+   "pressure": {
+    "whole": 1.9096363208912037,
+    "out": 1.9096363208912037,
+    "projected": null
+   }
+  },
+  {
+   "frame": 7,
+   "kind": "early",
+   "cells": 0,
+   "pressure": {
+    "whole": 1.9003709258225858,
+    "out": 1.9003709258225858,
+    "projected": null
+   }
+  },
+  {
+   "frame": 8,
+   "kind": "early",
+   "cells": 0,
+   "pressure": {
+    "whole": 1.9751396381035051,
+    "out": 1.9751396381035051,
+    "projected": null
+   }
+  },
+  {
+   "frame": 9,
+   "kind": "early",
+   "cells": 0,
+   "pressure": {
+    "whole": 1.8979963676008595,
+    "out": 1.8979963676008595,
+    "projected": null
+   }
+  },
+  {
+   "frame": 10,
+   "kind": "early",
+   "cells": 0,
+   "pressure": {
+    "whole": 1.881162613157242,
+    "out": 1.881162613157242,
+    "projected": null
+   }
+  },
+  {
+   "frame": 11,
+   "kind": "early",
+   "cells": 0,
+   "pressure": {
+    "whole": 1.8524299096808865,
+    "out": 1.8524299096808865,
+    "projected": null
+   }
+  },
+  {
+   "frame": 12,
+   "kind": "early",
+   "cells": 0,
+   "pressure": {
+    "whole": 1.9904626916956016,
+    "out": 1.9904626916956016,
+    "projected": null
+   }
+  },
+  {
+   "frame": 13,
+   "kind": "early",
+   "cells": 0,
+   "pressure": {
+    "whole": 1.9018096116484788,
+    "out": 1.9018096116484788,
+    "projected": null
+   }
+  },
+  {
+   "frame": 14,
+   "kind": "early",
+   "cells": 0,
+   "pressure": {
+    "whole": 1.8972006500082672,
+    "out": 1.8972006500082672,
+    "projected": null
+   }
+  },
+  {
+   "frame": 15,
+   "kind": "early",
+   "cells": 0,
+   "pressure": {
+    "whole": 1.8810076032366072,
+    "out": 1.8810076032366072,
+    "projected": null
+   }
+  },
+  {
+   "frame": 16,
+   "kind": "early",
+   "cells": 0,
+   "pressure": {
+    "whole": 1.9885108584449405,
+    "out": 1.9885108584449405,
+    "projected": null
+   }
+  },
+  {
+   "frame": 17,
+   "kind": "early",
+   "cells": 0,
+   "pressure": {
+    "whole": 1.8701801602802581,
+    "out": 1.8701801602802581,
+    "projected": null
+   }
+  },
+  {
+   "frame": 18,
+   "kind": "early",
+   "cells": 0,
+   "pressure": {
+    "whole": 1.852171236875827,
+    "out": 1.852171236875827,
+    "projected": null
+   }
+  },
+  {
+   "frame": 19,
+   "kind": "early",
+   "cells": 0,
+   "pressure": {
+    "whole": 1.8521253797743056,
+    "out": 1.8521253797743056,
+    "projected": null
+   }
+  },
+  {
+   "frame": 20,
+   "kind": "early",
+   "cells": 0,
+   "pressure": {
+    "whole": 1.9975330817005625,
+    "out": 1.9975330817005625,
+    "projected": null
+   }
+  },
+  {
+   "frame": 21,
+   "kind": "early",
+   "cells": 0,
+   "pressure": {
+    "whole": 1.8952646406870042,
+    "out": 1.8952646406870042,
+    "projected": null
+   }
+  },
+  {
+   "frame": 22,
+   "kind": "early",
+   "cells": 0,
+   "pressure": {
+    "whole": 1.88864345651455,
+    "out": 1.88864345651455,
+    "projected": null
+   }
+  },
+  {
+   "frame": 23,
+   "kind": "early",
+   "cells": 0,
+   "pressure": {
+    "whole": 1.8642610418733465,
+    "out": 1.8642610418733465,
+    "projected": null
+   }
+  },
+  {
+   "frame": 24,
+   "kind": "early",
+   "cells": 0,
+   "pressure": {
+    "whole": 1.9609278118799602,
+    "out": 1.9609278118799602,
+    "projected": null
+   }
+  },
+  {
+   "frame": 25,
+   "kind": "early",
+   "cells": 0,
+   "pressure": {
+    "whole": 1.8633106372974537,
+    "out": 1.8633106372974537,
+    "projected": null
+   }
+  },
+  {
+   "frame": 26,
+   "kind": "early",
+   "cells": 0,
+   "pressure": {
+    "whole": 1.869748070126488,
+    "out": 1.869748070126488,
+    "projected": null
+   }
+  },
+  {
+   "frame": 27,
+   "kind": "early",
+   "cells": 0,
+   "pressure": {
+    "whole": 1.8760653702670302,
+    "out": 1.8760653702670302,
+    "projected": null
+   }
+  },
+  {
+   "frame": 28,
+   "kind": "early",
+   "cells": 0,
+   "pressure": {
+    "whole": 2.008739007213128,
+    "out": 2.008739007213128,
+    "projected": null
+   }
+  },
+  {
+   "frame": 29,
+   "kind": "early",
+   "cells": 0,
+   "pressure": {
+    "whole": 1.8969891260540674,
+    "out": 1.8969891260540674,
+    "projected": null
+   }
+  },
+  {
+   "frame": 30,
+   "kind": "early",
+   "cells": 0,
+   "pressure": {
+    "whole": 1.883302718874008,
+    "out": 1.883302718874008,
+    "projected": null
+   }
+  },
+  {
+   "frame": 31,
+   "kind": "early",
+   "cells": 0,
+   "pressure": {
+    "whole": 1.8632050367890212,
+    "out": 1.8632050367890212,
+    "projected": null
+   }
+  },
+  {
+   "frame": 32,
+   "kind": "early",
+   "cells": 0,
+   "pressure": {
+    "whole": 1.9828497669684193,
+    "out": 1.9828497669684193,
+    "projected": null
+   }
+  },
+  {
+   "frame": 33,
+   "kind": "early",
+   "cells": 0,
+   "pressure": {
+    "whole": 1.8803029539723874,
+    "out": 1.8803029539723874,
+    "projected": null
+   }
+  },
+  {
+   "frame": 34,
+   "kind": "early",
+   "cells": 0,
+   "pressure": {
+    "whole": 1.8798637591972553,
+    "out": 1.8798637591972553,
+    "projected": null
+   }
+  },
+  {
+   "frame": 35,
+   "kind": "other",
+   "cells": 0,
+   "pressure": {
+    "whole": 1.9239156410176916,
+    "out": 1.9239156410176916,
+    "projected": null
+   }
+  },
+  {
+   "frame": 36,
+   "kind": "other",
+   "cells": 0,
+   "pressure": {
+    "whole": 1.992691928116733,
+    "out": 1.992691928116733,
+    "projected": null
+   }
+  },
+  {
+   "frame": 37,
+   "kind": "other",
+   "cells": 0,
+   "pressure": {
+    "whole": 1.8503275876322753,
+    "out": 1.8503275876322753,
+    "projected": null
+   }
+  },
+  {
+   "frame": 38,
+   "kind": "other",
+   "cells": 0,
+   "pressure": {
+    "whole": 1.888093171296296,
+    "out": 1.888093171296296,
+    "projected": null
+   }
+  },
+  {
+   "frame": 39,
+   "kind": "wheel",
+   "cells": 40,
+   "pressure": {
+    "whole": 1.934622951285549,
+    "out": 1.9081008953168042,
+    "projected": 2.5764567057291665
+   }
+  },
+  {
+   "frame": 40,
+   "kind": "wheel",
+   "cells": 40,
+   "pressure": {
+    "whole": 2.0985301184275795,
+    "out": 2.0646464870652546,
+    "projected": 2.9185139973958334
+   }
+  },
+  {
+   "frame": 41,
+   "kind": "wheel",
+   "cells": 40,
+   "pressure": {
+    "whole": 2.051096436838624,
+    "out": 2.001350844201963,
+    "projected": 3.2549397786458334
+   }
+  },
+  {
+   "frame": 42,
+   "kind": "wheel",
+   "cells": 40,
+   "pressure": {
+    "whole": 2.0302747292493386,
+    "out": 1.9716958290289257,
+    "projected": 3.4478841145833337
+   }
+  },
+  {
+   "frame": 43,
+   "kind": "wheel",
+   "cells": 38,
+   "pressure": {
+    "whole": 2.0324400240782072,
+    "out": 1.976553439110825,
+    "projected": 3.4590186403508776
+   }
+  },
+  {
+   "frame": 44,
+   "kind": "wheel",
+   "cells": 38,
+   "pressure": {
+    "whole": 1.9088967943948414,
+    "out": 1.8480737220790378,
+    "projected": 3.4614857456140355
+   }
+  },
+  {
+   "frame": 45,
+   "kind": "wheel",
+   "cells": 38,
+   "pressure": {
+    "whole": 1.8973291790674602,
+    "out": 1.8290971998496561,
+    "projected": 3.6390402275219285
+   }
+  },
+  {
+   "frame": 46,
+   "kind": "wheel",
+   "cells": 38,
+   "pressure": {
+    "whole": 1.8931871848131612,
+    "out": 1.8232378248496564,
+    "projected": 3.678736636513158
+   }
+  },
+  {
+   "frame": 47,
+   "kind": "wheel",
+   "cells": 35,
+   "pressure": {
+    "whole": 1.8058681588955028,
+    "out": 1.7583792341127096,
+    "projected": 3.126060267857143
+   }
+  },
+  {
+   "frame": 48,
+   "kind": "wheel",
+   "cells": 35,
+   "pressure": {
+    "whole": 1.8084862118675595,
+    "out": 1.7460880625856456,
+    "projected": 3.5431547619047614
+   }
+  },
+  {
+   "frame": 49,
+   "kind": "wheel",
+   "cells": 35,
+   "pressure": {
+    "whole": 1.8086279813574733,
+    "out": 1.7377549968953407,
+    "projected": 3.7788969494047615
+   }
+  },
+  {
+   "frame": 50,
+   "kind": "wheel",
+   "cells": 35,
+   "pressure": {
+    "whole": 1.8561624193948414,
+    "out": 1.79057501766444,
+    "projected": 3.6794921875000006
+   }
+  },
+  {
+   "frame": 51,
+   "kind": "other",
+   "cells": 0,
+   "pressure": {
+    "whole": 1.8727930462549605,
+    "out": 1.8727930462549605,
+    "projected": null
+   }
+  },
+  {
+   "frame": 52,
+   "kind": "other",
+   "cells": 0,
+   "pressure": {
+    "whole": 1.9136801421957674,
+    "out": 1.9136801421957674,
+    "projected": null
+   }
+  },
+  {
+   "frame": 53,
+   "kind": "other",
+   "cells": 0,
+   "pressure": {
+    "whole": 1.857381830770503,
+    "out": 1.857381830770503,
+    "projected": null
+   }
+  },
+  {
+   "frame": 54,
+   "kind": "other",
+   "cells": 0,
+   "pressure": {
+    "whole": 1.7300437644675928,
+    "out": 1.7300437644675928,
+    "projected": null
+   }
+  },
+  {
+   "frame": 55,
+   "kind": "other",
+   "cells": 0,
+   "pressure": {
+    "whole": 1.7113214724909063,
+    "out": 1.7113214724909063,
+    "projected": null
+   }
+  },
+  {
+   "frame": 56,
+   "kind": "other",
+   "cells": 0,
+   "pressure": {
+    "whole": 1.8013886951264881,
+    "out": 1.8013886951264881,
+    "projected": null
+   }
+  },
+  {
+   "frame": 57,
+   "kind": "other",
+   "cells": 0,
+   "pressure": {
+    "whole": 1.7469902240410053,
+    "out": 1.7469902240410053,
+    "projected": null
+   }
+  },
+  {
+   "frame": 58,
+   "kind": "other",
+   "cells": 0,
+   "pressure": {
+    "whole": 1.6613869641823742,
+    "out": 1.6613869641823742,
+    "projected": null
+   }
+  },
+  {
+   "frame": 59,
+   "kind": "other",
+   "cells": 0,
+   "pressure": {
+    "whole": 1.6769057177992723,
+    "out": 1.6769057177992723,
+    "projected": null
+   }
+  },
+  {
+   "frame": 60,
+   "kind": "other",
+   "cells": 0,
+   "pressure": {
+    "whole": 1.7628264250578705,
+    "out": 1.7628264250578705,
+    "projected": null
+   }
+  },
+  {
+   "frame": 61,
+   "kind": "other",
+   "cells": 0,
+   "pressure": {
+    "whole": 1.7672157893105156,
+    "out": 1.7672157893105156,
+    "projected": null
+   }
+  },
+  {
+   "frame": 62,
+   "kind": "other",
+   "cells": 0,
+   "pressure": {
+    "whole": 1.6421402219742063,
+    "out": 1.6421402219742063,
+    "projected": null
+   }
+  },
+  {
+   "frame": 63,
+   "kind": "other",
+   "cells": 0,
+   "pressure": {
+    "whole": 1.6936590608465607,
+    "out": 1.6936590608465607,
+    "projected": null
+   }
+  },
+  {
+   "frame": 64,
+   "kind": "other",
+   "cells": 0,
+   "pressure": {
+    "whole": 1.8295375279017858,
+    "out": 1.8295375279017858,
+    "projected": null
+   }
+  },
+  {
+   "frame": 65,
+   "kind": "other",
+   "cells": 0,
+   "pressure": {
+    "whole": 1.8120488565434856,
+    "out": 1.8120488565434856,
+    "projected": null
+   }
+  },
+  {
+   "frame": 66,
+   "kind": "other",
+   "cells": 0,
+   "pressure": {
+    "whole": 1.7717172128182872,
+    "out": 1.7717172128182872,
+    "projected": null
+   }
+  },
+  {
+   "frame": 67,
+   "kind": "other",
+   "cells": 0,
+   "pressure": {
+    "whole": 1.8116729574859456,
+    "out": 1.8116729574859456,
+    "projected": null
+   }
+  },
+  {
+   "frame": 68,
+   "kind": "other",
+   "cells": 0,
+   "pressure": {
+    "whole": 1.9642563269882607,
+    "out": 1.9642563269882607,
+    "projected": null
+   }
+  },
+  {
+   "frame": 69,
+   "kind": "roof",
+   "cells": 38,
+   "pressure": {
+    "whole": 1.9853079659598214,
+    "out": 2.0115804875429553,
+    "projected": 1.3146672834429824
+   }
+  },
+  {
+   "frame": 70,
+   "kind": "roof",
+   "cells": 38,
+   "pressure": {
+    "whole": 1.989221320581184,
+    "out": 2.009278350515464,
+    "projected": 1.4772392406798247
+   }
+  },
+  {
+   "frame": 71,
+   "kind": "roof",
+   "cells": 38,
+   "pressure": {
+    "whole": 1.9070844700727514,
+    "out": 1.9244318486898626,
+    "projected": 1.4642698053728067
+   }
+  },
+  {
+   "frame": 72,
+   "kind": "roof",
+   "cells": 38,
+   "pressure": {
+    "whole": 1.8300503523892198,
+    "out": 1.848965380691581,
+    "projected": 1.3472193667763157
+   }
+  },
+  {
+   "frame": 73,
+   "kind": "roof",
+   "cells": 37,
+   "pressure": {
+    "whole": 1.7238817971850198,
+    "out": 1.7440843041967045,
+    "projected": 1.193702491554054
+   }
+  },
+  {
+   "frame": 74,
+   "kind": "roof",
+   "cells": 37,
+   "pressure": {
+    "whole": 1.6134239883019181,
+    "out": 1.6340227267851013,
+    "projected": 1.0728462837837835
+   }
+  },
+  {
+   "frame": 75,
+   "kind": "roof",
+   "cells": 37,
+   "pressure": {
+    "whole": 1.6774259698454033,
+    "out": 1.6986243643795056,
+    "projected": 1.1211113457207207
+   }
+  },
+  {
+   "frame": 76,
+   "kind": "roof",
+   "cells": 37,
+   "pressure": {
+    "whole": 1.7841147770957342,
+    "out": 1.8048165685075523,
+    "projected": 1.2408326295045047
+   }
+  },
+  {
+   "frame": 77,
+   "kind": "roof",
+   "cells": 36,
+   "pressure": {
+    "whole": 1.7071362046337633,
+    "out": 1.7255038874957132,
+    "projected": 1.2112087673611112
+   }
+  },
+  {
+   "frame": 78,
+   "kind": "roof",
+   "cells": 36,
+   "pressure": {
+    "whole": 1.6506990301545967,
+    "out": 1.66927317761917,
+    "projected": 1.1491970486111112
+   }
+  },
+  {
+   "frame": 79,
+   "kind": "roof",
+   "cells": 36,
+   "pressure": {
+    "whole": 1.7046550770916007,
+    "out": 1.7109472120413236,
+    "projected": 1.5347674334490742
+   }
+  },
+  {
+   "frame": 80,
+   "kind": "roof",
+   "cells": 36,
+   "pressure": {
+    "whole": 1.74398109395668,
+    "out": 1.733912170996228,
+    "projected": 2.0158420138888884
+   }
+  },
+  {
+   "frame": 81,
+   "kind": "roof",
+   "cells": 40,
+   "pressure": {
+    "whole": 1.7052282908606151,
+    "out": 1.698307089897555,
+    "projected": 1.8727213541666665
+   }
+  },
+  {
+   "frame": 82,
+   "kind": "roof",
+   "cells": 40,
+   "pressure": {
+    "whole": 1.6443277994791667,
+    "out": 1.6419267470514807,
+    "projected": 1.7024332682291667
+   }
+  },
+  {
+   "frame": 83,
+   "kind": "roof",
+   "cells": 40,
+   "pressure": {
+    "whole": 1.6788494776165674,
+    "out": 1.6929665977961432,
+    "projected": 1.3372151692708334
+   }
+  },
+  {
+   "frame": 84,
+   "kind": "roof",
+   "cells": 40,
+   "pressure": {
+    "whole": 1.7485190093832672,
+    "out": 1.7699546288524448,
+    "projected": 1.2297770182291667
+   }
+  },
+  {
+   "frame": 85,
+   "kind": "roof",
+   "cells": 42,
+   "pressure": {
+    "whole": 1.6898067413814484,
+    "out": 1.716920208980331,
+    "projected": 1.066196986607143
+   }
+  },
+  {
+   "frame": 86,
+   "kind": "roof",
+   "cells": 39,
+   "pressure": {
+    "whole": 1.6682558412905093,
+    "out": 1.6951972743593051,
+    "projected": 0.9988648504273505
+   }
+  },
+  {
+   "frame": 87,
+   "kind": "roof",
+   "cells": 39,
+   "pressure": {
+    "whole": 1.6898332222428905,
+    "out": 1.7137919381019953,
+    "projected": 1.0945512820512822
+   }
+  },
+  {
+   "frame": 88,
+   "kind": "roof",
+   "cells": 39,
+   "pressure": {
+    "whole": 1.7494661845858137,
+    "out": 1.768093449002408,
+    "projected": 1.2866503071581197
+   }
+  },
+  {
+   "frame": 89,
+   "kind": "roof",
+   "cells": 39,
+   "pressure": {
+    "whole": 1.692800693411045,
+    "out": 1.7044163334193327,
+    "projected": 1.4041967147435896
+   }
+  },
+  {
+   "frame": 90,
+   "kind": "other",
+   "cells": 0,
+   "pressure": {
+    "whole": 1.6550835503472223,
+    "out": 1.6550835503472223,
+    "projected": null
+   }
+  },
+  {
+   "frame": 91,
+   "kind": "other",
+   "cells": 0,
+   "pressure": {
+    "whole": 1.680447048611111,
+    "out": 1.680447048611111,
+    "projected": null
+   }
+  },
+  {
+   "frame": 92,
+   "kind": "other",
+   "cells": 0,
+   "pressure": {
+    "whole": 1.7711553018559856,
+    "out": 1.7711553018559856,
+    "projected": null
+   }
+  },
+  {
+   "frame": 93,
+   "kind": "other",
+   "cells": 0,
+   "pressure": {
+    "whole": 1.6819671146453372,
+    "out": 1.6819671146453372,
+    "projected": null
+   }
+  },
+  {
+   "frame": 94,
+   "kind": "other",
+   "cells": 0,
+   "pressure": {
+    "whole": 1.6715236441798942,
+    "out": 1.6715236441798942,
+    "projected": null
+   }
+  },
+  {
+   "frame": 95,
+   "kind": "other",
+   "cells": 0,
+   "pressure": {
+    "whole": 1.7116776723710319,
+    "out": 1.7116776723710319,
+    "projected": null
+   }
+  }
+ ]
+}
