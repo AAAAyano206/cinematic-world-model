@@ -41,5 +41,12 @@
     "limitation": "前轮与墩投影相交仍晚于参考载荷事件。世界模型尚未学到逐帧接触。",
     "evidence": "https://github.com/AAAAyano206/epic-scene-replication/tree/main/research/2026-12-29-reframe/timing/normal.mp4",
     "release": false
+  },
+  "coupled_joint": {
+    "report": "https://github.com/AAAAyano206/epic-scene-replication/tree/main/research/2026-12-29-coupled",
+    "experiment": "同种子空操作复现 Full，局部预测潜变量速度正时与错时对照",
+    "limitation": "未证实车顶承力压溃可控。",
+    "evidence": "https://github.com/AAAAyano206/epic-scene-replication/tree/main/research/2026-12-29-coupled/review/original.json",
+    "release": false
   }
 }

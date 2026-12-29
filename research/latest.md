@@ -9,3 +9,5 @@
 [四秒摄影纠偏 · H3](https://github.com/AAAAyano206/epic-scene-replication/tree/main/research/2026-12-29-reframe)　H3 三组测时记录及每步去噪速度检查。42 步没有一行触发三倍中位数限幅，不能把外观变化归功于限幅。 [配套证据](https://github.com/AAAAyano206/epic-scene-replication/tree/main/research/2026-12-29-reframe/trace/h3-jobs.json)。P1 退回，跨模板待验证。
 
 [四秒摄影纠偏 · Timing](https://github.com/AAAAyano206/epic-scene-replication/tree/main/research/2026-12-29-reframe)　同种子对照 Street、Clock、Load 的生成时钟与局部接触提示。前轮与墩投影相交仍晚于参考载荷事件。世界模型尚未学到逐帧接触。 [配套证据](https://github.com/AAAAyano206/epic-scene-replication/tree/main/research/2026-12-29-reframe/timing/normal.mp4)。P1 退回，跨模板待验证。
+
+[四秒轮端与顶载 · Joint](https://github.com/AAAAyano206/epic-scene-replication/tree/main/research/2026-12-29-coupled)　同种子空操作复现 Full，局部预测潜变量速度正时与错时对照。未证实车顶承力压溃可控。 [配套证据](https://github.com/AAAAyano206/epic-scene-replication/tree/main/research/2026-12-29-coupled/review/original.json)。P1 退回，跨模板待验证。
