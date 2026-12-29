@@ -1,0 +1,18 @@
+{
+  "date": "2026-12-29",
+  "timezone": "Asia/Shanghai",
+  "engine": "cinematic-world-model",
+  "goal": "输入八帧车辆状态及五个已知参数，通过 factor32 预测余下 472 帧。",
+  "limitations": "本例接近倒扣。临界场景失败，不能取代接触求解器。",
+  "next": "冻结测试组，重建临界样本分布并报告置信度与回退代价。",
+  "source": {
+    "world-model-controls": "a886029d04fa10a196f26089b8d1bd11493b4a8c",
+    "event-condition-encoder": "84cab5963a2cf53c034bfdcf0cc11cb1112e9135",
+    "chase-generation-protocol": "a52472bb7294220f1021b23b429dc80d222e9935",
+    "rsi-regression-lab": "b49b079310efac995bd0f9692d386115603740dc"
+  },
+  "media": "https://github.com/AAAAyano206/epic-scene-replication/tree/main/research/2026-12-29-refit/shot/forecast",
+  "film_sha256": "c9b0eb4a6ebe242bee724769544deccdaf12ac006cbcb02b4de8b243ab8f47c8",
+  "stage": "P1",
+  "passed": false
+}

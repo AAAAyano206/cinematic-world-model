@@ -1,0 +1,142 @@
+{
+  "compare": [
+    {
+      "width": 1536,
+      "height": 864,
+      "avg_frame_rate": "120/1",
+      "duration": "4.000000",
+      "frames": 480,
+      "sha256": "8c71c91bbe3db12c67f5bf835a712292552ad78af4b9255cff18bc0159a453a5",
+      "samples": "6eb1b5d011e8caf9bdd9821f59e90179ba58e758613dc36ae389a05937503716"
+    },
+    {
+      "width": 1536,
+      "height": 864,
+      "avg_frame_rate": "24/1",
+      "duration": "20.000000",
+      "frames": 480,
+      "sha256": "6ce428eb4d15421e53207788a973da733b14692593c07c7ca9b8859c25be5bc1",
+      "samples": "6eb1b5d011e8caf9bdd9821f59e90179ba58e758613dc36ae389a05937503716"
+    }
+  ],
+  "pair": [
+    {
+      "width": 1536,
+      "height": 864,
+      "avg_frame_rate": "120/1",
+      "duration": "4.000000",
+      "frames": 480,
+      "sha256": "904f648e9d437e5c7ebced915e1afe250360924c8bbe20e36ce8995b96be95c8",
+      "samples": "2b865c8b30aae7ab23fbc82809163467c8750237500d3800b667d4d56a7ab1e6"
+    },
+    {
+      "width": 1536,
+      "height": 864,
+      "avg_frame_rate": "24/1",
+      "duration": "20.000000",
+      "frames": 480,
+      "sha256": "335b8b9baaf5cae41f69d85f066de7457451d63721dc0bcec82595129f8cbda3",
+      "samples": "2b865c8b30aae7ab23fbc82809163467c8750237500d3800b667d4d56a7ab1e6"
+    }
+  ],
+  "scan/counterexample": [
+    {
+      "width": 1920,
+      "height": 1080,
+      "avg_frame_rate": "120/1",
+      "duration": "4.000000",
+      "frames": 480,
+      "sha256": "6c5edb24d803a44b1db592147a23c2df0e05b21b53552394690cd656bcb21711",
+      "samples": "9752f3b31ffef4229700571a2245ec22306543f57cf89b5e5ad67a84d99beb1d"
+    },
+    {
+      "width": 1920,
+      "height": 1080,
+      "avg_frame_rate": "24/1",
+      "duration": "20.000000",
+      "frames": 480,
+      "sha256": "b12e0a849e07c64464252af17bd6c8f2760eb1653d0dcd80e0a3fe77db71a200",
+      "samples": "9752f3b31ffef4229700571a2245ec22306543f57cf89b5e5ad67a84d99beb1d"
+    }
+  ],
+  "scan/coupled": [
+    {
+      "width": 1152,
+      "height": 1296,
+      "avg_frame_rate": "120/1",
+      "duration": "4.000000",
+      "frames": 480,
+      "sha256": "a2975b81a68a76f0e713e3353839421840f0f1da540e87b6fdab082465a61a09",
+      "samples": "2a51eeeb0a565d8de274de4ce690fbc3b05df18ce34a9149c09accd7857dafc6"
+    },
+    {
+      "width": 1152,
+      "height": 1296,
+      "avg_frame_rate": "24/1",
+      "duration": "20.000000",
+      "frames": 480,
+      "sha256": "9f5ae478ea6fdf99a630b232262105233a54a8a03f33a065a36ccca73382d5e3",
+      "samples": "2a51eeeb0a565d8de274de4ce690fbc3b05df18ce34a9149c09accd7857dafc6"
+    }
+  ],
+  "second/edge": [
+    {
+      "width": 1536,
+      "height": 864,
+      "avg_frame_rate": "120/1",
+      "duration": "4.000000",
+      "frames": 480,
+      "sha256": "6cb47b71b145a556e30fd62b9c241991f62961d86c18541519aa63bd476373b2",
+      "samples": "8e68b2fc22b5edf321895e716db7f0d83489fc2c3c96fcca19ed449342ca5ee7"
+    },
+    {
+      "width": 1536,
+      "height": 864,
+      "avg_frame_rate": "24/1",
+      "duration": "20.000000",
+      "frames": 480,
+      "sha256": "fc75db45e3121f78256b8af23599605a5e0584d8c670cf81e7125716ea985231",
+      "samples": "8e68b2fc22b5edf321895e716db7f0d83489fc2c3c96fcca19ed449342ca5ee7"
+    }
+  ],
+  "second/fresh": [
+    {
+      "width": 1536,
+      "height": 864,
+      "avg_frame_rate": "120/1",
+      "duration": "4.000000",
+      "frames": 480,
+      "sha256": "e967477a485facb0453d8ec0b7bb654b6046d3a89fb1a0d55f34304738fed501",
+      "samples": "a4a70adc94e1a828f57b2b2672f66a72f607aa178bc0a794b97b3c243311b4c2"
+    },
+    {
+      "width": 1536,
+      "height": 864,
+      "avg_frame_rate": "24/1",
+      "duration": "20.000000",
+      "frames": 480,
+      "sha256": "d157d188fb98a50a80d24f5dd9bb927306b770a82cd2546043dd091a91238cf6",
+      "samples": "a4a70adc94e1a828f57b2b2672f66a72f607aa178bc0a794b97b3c243311b4c2"
+    }
+  ],
+  "stress": [
+    {
+      "width": 1536,
+      "height": 864,
+      "avg_frame_rate": "120/1",
+      "duration": "4.000000",
+      "frames": 480,
+      "sha256": "774a8465888708671d07e6ecd25459d30377060d39d63d69ad329971d28e5c87",
+      "samples": "d853084bdefee827d4362aee84bdda6cd61edb9ff5e9d77a363bc5deb1340f10"
+    },
+    {
+      "width": 1536,
+      "height": 864,
+      "avg_frame_rate": "24/1",
+      "duration": "20.000000",
+      "frames": 480,
+      "sha256": "f1252a614894bc22c181813ed56a60f3284025a805fc791df5bcb6921ee30912",
+      "samples": "d853084bdefee827d4362aee84bdda6cd61edb9ff5e9d77a363bc5deb1340f10"
+    }
+  ]
+}
