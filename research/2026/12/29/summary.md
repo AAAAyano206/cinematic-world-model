@@ -3,3 +3,5 @@
 输入八帧车辆状态及五个已知参数，通过 factor32 预测余下 472 帧。本例接近倒扣。临界场景失败，不能取代接触求解器。
 
 [控制与结果](https://github.com/AAAAyano206/epic-scene-replication/tree/main/research/2026-12-29-refit/shot) · [CPU 联调](https://github.com/AAAAyano206/epic-scene-replication/tree/main/contracts)。原始素材与底层运行条件见主仓。审片属于代理判断。跨模板待验证。
+
+[四秒全程双车实验](https://github.com/AAAAyano206/epic-scene-replication/tree/main/research/2026-12-29-register) · 保留同一驾驶输入的有无双车接触、有无路墩、禁用顶棚塑性成对反事实。只用于诊断，任一去除接触均丢失翻转。轮心失真，禁止当作合格监督或训练集。本轮未训练世界模型。 P1 退回，跨模板待验证。
