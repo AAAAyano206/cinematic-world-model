@@ -66,3 +66,6 @@ python examples/reproduce.py --checkpoint ../cinematic-vehicle-dynamics/worldmod
 旧脚本按当时环境保存，不随 SDK 执行。原路径和失效引用用[跨仓映射](https://github.com/AAAAyano206/epic-scene-replication/tree/main/docs/refit/migration)查找。原文件许可没有改变。
 
 [epic-scene-replication](https://github.com/AAAAyano206/epic-scene-replication) · [cinematic-evaluation](https://github.com/AAAAyano206/cinematic-evaluation) · [cinematic-neural-rendering](https://github.com/AAAAyano206/cinematic-neural-rendering) · [cinematic-production-engine](https://github.com/AAAAyano206/cinematic-production-engine) · [cinematic-vehicle-dynamics](https://github.com/AAAAyano206/cinematic-vehicle-dynamics)
+
+### 测试边界
+默认 pytest 发现范围是当前发行包的 tests。首次整合的远端流水线误收集了历史实验的同名模块、外部包与独立工作目录测试，未能完成。旧环境按各自的说明在 heritage 子目录复现，不计入 SDK 的通过数。归档的完整性另由主仓逐文件、提交和媒体校验。
