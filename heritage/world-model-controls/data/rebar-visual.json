@@ -1,0 +1,20 @@
+{
+  "world": {
+    "condition": "object_id_as_depth",
+    "metric_depth_valid": false,
+    "qualified_seconds": 0,
+    "observed": ["宏观翻滚和倒扣滑行保留", "金库为空白箱体", "双车双索和车损不能验证"]
+  },
+  "world2": {
+    "condition": "metric_camera_depth",
+    "metric_depth_valid": true,
+    "qualified_seconds": 0,
+    "observed": ["金库圆形锁盘出现", "牵引车尺度和双索身份仍失稳", "车顶压溃和左门旧伤不可读"]
+  },
+  "world3": {
+    "condition": "metric_depth_with_local_structure",
+    "metric_depth_valid": true,
+    "qualified_seconds": 0,
+    "observed": ["金库门板肋条变强，一根线较清楚", "警车尾部新增假竖条和白线", "双索、车顶压溃和旧伤仍未确认"]
+  }
+}
