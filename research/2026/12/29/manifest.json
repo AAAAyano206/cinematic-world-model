@@ -27,5 +27,12 @@
     "limitation": "机盖多出器材，部分条件提前冒火星，物理因果未过。",
     "evidence": "https://github.com/AAAAyano206/epic-scene-replication/tree/main/research/2026-12-29-reframe/trace/cosmos-jobs.json",
     "release": false
+  },
+  "reframe_h3": {
+    "report": "https://github.com/AAAAyano206/epic-scene-replication/tree/main/research/2026-12-29-reframe",
+    "experiment": "H3 三组测时记录及每步去噪速度检查",
+    "limitation": "42 步没有一行触发三倍中位数限幅，不能把外观变化归功于限幅。",
+    "evidence": "https://github.com/AAAAyano206/epic-scene-replication/tree/main/research/2026-12-29-reframe/trace/h3-jobs.json",
+    "release": false
   }
 }

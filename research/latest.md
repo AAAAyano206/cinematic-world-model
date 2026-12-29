@@ -5,3 +5,5 @@
 [四秒全程双车实验](https://github.com/AAAAyano206/epic-scene-replication/tree/main/research/2026-12-29-register) · 保留同一驾驶输入的有无双车接触、有无路墩、禁用顶棚塑性成对反事实。只用于诊断，任一去除接触均丢失翻转。轮心失真，禁止当作合格监督或训练集。本轮未训练世界模型。 P1 退回，跨模板待验证。
 
 [四秒摄影纠偏 · Cosmos](https://github.com/AAAAyano206/epic-scene-replication/tree/main/research/2026-12-29-reframe)　Cosmos3-Nano-Sim-Transfer 完成六次同种子条件对照。机盖多出器材，部分条件提前冒火星，物理因果未过。 [配套证据](https://github.com/AAAAyano206/epic-scene-replication/tree/main/research/2026-12-29-reframe/trace/cosmos-jobs.json)。P1 退回，跨模板待验证。
+
+[四秒摄影纠偏 · H3](https://github.com/AAAAyano206/epic-scene-replication/tree/main/research/2026-12-29-reframe)　H3 三组测时记录及每步去噪速度检查。42 步没有一行触发三倍中位数限幅，不能把外观变化归功于限幅。 [配套证据](https://github.com/AAAAyano206/epic-scene-replication/tree/main/research/2026-12-29-reframe/trace/h3-jobs.json)。P1 退回，跨模板待验证。
