@@ -11,3 +11,5 @@
 [四秒摄影纠偏 · Timing](https://github.com/AAAAyano206/epic-scene-replication/tree/main/research/2026-12-29-reframe)　同种子对照 Street、Clock、Load 的生成时钟与局部接触提示。前轮与墩投影相交仍晚于参考载荷事件。世界模型尚未学到逐帧接触。 [配套证据](https://github.com/AAAAyano206/epic-scene-replication/tree/main/research/2026-12-29-reframe/timing/normal.mp4)。P1 退回，跨模板待验证。
 
 [四秒轮端与顶载 · Joint](https://github.com/AAAAyano206/epic-scene-replication/tree/main/research/2026-12-29-coupled)　同种子空操作复现 Full，局部预测潜变量速度正时与错时对照。未证实车顶承力压溃可控。 [配套证据](https://github.com/AAAAyano206/epic-scene-replication/tree/main/research/2026-12-29-coupled/review/original.json)。P1 退回，跨模板待验证。
+
+[四秒轮端与顶载 · Field](https://github.com/AAAAyano206/epic-scene-replication/tree/main/research/2026-12-29-coupled)　84 条局部条件正时和错时，解码区域对照。正时投影顶框变化 1.35，错时 1.40，无法确认结构压溃。 [配套证据](https://github.com/AAAAyano206/epic-scene-replication/tree/main/research/2026-12-29-coupled/review/fuse-local.json)。P1 退回，跨模板待验证。

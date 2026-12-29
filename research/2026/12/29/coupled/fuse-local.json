@@ -1,0 +1,1490 @@
+{
+ "reference": "null",
+ "physical_windows_for": "fuse",
+ "grid": [
+  42,
+  24
+ ],
+ "radius_cells": 1.8,
+ "summary": {
+  "early": {
+   "frames": 35,
+   "fuse": {
+    "whole": 1.93463,
+    "out": 1.93463
+   },
+   "shift": {
+    "whole": 1.92911,
+    "out": 1.92911
+   }
+  },
+  "wheel": {
+   "frames": 8,
+   "fuse": {
+    "whole": 2.04755,
+    "out": 2.04222,
+    "projected": 2.63883
+   },
+   "shift": {
+    "whole": 2.02525,
+    "out": 2.02039,
+    "projected": 2.56446
+   }
+  },
+  "roof": {
+   "frames": 26,
+   "fuse": {
+    "whole": 1.87933,
+    "out": 1.8966,
+    "projected": 1.34973
+   },
+   "shift": {
+    "whole": 1.85073,
+    "out": 1.86566,
+    "projected": 1.40093
+   }
+  }
+ },
+ "records": [
+  {
+   "frame": 0,
+   "kind": "early",
+   "cells": 0,
+   "fuse": {
+    "whole": 1.813211753885582,
+    "out": 1.813211753885582,
+    "projected": null
+   },
+   "shift": {
+    "whole": 1.7982662140376984,
+    "out": 1.7982662140376984,
+    "projected": null
+   }
+  },
+  {
+   "frame": 1,
+   "kind": "early",
+   "cells": 0,
+   "fuse": {
+    "whole": 1.9237234933035714,
+    "out": 1.9237234933035714,
+    "projected": null
+   },
+   "shift": {
+    "whole": 1.9283560293692132,
+    "out": 1.9283560293692132,
+    "projected": null
+   }
+  },
+  {
+   "frame": 2,
+   "kind": "early",
+   "cells": 0,
+   "fuse": {
+    "whole": 1.869250423693783,
+    "out": 1.869250423693783,
+    "projected": null
+   },
+   "shift": {
+    "whole": 1.8637901992394181,
+    "out": 1.8637901992394181,
+    "projected": null
+   }
+  },
+  {
+   "frame": 3,
+   "kind": "early",
+   "cells": 0,
+   "fuse": {
+    "whole": 1.8814413080770502,
+    "out": 1.8814413080770502,
+    "projected": null
+   },
+   "shift": {
+    "whole": 1.873912347056878,
+    "out": 1.873912347056878,
+    "projected": null
+   }
+  },
+  {
+   "frame": 4,
+   "kind": "early",
+   "cells": 0,
+   "fuse": {
+    "whole": 1.8893032174892526,
+    "out": 1.8893032174892526,
+    "projected": null
+   },
+   "shift": {
+    "whole": 1.9068031916542658,
+    "out": 1.9068031916542658,
+    "projected": null
+   }
+  },
+  {
+   "frame": 5,
+   "kind": "early",
+   "cells": 0,
+   "fuse": {
+    "whole": 1.9436190166170635,
+    "out": 1.9436190166170635,
+    "projected": null
+   },
+   "shift": {
+    "whole": 1.9310486808655754,
+    "out": 1.9310486808655754,
+    "projected": null
+   }
+  },
+  {
+   "frame": 6,
+   "kind": "early",
+   "cells": 0,
+   "fuse": {
+    "whole": 1.9462942294973546,
+    "out": 1.9462942294973546,
+    "projected": null
+   },
+   "shift": {
+    "whole": 1.9256863064236112,
+    "out": 1.9256863064236112,
+    "projected": null
+   }
+  },
+  {
+   "frame": 7,
+   "kind": "early",
+   "cells": 0,
+   "fuse": {
+    "whole": 1.9171707718460649,
+    "out": 1.9171707718460649,
+    "projected": null
+   },
+   "shift": {
+    "whole": 1.8992429057126323,
+    "out": 1.8992429057126323,
+    "projected": null
+   }
+  },
+  {
+   "frame": 8,
+   "kind": "early",
+   "cells": 0,
+   "fuse": {
+    "whole": 1.9942656017485119,
+    "out": 1.9942656017485119,
+    "projected": null
+   },
+   "shift": {
+    "whole": 1.9823656839037698,
+    "out": 1.9823656839037698,
+    "projected": null
+   }
+  },
+  {
+   "frame": 9,
+   "kind": "early",
+   "cells": 0,
+   "fuse": {
+    "whole": 1.9003641441385584,
+    "out": 1.9003641441385584,
+    "projected": null
+   },
+   "shift": {
+    "whole": 1.8924541170634919,
+    "out": 1.8924541170634919,
+    "projected": null
+   }
+  },
+  {
+   "frame": 10,
+   "kind": "early",
+   "cells": 0,
+   "fuse": {
+    "whole": 1.8962599335524142,
+    "out": 1.8962599335524142,
+    "projected": null
+   },
+   "shift": {
+    "whole": 1.8841394495081016,
+    "out": 1.8841394495081016,
+    "projected": null
+   }
+  },
+  {
+   "frame": 11,
+   "kind": "early",
+   "cells": 0,
+   "fuse": {
+    "whole": 1.8879995194692463,
+    "out": 1.8879995194692463,
+    "projected": null
+   },
+   "shift": {
+    "whole": 1.8729086578207672,
+    "out": 1.8729086578207672,
+    "projected": null
+   }
+  },
+  {
+   "frame": 12,
+   "kind": "early",
+   "cells": 0,
+   "fuse": {
+    "whole": 2.016955501818783,
+    "out": 2.016955501818783,
+    "projected": null
+   },
+   "shift": {
+    "whole": 1.999983207258598,
+    "out": 1.999983207258598,
+    "projected": null
+   }
+  },
+  {
+   "frame": 13,
+   "kind": "early",
+   "cells": 0,
+   "fuse": {
+    "whole": 1.9332307684358467,
+    "out": 1.9332307684358467,
+    "projected": null
+   },
+   "shift": {
+    "whole": 1.931181731047454,
+    "out": 1.931181731047454,
+    "projected": null
+   }
+  },
+  {
+   "frame": 14,
+   "kind": "early",
+   "cells": 0,
+   "fuse": {
+    "whole": 1.9199583669188163,
+    "out": 1.9199583669188163,
+    "projected": null
+   },
+   "shift": {
+    "whole": 1.9298328218005953,
+    "out": 1.9298328218005953,
+    "projected": null
+   }
+  },
+  {
+   "frame": 15,
+   "kind": "early",
+   "cells": 0,
+   "fuse": {
+    "whole": 1.8896555421213626,
+    "out": 1.8896555421213626,
+    "projected": null
+   },
+   "shift": {
+    "whole": 1.8970411189649472,
+    "out": 1.8970411189649472,
+    "projected": null
+   }
+  },
+  {
+   "frame": 16,
+   "kind": "early",
+   "cells": 0,
+   "fuse": {
+    "whole": 2.004204967034557,
+    "out": 2.004204967034557,
+    "projected": null
+   },
+   "shift": {
+    "whole": 2.0101014798280423,
+    "out": 2.0101014798280423,
+    "projected": null
+   }
+  },
+  {
+   "frame": 17,
+   "kind": "early",
+   "cells": 0,
+   "fuse": {
+    "whole": 1.8997525008267195,
+    "out": 1.8997525008267195,
+    "projected": null
+   },
+   "shift": {
+    "whole": 1.90342365244709,
+    "out": 1.90342365244709,
+    "projected": null
+   }
+  },
+  {
+   "frame": 18,
+   "kind": "early",
+   "cells": 0,
+   "fuse": {
+    "whole": 1.9091658011946098,
+    "out": 1.9091658011946098,
+    "projected": null
+   },
+   "shift": {
+    "whole": 1.9092210234788363,
+    "out": 1.9092210234788363,
+    "projected": null
+   }
+  },
+  {
+   "frame": 19,
+   "kind": "early",
+   "cells": 0,
+   "fuse": {
+    "whole": 1.9074235542741405,
+    "out": 1.9074235542741405,
+    "projected": null
+   },
+   "shift": {
+    "whole": 1.91792644520916,
+    "out": 1.91792644520916,
+    "projected": null
+   }
+  },
+  {
+   "frame": 20,
+   "kind": "early",
+   "cells": 0,
+   "fuse": {
+    "whole": 2.0361221555679565,
+    "out": 2.0361221555679565,
+    "projected": null
+   },
+   "shift": {
+    "whole": 2.024753146701389,
+    "out": 2.024753146701389,
+    "projected": null
+   }
+  },
+  {
+   "frame": 21,
+   "kind": "early",
+   "cells": 0,
+   "fuse": {
+    "whole": 1.9209197513640874,
+    "out": 1.9209197513640874,
+    "projected": null
+   },
+   "shift": {
+    "whole": 1.9123699854290674,
+    "out": 1.9123699854290674,
+    "projected": null
+   }
+  },
+  {
+   "frame": 22,
+   "kind": "early",
+   "cells": 0,
+   "fuse": {
+    "whole": 1.9209733589616402,
+    "out": 1.9209733589616402,
+    "projected": null
+   },
+   "shift": {
+    "whole": 1.9104032970610119,
+    "out": 1.9104032970610119,
+    "projected": null
+   }
+  },
+  {
+   "frame": 23,
+   "kind": "early",
+   "cells": 0,
+   "fuse": {
+    "whole": 1.9006379949983467,
+    "out": 1.9006379949983467,
+    "projected": null
+   },
+   "shift": {
+    "whole": 1.8858348705150463,
+    "out": 1.8858348705150463,
+    "projected": null
+   }
+  },
+  {
+   "frame": 24,
+   "kind": "early",
+   "cells": 0,
+   "fuse": {
+    "whole": 2.0140593998015874,
+    "out": 2.0140593998015874,
+    "projected": null
+   },
+   "shift": {
+    "whole": 1.9988568018353174,
+    "out": 1.9988568018353174,
+    "projected": null
+   }
+  },
+  {
+   "frame": 25,
+   "kind": "early",
+   "cells": 0,
+   "fuse": {
+    "whole": 1.938806281518684,
+    "out": 1.938806281518684,
+    "projected": null
+   },
+   "shift": {
+    "whole": 1.9239576228711972,
+    "out": 1.9239576228711972,
+    "projected": null
+   }
+  },
+  {
+   "frame": 26,
+   "kind": "early",
+   "cells": 0,
+   "fuse": {
+    "whole": 1.9465102745742395,
+    "out": 1.9465102745742395,
+    "projected": null
+   },
+   "shift": {
+    "whole": 1.9345696666253307,
+    "out": 1.9345696666253307,
+    "projected": null
+   }
+  },
+  {
+   "frame": 27,
+   "kind": "early",
+   "cells": 0,
+   "fuse": {
+    "whole": 1.949689269696594,
+    "out": 1.949689269696594,
+    "projected": null
+   },
+   "shift": {
+    "whole": 1.9355924091641865,
+    "out": 1.9355924091641865,
+    "projected": null
+   }
+  },
+  {
+   "frame": 28,
+   "kind": "early",
+   "cells": 0,
+   "fuse": {
+    "whole": 2.0460447281125993,
+    "out": 2.0460447281125993,
+    "projected": null
+   },
+   "shift": {
+    "whole": 2.0272778707837302,
+    "out": 2.0272778707837302,
+    "projected": null
+   }
+  },
+  {
+   "frame": 29,
+   "kind": "early",
+   "cells": 0,
+   "fuse": {
+    "whole": 1.9295176349619712,
+    "out": 1.9295176349619712,
+    "projected": null
+   },
+   "shift": {
+    "whole": 1.9219076166708002,
+    "out": 1.9219076166708002,
+    "projected": null
+   }
+  },
+  {
+   "frame": 30,
+   "kind": "early",
+   "cells": 0,
+   "fuse": {
+    "whole": 1.9038221571180556,
+    "out": 1.9038221571180556,
+    "projected": null
+   },
+   "shift": {
+    "whole": 1.9076990198206019,
+    "out": 1.9076990198206019,
+    "projected": null
+   }
+  },
+  {
+   "frame": 31,
+   "kind": "early",
+   "cells": 0,
+   "fuse": {
+    "whole": 1.9254266648065477,
+    "out": 1.9254266648065477,
+    "projected": null
+   },
+   "shift": {
+    "whole": 1.9239114428323412,
+    "out": 1.9239114428323412,
+    "projected": null
+   }
+  },
+  {
+   "frame": 32,
+   "kind": "early",
+   "cells": 0,
+   "fuse": {
+    "whole": 2.049061285755622,
+    "out": 2.049061285755622,
+    "projected": null
+   },
+   "shift": {
+    "whole": 2.0585472470238093,
+    "out": 2.0585472470238093,
+    "projected": null
+   }
+  },
+  {
+   "frame": 33,
+   "kind": "early",
+   "cells": 0,
+   "fuse": {
+    "whole": 1.949667632895172,
+    "out": 1.949667632895172,
+    "projected": null
+   },
+   "shift": {
+    "whole": 1.9548052429522156,
+    "out": 1.9548052429522156,
+    "projected": null
+   }
+  },
+  {
+   "frame": 34,
+   "kind": "early",
+   "cells": 0,
+   "fuse": {
+    "whole": 1.937441548342427,
+    "out": 1.937441548342427,
+    "projected": null
+   },
+   "shift": {
+    "whole": 1.9406186058407737,
+    "out": 1.9406186058407737,
+    "projected": null
+   }
+  },
+  {
+   "frame": 35,
+   "kind": "other",
+   "cells": 0,
+   "fuse": {
+    "whole": 1.9878162202380953,
+    "out": 1.9878162202380953,
+    "projected": null
+   },
+   "shift": {
+    "whole": 1.9730185856894844,
+    "out": 1.9730185856894844,
+    "projected": null
+   }
+  },
+  {
+   "frame": 36,
+   "kind": "other",
+   "cells": 0,
+   "fuse": {
+    "whole": 2.0735941891947753,
+    "out": 2.0735941891947753,
+    "projected": null
+   },
+   "shift": {
+    "whole": 2.055174489500662,
+    "out": 2.055174489500662,
+    "projected": null
+   }
+  },
+  {
+   "frame": 37,
+   "kind": "other",
+   "cells": 0,
+   "fuse": {
+    "whole": 1.9395480685763888,
+    "out": 1.9395480685763888,
+    "projected": null
+   },
+   "shift": {
+    "whole": 1.9104423724785053,
+    "out": 1.9104423724785053,
+    "projected": null
+   }
+  },
+  {
+   "frame": 38,
+   "kind": "other",
+   "cells": 0,
+   "fuse": {
+    "whole": 1.9690448417865412,
+    "out": 1.9690448417865412,
+    "projected": null
+   },
+   "shift": {
+    "whole": 1.9343494233630953,
+    "out": 1.9343494233630953,
+    "projected": null
+   }
+  },
+  {
+   "frame": 39,
+   "kind": "wheel",
+   "cells": 9,
+   "fuse": {
+    "whole": 2.023022525524967,
+    "out": 2.0164924038621956,
+    "projected": 2.7478660300925926
+   },
+   "shift": {
+    "whole": 1.9896033554480819,
+    "out": 1.9839673658033035,
+    "projected": 2.6151982060185186
+   }
+  },
+  {
+   "frame": 40,
+   "kind": "wheel",
+   "cells": 9,
+   "fuse": {
+    "whole": 2.1904500325520835,
+    "out": 2.185191376272105,
+    "projected": 2.7741608796296298
+   },
+   "shift": {
+    "whole": 2.1439680472883595,
+    "out": 2.1396520218134802,
+    "projected": 2.623046875
+   }
+  },
+  {
+   "frame": 41,
+   "kind": "wheel",
+   "cells": 9,
+   "fuse": {
+    "whole": 2.1511734250992065,
+    "out": 2.145923267017017,
+    "projected": 2.7339409722222223
+   },
+   "shift": {
+    "whole": 2.1313492709366733,
+    "out": 2.1254776912328994,
+    "projected": 2.7830946180555554
+   }
+  },
+  {
+   "frame": 42,
+   "kind": "wheel",
+   "cells": 9,
+   "fuse": {
+    "whole": 2.1051839192708335,
+    "out": 2.0961772319194196,
+    "projected": 3.1049262152777772
+   },
+   "shift": {
+    "whole": 2.0645235253389553,
+    "out": 2.0574099490115114,
+    "projected": 2.854130497685185
+   }
+  },
+  {
+   "frame": 43,
+   "kind": "wheel",
+   "cells": 9,
+   "fuse": {
+    "whole": 2.0883062453497026,
+    "out": 2.084427852331498,
+    "projected": 2.5188078703703702
+   },
+   "shift": {
+    "whole": 2.0473655418113426,
+    "out": 2.04516691170337,
+    "projected": 2.2914134837962963
+   }
+  },
+  {
+   "frame": 44,
+   "kind": "wheel",
+   "cells": 9,
+   "fuse": {
+    "whole": 1.9436051303116733,
+    "out": 1.937401920149316,
+    "projected": 2.6321614583333335
+   },
+   "shift": {
+    "whole": 1.9241836790054563,
+    "out": 1.9181127742325659,
+    "projected": 2.5980541087962963
+   }
+  },
+  {
+   "frame": 45,
+   "kind": "wheel",
+   "cells": 9,
+   "fuse": {
+    "whole": 1.954605990616733,
+    "out": 1.950658992325659,
+    "projected": 2.3927228009259256
+   },
+   "shift": {
+    "whole": 1.955556072255291,
+    "out": 1.951171875,
+    "projected": 2.4422019675925926
+   }
+  },
+  {
+   "frame": 46,
+   "kind": "wheel",
+   "cells": 9,
+   "fuse": {
+    "whole": 1.9240473994502316,
+    "out": 1.9215067932515848,
+    "projected": 2.2060546875
+   },
+   "shift": {
+    "whole": 1.9454300491898147,
+    "out": 1.9421589558308308,
+    "projected": 2.308521412037037
+   }
+  },
+  {
+   "frame": 47,
+   "kind": "other",
+   "cells": 0,
+   "fuse": {
+    "whole": 1.8967662992931547,
+    "out": 1.8967662992931547,
+    "projected": null
+   },
+   "shift": {
+    "whole": 1.9006076388888888,
+    "out": 1.9006076388888888,
+    "projected": null
+   }
+  },
+  {
+   "frame": 48,
+   "kind": "other",
+   "cells": 0,
+   "fuse": {
+    "whole": 1.7673711221684856,
+    "out": 1.7673711221684856,
+    "projected": null
+   },
+   "shift": {
+    "whole": 1.8872264074900793,
+    "out": 1.8872264074900793,
+    "projected": null
+   }
+  },
+  {
+   "frame": 49,
+   "kind": "other",
+   "cells": 0,
+   "fuse": {
+    "whole": 1.843808128720238,
+    "out": 1.843808128720238,
+    "projected": null
+   },
+   "shift": {
+    "whole": 1.954444844886739,
+    "out": 1.954444844886739,
+    "projected": null
+   }
+  },
+  {
+   "frame": 50,
+   "kind": "other",
+   "cells": 0,
+   "fuse": {
+    "whole": 1.8485265661168984,
+    "out": 1.8485265661168984,
+    "projected": null
+   },
+   "shift": {
+    "whole": 1.9724902602099867,
+    "out": 1.9724902602099867,
+    "projected": null
+   }
+  },
+  {
+   "frame": 51,
+   "kind": "other",
+   "cells": 0,
+   "fuse": {
+    "whole": 1.8852138620205026,
+    "out": 1.8852138620205026,
+    "projected": null
+   },
+   "shift": {
+    "whole": 1.9435079261739419,
+    "out": 1.9435079261739419,
+    "projected": null
+   }
+  },
+  {
+   "frame": 52,
+   "kind": "other",
+   "cells": 0,
+   "fuse": {
+    "whole": 1.7629071593915342,
+    "out": 1.7629071593915342,
+    "projected": null
+   },
+   "shift": {
+    "whole": 1.875279986669147,
+    "out": 1.875279986669147,
+    "projected": null
+   }
+  },
+  {
+   "frame": 53,
+   "kind": "other",
+   "cells": 0,
+   "fuse": {
+    "whole": 1.854254828559028,
+    "out": 1.854254828559028,
+    "projected": null
+   },
+   "shift": {
+    "whole": 1.9348593414145172,
+    "out": 1.9348593414145172,
+    "projected": null
+   }
+  },
+  {
+   "frame": 54,
+   "kind": "other",
+   "cells": 0,
+   "fuse": {
+    "whole": 1.803233959056713,
+    "out": 1.803233959056713,
+    "projected": null
+   },
+   "shift": {
+    "whole": 1.8863854786706349,
+    "out": 1.8863854786706349,
+    "projected": null
+   }
+  },
+  {
+   "frame": 55,
+   "kind": "other",
+   "cells": 0,
+   "fuse": {
+    "whole": 1.7886349309689153,
+    "out": 1.7886349309689153,
+    "projected": null
+   },
+   "shift": {
+    "whole": 1.8079365725239749,
+    "out": 1.8079365725239749,
+    "projected": null
+   }
+  },
+  {
+   "frame": 56,
+   "kind": "other",
+   "cells": 0,
+   "fuse": {
+    "whole": 1.7817434482473546,
+    "out": 1.7817434482473546,
+    "projected": null
+   },
+   "shift": {
+    "whole": 1.7806360961268188,
+    "out": 1.7806360961268188,
+    "projected": null
+   }
+  },
+  {
+   "frame": 57,
+   "kind": "other",
+   "cells": 0,
+   "fuse": {
+    "whole": 1.8807931728463956,
+    "out": 1.8807931728463956,
+    "projected": null
+   },
+   "shift": {
+    "whole": 1.907095127004795,
+    "out": 1.907095127004795,
+    "projected": null
+   }
+  },
+  {
+   "frame": 58,
+   "kind": "other",
+   "cells": 0,
+   "fuse": {
+    "whole": 1.9722089817915014,
+    "out": 1.9722089817915014,
+    "projected": null
+   },
+   "shift": {
+    "whole": 1.9724092029389881,
+    "out": 1.9724092029389881,
+    "projected": null
+   }
+  },
+  {
+   "frame": 59,
+   "kind": "other",
+   "cells": 0,
+   "fuse": {
+    "whole": 1.9463497747189151,
+    "out": 1.9463497747189151,
+    "projected": null
+   },
+   "shift": {
+    "whole": 1.9011098064442793,
+    "out": 1.9011098064442793,
+    "projected": null
+   }
+  },
+  {
+   "frame": 60,
+   "kind": "other",
+   "cells": 0,
+   "fuse": {
+    "whole": 1.8702273091311177,
+    "out": 1.8702273091311177,
+    "projected": null
+   },
+   "shift": {
+    "whole": 1.9006024718915342,
+    "out": 1.9006024718915342,
+    "projected": null
+   }
+  },
+  {
+   "frame": 61,
+   "kind": "other",
+   "cells": 0,
+   "fuse": {
+    "whole": 1.8859013956059856,
+    "out": 1.8859013956059856,
+    "projected": null
+   },
+   "shift": {
+    "whole": 1.9660609008143188,
+    "out": 1.9660609008143188,
+    "projected": null
+   }
+  },
+  {
+   "frame": 62,
+   "kind": "other",
+   "cells": 0,
+   "fuse": {
+    "whole": 1.8475474201182212,
+    "out": 1.8475474201182212,
+    "projected": null
+   },
+   "shift": {
+    "whole": 1.9591316344246033,
+    "out": 1.9591316344246033,
+    "projected": null
+   }
+  },
+  {
+   "frame": 63,
+   "kind": "other",
+   "cells": 0,
+   "fuse": {
+    "whole": 1.7958713107638888,
+    "out": 1.7958713107638888,
+    "projected": null
+   },
+   "shift": {
+    "whole": 1.8674083891369047,
+    "out": 1.8674083891369047,
+    "projected": null
+   }
+  },
+  {
+   "frame": 64,
+   "kind": "roof",
+   "cells": 23,
+   "fuse": {
+    "whole": 1.7727922712053572,
+    "out": 1.7788368496192897,
+    "projected": 1.513926630434783
+   },
+   "shift": {
+    "whole": 1.9502912248883928,
+    "out": 1.9498747488367172,
+    "projected": 1.9681272644927537
+   }
+  },
+  {
+   "frame": 65,
+   "kind": "roof",
+   "cells": 23,
+   "fuse": {
+    "whole": 1.8441326807415674,
+    "out": 1.8420913309010152,
+    "projected": 1.9315557065217386
+   },
+   "shift": {
+    "whole": 2.0851217602926586,
+    "out": 2.0723376692047375,
+    "projected": 2.6326143568840576
+   }
+  },
+  {
+   "frame": 66,
+   "kind": "roof",
+   "cells": 23,
+   "fuse": {
+    "whole": 1.8513716440352181,
+    "out": 1.8609173408417938,
+    "projected": 1.442566802536232
+   },
+   "shift": {
+    "whole": 2.0142179620329035,
+    "out": 2.0202989504018616,
+    "projected": 1.7537930253623186
+   }
+  },
+  {
+   "frame": 67,
+   "kind": "roof",
+   "cells": 23,
+   "fuse": {
+    "whole": 1.8260275220114088,
+    "out": 1.8403295526649746,
+    "projected": 1.2135275135869565
+   },
+   "shift": {
+    "whole": 1.8978936735284393,
+    "out": 1.912809988367174,
+    "projected": 1.2590862771739129
+   }
+  },
+  {
+   "frame": 68,
+   "kind": "roof",
+   "cells": 33,
+   "fuse": {
+    "whole": 1.8237953791542658,
+    "out": 1.832657919337607,
+    "projected": 1.561947601010101
+   },
+   "shift": {
+    "whole": 1.9456622411334326,
+    "out": 1.9552500667735042,
+    "projected": 1.6623855744949492
+   }
+  },
+  {
+   "frame": 69,
+   "kind": "roof",
+   "cells": 33,
+   "fuse": {
+    "whole": 1.9468768084490744,
+    "out": 1.9646935096153846,
+    "projected": 1.4204742739898992
+   },
+   "shift": {
+    "whole": 2.075984894283234,
+    "out": 2.093172743055556,
+    "projected": 1.5681620896464648
+   }
+  },
+  {
+   "frame": 70,
+   "kind": "roof",
+   "cells": 33,
+   "fuse": {
+    "whole": 1.964295402405754,
+    "out": 1.9826395566239317,
+    "projected": 1.4223090277777777
+   },
+   "shift": {
+    "whole": 2.0706593346974205,
+    "out": 2.0852347088675214,
+    "projected": 1.6400232796717171
+   }
+  },
+  {
+   "frame": 71,
+   "kind": "roof",
+   "cells": 33,
+   "fuse": {
+    "whole": 1.961906634941303,
+    "out": 1.9547349091880342,
+    "projected": 2.1737985321969697
+   },
+   "shift": {
+    "whole": 1.9114667297040342,
+    "out": 1.8998884882478633,
+    "projected": 2.253551136363636
+   }
+  },
+  {
+   "frame": 72,
+   "kind": "roof",
+   "cells": 33,
+   "fuse": {
+    "whole": 2.4668956938244047,
+    "out": 2.4969554620726493,
+    "projected": 1.5787661773989898
+   },
+   "shift": {
+    "whole": 2.142317837508267,
+    "out": 2.1682869257478634,
+    "projected": 1.3750493213383839
+   }
+  },
+  {
+   "frame": 73,
+   "kind": "roof",
+   "cells": 33,
+   "fuse": {
+    "whole": 1.9698970734126984,
+    "out": 1.991028311965812,
+    "projected": 1.345565025252525
+   },
+   "shift": {
+    "whole": 1.899133429956184,
+    "out": 1.9193913595085472,
+    "projected": 1.300603693181818
+   }
+  },
+  {
+   "frame": 74,
+   "kind": "roof",
+   "cells": 33,
+   "fuse": {
+    "whole": 1.9051122917700065,
+    "out": 1.9300457398504272,
+    "projected": 1.1684422348484849
+   },
+   "shift": {
+    "whole": 1.8432568746899802,
+    "out": 1.8619661458333334,
+    "projected": 1.2904829545454544
+   }
+  },
+  {
+   "frame": 75,
+   "kind": "roof",
+   "cells": 33,
+   "fuse": {
+    "whole": 1.7903300290385253,
+    "out": 1.8095789930555555,
+    "projected": 1.2216106376262625
+   },
+   "shift": {
+    "whole": 1.750256089306382,
+    "out": 1.7701649305555553,
+    "projected": 1.1620403251262625
+   }
+  },
+  {
+   "frame": 76,
+   "kind": "roof",
+   "cells": 33,
+   "fuse": {
+    "whole": 1.886228854063327,
+    "out": 1.9087917334401707,
+    "projected": 1.219598327020202
+   },
+   "shift": {
+    "whole": 1.7219793733465607,
+    "out": 1.7448684561965813,
+    "projected": 1.0457110164141414
+   }
+  },
+  {
+   "frame": 77,
+   "kind": "roof",
+   "cells": 33,
+   "fuse": {
+    "whole": 1.8416980561755956,
+    "out": 1.862440237713675,
+    "projected": 1.2288608743686869
+   },
+   "shift": {
+    "whole": 1.7907333777695107,
+    "out": 1.809223090277778,
+    "projected": 1.2444464172979797
+   }
+  },
+  {
+   "frame": 78,
+   "kind": "roof",
+   "cells": 33,
+   "fuse": {
+    "whole": 1.9332843760333998,
+    "out": 1.954636752136752,
+    "projected": 1.3024187184343434
+   },
+   "shift": {
+    "whole": 1.8495218589823081,
+    "out": 1.8696941773504272,
+    "projected": 1.253521543560606
+   }
+  },
+  {
+   "frame": 79,
+   "kind": "roof",
+   "cells": 33,
+   "fuse": {
+    "whole": 1.8086518787202381,
+    "out": 1.8314620058760682,
+    "projected": 1.1347163036616161
+   },
+   "shift": {
+    "whole": 1.759908363301918,
+    "out": 1.7807011217948718,
+    "projected": 1.1455768623737375
+   }
+  },
+  {
+   "frame": 80,
+   "kind": "roof",
+   "cells": 33,
+   "fuse": {
+    "whole": 1.888142257771164,
+    "out": 1.9114039129273503,
+    "projected": 1.20086608270202
+   },
+   "shift": {
+    "whole": 1.7007701409556875,
+    "out": 1.720212673611111,
+    "projected": 1.1263316761363635
+   }
+  },
+  {
+   "frame": 81,
+   "kind": "roof",
+   "cells": 31,
+   "fuse": {
+    "whole": 1.7949606274801588,
+    "out": 1.8128451786932789,
+    "projected": 1.231308803763441
+   },
+   "shift": {
+    "whole": 1.754278919684193,
+    "out": 1.7723000095957009,
+    "projected": 1.186323924731183
+   }
+  },
+  {
+   "frame": 82,
+   "kind": "roof",
+   "cells": 31,
+   "fuse": {
+    "whole": 1.8932556475281086,
+    "out": 1.9129176795462297,
+    "projected": 1.2735845094086025
+   },
+   "shift": {
+    "whole": 1.8510842298073744,
+    "out": 1.868200046379222,
+    "projected": 1.3116599462365592
+   }
+  },
+  {
+   "frame": 83,
+   "kind": "roof",
+   "cells": 31,
+   "fuse": {
+    "whole": 1.7910243443080358,
+    "out": 1.8079756935559534,
+    "projected": 1.256783434139785
+   },
+   "shift": {
+    "whole": 1.7406935918898807,
+    "out": 1.757742864530024,
+    "projected": 1.2033665154569892
+   }
+  },
+  {
+   "frame": 84,
+   "kind": "roof",
+   "cells": 31,
+   "fuse": {
+    "whole": 1.8762539656704695,
+    "out": 1.8961961707821564,
+    "projected": 1.2477528561827957
+   },
+   "shift": {
+    "whole": 1.6926938011532737,
+    "out": 1.7098869706371544,
+    "projected": 1.1508316532258067
+   }
+  },
+  {
+   "frame": 85,
+   "kind": "roof",
+   "cells": 34,
+   "fuse": {
+    "whole": 1.7768067052124668,
+    "out": 1.7949192013175905,
+    "projected": 1.2579369638480393
+   },
+   "shift": {
+    "whole": 1.7432202535962302,
+    "out": 1.7635639250727244,
+    "projected": 1.1604339001225492
+   }
+  },
+  {
+   "frame": 86,
+   "kind": "roof",
+   "cells": 33,
+   "fuse": {
+    "whole": 1.8853210772156084,
+    "out": 1.9080405315170939,
+    "projected": 1.2140644728535352
+   },
+   "shift": {
+    "whole": 1.8286701182208995,
+    "out": 1.8467765090811967,
+    "projected": 1.2937085700757573
+   }
+  },
+  {
+   "frame": 87,
+   "kind": "roof",
+   "cells": 33,
+   "fuse": {
+    "whole": 1.7807165075231484,
+    "out": 1.8008099626068377,
+    "projected": 1.1870462436868687
+   },
+   "shift": {
+    "whole": 1.720953724371693,
+    "out": 1.739022435897436,
+    "projected": 1.1871054292929295
+   }
+  },
+  {
+   "frame": 88,
+   "kind": "roof",
+   "cells": 33,
+   "fuse": {
+    "whole": 1.8411784500041335,
+    "out": 1.8603685897435898,
+    "projected": 1.2741970486111112
+   },
+   "shift": {
+    "whole": 1.661752529245205,
+    "out": 1.6792875267094016,
+    "projected": 1.143673058712121
+   }
+  },
+  {
+   "frame": 89,
+   "kind": "roof",
+   "cells": 33,
+   "fuse": {
+    "whole": 1.7415974934895833,
+    "out": 1.7643509615384616,
+    "projected": 1.0693359375
+   },
+   "shift": {
+    "whole": 1.7163508985408398,
+    "out": 1.737022903311966,
+    "projected": 1.105587121212121
+   }
+  },
+  {
+   "frame": 90,
+   "kind": "other",
+   "cells": 0,
+   "fuse": {
+    "whole": 1.878814858734292,
+    "out": 1.878814858734292,
+    "projected": null
+   },
+   "shift": {
+    "whole": 1.8245965866815477,
+    "out": 1.8245965866815477,
+    "projected": null
+   }
+  },
+  {
+   "frame": 91,
+   "kind": "other",
+   "cells": 0,
+   "fuse": {
+    "whole": 1.737031482514881,
+    "out": 1.737031482514881,
+    "projected": null
+   },
+   "shift": {
+    "whole": 1.7010908177290012,
+    "out": 1.7010908177290012,
+    "projected": null
+   }
+  },
+  {
+   "frame": 92,
+   "kind": "other",
+   "cells": 0,
+   "fuse": {
+    "whole": 1.8420972067212302,
+    "out": 1.8420972067212302,
+    "projected": null
+   },
+   "shift": {
+    "whole": 1.6649654327876984,
+    "out": 1.6649654327876984,
+    "projected": null
+   }
+  },
+  {
+   "frame": 93,
+   "kind": "other",
+   "cells": 0,
+   "fuse": {
+    "whole": 1.7589686156580686,
+    "out": 1.7589686156580686,
+    "projected": null
+   },
+   "shift": {
+    "whole": 1.7306621894634588,
+    "out": 1.7306621894634588,
+    "projected": null
+   }
+  },
+  {
+   "frame": 94,
+   "kind": "other",
+   "cells": 0,
+   "fuse": {
+    "whole": 1.8434493453414351,
+    "out": 1.8434493453414351,
+    "projected": null
+   },
+   "shift": {
+    "whole": 1.8322757135623349,
+    "out": 1.8322757135623349,
+    "projected": null
+   }
+  },
+  {
+   "frame": 95,
+   "kind": "other",
+   "cells": 0,
+   "fuse": {
+    "whole": 1.7586408342633928,
+    "out": 1.7586408342633928,
+    "projected": null
+   },
+   "shift": {
+    "whole": 1.7255326528397819,
+    "out": 1.7255326528397819,
+    "projected": null
+   }
+  }
+ ]
+}

@@ -49,6 +49,13 @@
       "limitation": "未证实车顶承力压溃可控。",
       "evidence": "https://github.com/AAAAyano206/epic-scene-replication/tree/main/research/2026-12-29-coupled/review/original.json",
       "release": false
+    },
+    "coupled_field": {
+      "report": "https://github.com/AAAAyano206/epic-scene-replication/tree/main/research/2026-12-29-coupled",
+      "experiment": "84 条局部条件正时和错时，解码区域对照",
+      "limitation": "正时投影顶框变化 1.35，错时 1.40，无法确认结构压溃。",
+      "evidence": "https://github.com/AAAAyano206/epic-scene-replication/tree/main/research/2026-12-29-coupled/review/fuse-local.json",
+      "release": false
     }
   }
 ]
