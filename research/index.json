@@ -21,6 +21,13 @@
       "experiment": "保留同一驾驶输入的有无双车接触、有无路墩、禁用顶棚塑性成对反事实",
       "limitation": "只用于诊断，任一去除接触均丢失翻转。轮心失真，禁止当作合格监督或训练集。本轮未训练世界模型。",
       "release": false
+    },
+    "reframe_cosmos": {
+      "report": "https://github.com/AAAAyano206/epic-scene-replication/tree/main/research/2026-12-29-reframe",
+      "experiment": "Cosmos3-Nano-Sim-Transfer 完成六次同种子条件对照",
+      "limitation": "机盖多出器材，部分条件提前冒火星，物理因果未过。",
+      "evidence": "https://github.com/AAAAyano206/epic-scene-replication/tree/main/research/2026-12-29-reframe/trace/cosmos-jobs.json",
+      "release": false
     }
   }
 ]
