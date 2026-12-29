@@ -55,5 +55,12 @@
     "limitation": "正时投影顶框变化 1.35，错时 1.40，无法确认结构压溃。",
     "evidence": "https://github.com/AAAAyano206/epic-scene-replication/tree/main/research/2026-12-29-coupled/review/fuse-local.json",
     "release": false
+  },
+  "coupled_load": {
+    "report": "https://github.com/AAAAyano206/epic-scene-replication/tree/main/research/2026-12-29-coupled",
+    "experiment": "低机位空操作与末步单因素对照，223 行被写入",
+    "limitation": "投影区响应与结构变形分开评判。",
+    "evidence": "https://github.com/AAAAyano206/epic-scene-replication/tree/main/research/2026-12-29-coupled/review/driven-local.json",
+    "release": false
   }
 }
