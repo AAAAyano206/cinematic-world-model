@@ -6,7 +6,7 @@ from fitted import classify_parts
 def report(key):
     return json.loads((Path('out/dev')/(key+'.json')).read_text())['mean']
 def loop(parent,tag,steps):
-    b=np.load('align.npz');tr=np.flatnonzero(b['group']==0)
+    b=np.load('robust.npz' if parent.startswith('rob') else 'align.npz');tr=np.flatnonzero(b['group']==0)
     V,K=cams(b,768);frames={i:load(b['ids'][i],768)for i in tr}
     start=time.monotonic();rng=np.random.default_rng(2912);t.manual_seed(2912)
     base=report('ba-glass'); record=[];keys=['other','wheel','glass','shell']
