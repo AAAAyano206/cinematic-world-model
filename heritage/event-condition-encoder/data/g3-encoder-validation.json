@@ -1,0 +1,60 @@
+{
+  "held_out_gains": [
+    0.6,
+    1.0,
+    1.4,
+    1.8,
+    2.2,
+    2.5,
+    2.55
+  ],
+  "training_gains": [
+    0.0,
+    0.2,
+    0.4,
+    0.8,
+    1.2,
+    1.6,
+    2.0,
+    2.4,
+    2.6
+  ],
+  "causal": {
+    "rmse_mm": 5.334478378295898,
+    "mae_mm": 4.372623920440674,
+    "nrmse_rmse_over_std": 0.45241242829053135,
+    "nrmse_over_zero_predictor": 0.4023948858151063,
+    "zero_predictor_rmse_mm": 13.256824493408203,
+    "positive_rmse_mm": 3.104593515396118,
+    "positive_mae_mm": 2.120020866394043,
+    "peak_abs_error_mm": 24.843372344970703,
+    "pred_peak_mm": 54.19705581665039,
+    "true_peak_mm": 56.017276763916016,
+    "detect_f1_threshold_0p05_mm": 0.46430859013593334,
+    "precision": 0.3023449809991658,
+    "recall": 1.0,
+    "tp": 3262,
+    "fp": 7527,
+    "fn": 0,
+    "correlation": 0.9260479800084945
+  },
+  "time_reverse": {
+    "rmse_mm": 13.200684547424316,
+    "mae_mm": 8.888144493103027,
+    "nrmse_rmse_over_std": 1.1195384679964409,
+    "nrmse_over_zero_predictor": 0.9957652041020983,
+    "zero_predictor_rmse_mm": 13.256824493408203,
+    "positive_rmse_mm": 3.232659339904785,
+    "positive_mae_mm": 2.527892589569092,
+    "peak_abs_error_mm": 43.96345138549805,
+    "pred_peak_mm": 49.781951904296875,
+    "true_peak_mm": 56.017276763916016,
+    "detect_f1_threshold_0p05_mm": 0.46975806451612906,
+    "precision": 0.3069828722002635,
+    "recall": 1.0,
+    "tp": 3262,
+    "fp": 7364,
+    "fn": 0,
+    "correlation": 0.5882056099354559
+  }
+}
