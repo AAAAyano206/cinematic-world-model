@@ -1,0 +1,2 @@
+{"step": 6, "sigma": 0.8351648449897766, "error": "AssertionError()"}
+Video job: 731541b0-36d5-406f-b8be-2e586d0c43b2
