@@ -157,6 +157,144 @@
       "independent_contact"
     ]
   },
+  "steer": {
+    "peak_mm": [
+      109.93936157226562,
+      90.301513671875,
+      0.0,
+      0.003814697265625,
+      0.0,
+      0.0
+    ],
+    "roof_min_mm": -29.379308700561523,
+    "roof_frame": 343,
+    "roof_car": "A",
+    "roof_negative_frames": 139,
+    "events": [
+      109,
+      182,
+      340
+    ],
+    "slide_m": 22.06715451273398,
+    "final_dent_mm": 9.870671272277832,
+    "frozen_from": 114,
+    "blocked": [
+      "event_time",
+      "roof_centers",
+      "rubber_centers",
+      "independent_contact"
+    ]
+  },
+  "top": {
+    "peak_mm": [
+      109.93238830566406,
+      90.50750732421875,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "roof_min_mm": -29.57886505126953,
+    "roof_frame": 341,
+    "roof_car": "A",
+    "roof_negative_frames": 140,
+    "events": [
+      109,
+      182,
+      339
+    ],
+    "slide_m": 22.102580479084033,
+    "final_dent_mm": 9.952482223510742,
+    "frozen_from": 114,
+    "blocked": [
+      "roof_centers",
+      "independent_contact"
+    ]
+  },
+  "road": {
+    "peak_mm": [
+      109.7470474243164,
+      92.87643432617188,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "roof_min_mm": -29.372512817382812,
+    "roof_frame": 371,
+    "roof_car": "A",
+    "roof_negative_frames": 109,
+    "events": [
+      109,
+      182,
+      365
+    ],
+    "slide_m": 0.0,
+    "final_dent_mm": 9.954155921936035,
+    "frozen_from": 114,
+    "blocked": [
+      "event_time",
+      "slide_regression",
+      "roof_centers",
+      "independent_contact"
+    ]
+  },
+  "both": {
+    "peak_mm": [
+      109.7470474243164,
+      92.87643432617188,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "roof_min_mm": -29.378414154052734,
+    "roof_frame": 371,
+    "roof_car": "A",
+    "roof_negative_frames": 109,
+    "events": [
+      109,
+      182,
+      365
+    ],
+    "slide_m": 0.0,
+    "final_dent_mm": 9.954155921936035,
+    "frozen_from": 114,
+    "blocked": [
+      "event_time",
+      "slide_regression",
+      "roof_centers",
+      "independent_contact"
+    ]
+  },
+  "matched": {
+    "peak_mm": [
+      109.78166961669922,
+      92.21649169921875,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "roof_min_mm": -28.134763717651367,
+    "roof_frame": 383,
+    "roof_car": "A",
+    "roof_negative_frames": 36,
+    "events": [
+      109,
+      182,
+      372
+    ],
+    "slide_m": 0.0,
+    "final_dent_mm": 9.933173179626465,
+    "frozen_from": 114,
+    "blocked": [
+      "event_time",
+      "slide_regression",
+      "roof_centers",
+      "independent_contact"
+    ]
+  },
   "hazard": {
     "peak_mm": [
       109.93238830566406,
@@ -231,6 +369,7 @@
     "final_dent_mm": 9.952482223510742,
     "frozen_from": 114,
     "blocked": [
+      "event_time",
       "slide_regression",
       "roof_centers",
       "independent_contact"
@@ -258,6 +397,7 @@
     "final_dent_mm": 9.952482223510742,
     "frozen_from": 114,
     "blocked": [
+      "event_time",
       "slide_regression",
       "roof_centers",
       "independent_contact"

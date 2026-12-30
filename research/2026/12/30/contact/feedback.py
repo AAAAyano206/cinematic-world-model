@@ -19,7 +19,7 @@ def compare(left,right):
             'peak_frame':int(np.argmax(mae)),'absolute_difference_8bit':mae}
 report={}
 for k,tag in [('skin30',None),('fit33',None),('brake32','new'),('carry','test4'),('plate','test4'),('rigid','contact1'),
-              ('hazard','nearestsoft1'),('near','nearestsoft1'),('hull','hull1'),('dense','dense1'),('bound','anchorbase1'),('exact','anchor1')]:
+              ('steer','steer-1968-x1'),('top', 'top1'),('road', 'road1'),('both', 'both1'),('matched', 'matched1'),('hazard','nearestsoft1'),('near','nearestsoft1'),('hull','hull1'),('dense','dense1'),('bound','anchorbase1'),('exact','anchor1')]:
     p=d/k
     if not p.exists():continue
     sol=d/'solver'/tag if tag else ref
@@ -34,6 +34,7 @@ for k,tag in [('skin30',None),('fit33',None),('brake32','new'),('carry','test4')
     gaps=x[:,:,6]
     f,c=np.unravel_index(gaps.argmin(),gaps.shape)
     reason=[]
+    if data['events']!=[109,182,339]:reason.append('event_time')
     if data['inverted_m']<22.:reason.append('slide_regression')
     if gaps.min() < -.001:reason.append('roof_centers')
     if x[:,:,2:6].max()>.001:reason.append('rubber_centers')
