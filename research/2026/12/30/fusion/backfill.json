@@ -1,0 +1,106 @@
+{
+  "inputs": {
+    "union.mp4": "8d114ac4895209350b351770a6de0ba3ebabeaacd5fd75a13152e45e36b2cd4f",
+    "../2026-12-29-coupled/inputs/action.txt": "f71f9393ce3fae3412383e9ccd3ddcdc42128917c27b0faccfc62d2586f03a58",
+    "../2026-12-29-coupled/inputs/hero.png": "c0b0056e522472deb36c02ac97c20bc515ed56dc6c052947dadc6504839bf16b",
+    "../2026-12-29-coupled/inputs/landing.png": "071ad2025d68b7143c9fd7a22a67357527fbde90ddb8645d9dcd9b8e3cde43a3"
+  },
+  "motion": "b482863b2b8404f0cf2e26c2597ff09ca3624e80060a702e5346cc66dc5b50cf",
+  "physical_veto": [
+    "roof_centers",
+    "independent_contact"
+  ],
+  "visual_pass": null,
+  "legacy": {
+    "config": "fbfed2028cfea896f6b2ec18e471ce282d66125b6583bc9689c4a605ba84502c",
+    "door": {
+      "count": 15,
+      "first_load_P": 109,
+      "sample_P": [
+        280,
+        345
+      ],
+      "first_sample_minus_load_ms": 1425.0,
+      "condition_F": [
+        56,
+        73
+      ]
+    },
+    "wheel": {
+      "count": 2,
+      "first_load_P": 182,
+      "sample_P": [
+        183,
+        190
+      ],
+      "first_sample_minus_load_ms": 8.33,
+      "condition_F": [
+        35,
+        39
+      ]
+    },
+    "roof": {
+      "count": 30,
+      "first_load_P": 339,
+      "sample_P": [
+        356,
+        430
+      ],
+      "first_sample_minus_load_ms": 141.67,
+      "condition_F": [
+        69,
+        90
+      ]
+    },
+    "job": "c0bcf437-d961-4c4a-9e83-fca59e7c12af",
+    "source": "144d0fb5bab486da88cf2e83dd9e8bf6cdb722f09621ec029ee4eb1864f60ce7",
+    "normal": "48b2a12c29fdd559a657bdfe6951c03022c4cdf150d80c2b35f9a84a2f876ac4",
+    "slow": "0595170bc245376ccfe1373af55ebdd501efb9bbd84b34164c09c4e75dac83ac"
+  },
+  "memory": {
+    "config": "507d1692c6b0c33f53a8d0be31324461f1e03116f6c89c019c4d56c16348d85f",
+    "door": {
+      "count": 14,
+      "first_load_P": 109,
+      "sample_P": [
+        280,
+        345
+      ],
+      "first_sample_minus_load_ms": 1425.0,
+      "condition_F": [
+        56,
+        73
+      ]
+    },
+    "wheel": {
+      "count": 2,
+      "first_load_P": 182,
+      "sample_P": [
+        183,
+        190
+      ],
+      "first_sample_minus_load_ms": 8.33,
+      "condition_F": [
+        35,
+        39
+      ]
+    },
+    "roof": {
+      "count": 30,
+      "first_load_P": 339,
+      "sample_P": [
+        356,
+        430
+      ],
+      "first_sample_minus_load_ms": 141.67,
+      "condition_F": [
+        69,
+        90
+      ]
+    },
+    "job": "7229828b-854e-4ab5-b930-5ea14239deac",
+    "source": "8d72be4854e85a4c3db9164852d0e5efd00b018eb16388fed5c57752bf52b4a3",
+    "normal": "b82c09b83338e221cd0f9c8bf1343e04c40c33fc0993ea7bb0e3670ad3a295a3",
+    "slow": "6a09b1a87ac91d8bb683f324a3ee05a1f5476b77fa6dc475c72248c4b1e3a85d"
+  }
+}

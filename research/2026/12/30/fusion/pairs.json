@@ -61,6 +61,24 @@
     "seconds": 62.9315767288208,
     "camera": "1c9822e571eb9da1830a0e19ef3d8ec0506ee9f57116281528840dceea4194e5"
   },
+  "legacy": {
+    "width": 1344,
+    "height": 768,
+    "fps": 24,
+    "count": 96,
+    "normal": "48b2a12c29fdd559a657bdfe6951c03022c4cdf150d80c2b35f9a84a2f876ac4",
+    "slow": "0595170bc245376ccfe1373af55ebdd501efb9bbd84b34164c09c4e75dac83ac",
+    "packet_match": true
+  },
+  "memory": {
+    "width": 1344,
+    "height": 768,
+    "fps": 24,
+    "count": 96,
+    "normal": "b82c09b83338e221cd0f9c8bf1343e04c40c33fc0993ea7bb0e3670ad3a295a3",
+    "slow": "6a09b1a87ac91d8bb683f324a3ee05a1f5476b77fa6dc475c72248c4b1e3a85d",
+    "packet_match": true
+  },
   "motion": {
     "width": 1536,
     "height": 864,
@@ -68,6 +86,15 @@
     "count": 480,
     "normal": "fddec015e8b52a8ed42090083c33bc9b17bc7d80b6c7fddd5e2760f003559427",
     "slow": "cd757b5656f21a475a1780ec5468dd8ee0518c2d327db07e4152edea72489441",
+    "packet_match": true
+  },
+  "neural": {
+    "width": 1536,
+    "height": 864,
+    "fps": 24,
+    "count": 96,
+    "normal": "a959ee337441b8851bc19c946d6b0b2d9cb1a8401abe1fc83d8640891f838e92",
+    "slow": "0fbe2f23d1f99ba8cd9bab09964b41f4c8097d9f5cd72587bbfa1b088fe74deb",
     "packet_match": true
   },
   "safe30": {
