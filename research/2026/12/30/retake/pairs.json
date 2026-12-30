@@ -1,0 +1,86 @@
+{
+  "arc30": {
+    "width": 1536,
+    "height": 864,
+    "fps": 120,
+    "count": 480,
+    "normal": "e97c181d02ea31e4cb7550517a45eafa86d897194391e4aef87d93527dfb40eb",
+    "slow": "4f0d64a8a22eda92deab84b8908adfdf9865093a50e03c76ea262d155e1ec40c",
+    "packet_match": true,
+    "seconds": 47.95563817024231,
+    "camera": "1b39fb87f127f39d500b31c44ed767404eeb0c3fbd8325d509e7bfa9990b4ea0"
+  },
+  "cameras": {
+    "width": 1536,
+    "height": 864,
+    "fps": 120,
+    "count": 480,
+    "normal": "425e6caa9f9829204fd8000c7643a36aa27b1fc3e671eda5bb23e6c050f59e03",
+    "slow": "6f58e37862ffa1602a25ba68e5e79463ea4e82cf0924f6f6b0cc61a05ddafbd0",
+    "packet_match": true
+  },
+  "crane30": {
+    "width": 1536,
+    "height": 864,
+    "fps": 120,
+    "count": 480,
+    "normal": "e21f0c1a15b15cc28f60c49031a191970f9457a843c7c0965610dbca16259404",
+    "slow": "7b50100b8fe0e5be7e63d682b8a3526674f8a8c8ba8dd69a3a72119b5d40fae0",
+    "packet_match": true,
+    "seconds": 50.622164726257324,
+    "camera": "426f0168acd00ddfe042e61f0fee38b1b862baa945a65dfa9d845127921d7338"
+  },
+  "dive30": {
+    "width": 1536,
+    "height": 864,
+    "fps": 120,
+    "count": 480,
+    "normal": "424a8381759b56d2218af5013454a2f3fa5230250f4f10f2974a1f14cd0f1bc0",
+    "slow": "58992c2b6e70ff4d7d2a9b007ef66ec3e198e87ac349ead49d70f07b0c21c7fa",
+    "packet_match": true,
+    "seconds": 48.5142548084259,
+    "camera": "abae948e537e00452482c8b8261a942d9e985439d72dd06859e2c4da84424e52"
+  },
+  "nose30": {
+    "width": 1536,
+    "height": 864,
+    "fps": 120,
+    "count": 480,
+    "normal": "37a03ff397190addc0c695bb47aa5d395be973825cfed03f0b96290f0afad5a2",
+    "slow": "9adbe31fbdef794ec4acb8d2d61304813ec890ad6d1540b7ebb111540db841c8",
+    "packet_match": true,
+    "seconds": 50.95645308494568,
+    "camera": "da908d393f237c3bf0693ca2cff23997f295a31653f3bf9868a8283bf2167bec"
+  },
+  "rear30": {
+    "width": 1536,
+    "height": 864,
+    "fps": 120,
+    "count": 480,
+    "normal": "8cda7065d697ad6b647adbe1612543ee2d9e30052ef25b3d07f437a818130b1f",
+    "slow": "12e45661f03809d725652eed602f744c25d38174196e0d4136676db08e142b71",
+    "packet_match": true,
+    "seconds": 50.843242168426514,
+    "camera": "97b31b2ba4baf6c6f16d253998ac8065c47c7194ce8a9648e5d0de69012f0055"
+  },
+  "revision": {
+    "width": 1536,
+    "height": 864,
+    "fps": 120,
+    "count": 480,
+    "normal": "55a8c97c33e2755b35d4a12695a882dd899252f49e45396b2b89a08889163e86",
+    "slow": "e7bae4bef0c1c29225b5e514a274ccd14d40e3854627caf09e53a6b399be36d1",
+    "packet_match": true
+  },
+  "road30": {
+    "width": 1536,
+    "height": 864,
+    "fps": 120,
+    "count": 480,
+    "normal": "98c93303232d9438d8c192dd7be3a916fa998f9c2bb6beab2c0baffc6e765fae",
+    "slow": "19d7fecb0a3ec2f2f255b31a1b3fb1a15101a22baa0b7260fc9522395a7588d8",
+    "packet_match": true,
+    "seconds": 53.36114430427551,
+    "camera": "7e4968230e9188c53ce7c9da51381969d33a1118f737c61b222883f777c95b5a"
+  }
+}
