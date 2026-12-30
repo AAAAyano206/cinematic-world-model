@@ -189,6 +189,15 @@
     "slow": "2d3302ef03d16c51a6f094c2385729b30f9da3d6f57e34e56784dbe9b8961d6a",
     "packet_match": true
   },
+  "repeat": {
+    "width": 1344,
+    "height": 768,
+    "fps": 24,
+    "count": 96,
+    "normal": "44f09310904d1d4f7c995e4a1721192b576c87d9d7de4ca2bdd2866d08e0dc11",
+    "slow": "126731d15c6efd0b9a0cdbff45ea99cc8ebe84bd5cefd12a257eeaaf1af43a71",
+    "packet_match": true
+  },
   "revision": {
     "width": 1536,
     "height": 864,
@@ -208,6 +217,15 @@
     "packet_match": true,
     "seconds": 53.36114430427551,
     "camera": "7e4968230e9188c53ce7c9da51381969d33a1118f737c61b222883f777c95b5a"
+  },
+  "seeds": {
+    "width": 1536,
+    "height": 864,
+    "fps": 24,
+    "count": 96,
+    "normal": "111220d4287c74cdc74e3cf27264a4420160b53535a3e228f76c373b6583a3d0",
+    "slow": "20769be5d8a8f26562bc3676f837ea6e77bb9fc7b1e1313b08821a42f2014e7e",
+    "packet_match": true
   },
   "timing": {
     "width": 1536,
