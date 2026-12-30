@@ -4,8 +4,22 @@ from pathlib import Path
 d=Path(__file__).resolve().parent
 ref=d.parent/'2026-12-29-coupled/cushion'
 def load(p):return json.loads(p.read_text())
+import cv2 as cv
+cv.setNumThreads(1)
+def compare(left,right):
+    streams=[cv.VideoCapture(str(d/s/'source.mp4')) for s in (left,right)]
+    mae=[]
+    for i in range(96):
+        x,y=[c.read()[1] for c in streams]
+        assert x is not None and y is not None and x.shape==y.shape
+        mae.append(round(float(cv.absdiff(x,y).mean()),5))
+    for c in streams:c.release()
+    return {'pair':[left,right],'pre_contact_0_19':float(np.mean(mae[:20])),
+            'trip_35_45':float(np.mean(mae[35:46])),'roof_69_85':float(np.mean(mae[69:86])),
+            'peak_frame':int(np.argmax(mae)),'absolute_difference_8bit':mae}
 report={}
-for k,tag in [('skin30',None),('fit33',None),('brake32','new'),('carry','test4'),('plate','test4'),('rigid','contact1')]:
+for k,tag in [('skin30',None),('fit33',None),('brake32','new'),('carry','test4'),('plate','test4'),('rigid','contact1'),
+              ('hazard','nearestsoft1'),('near','nearestsoft1'),('hull','hull1'),('dense','dense1'),('bound','anchorbase1'),('exact','anchor1')]:
     p=d/k
     if not p.exists():continue
     sol=d/'solver'/tag if tag else ref
@@ -30,9 +44,10 @@ for k,tag in [('skin30',None),('fit33',None),('brake32','new'),('carry','test4')
 for a,b in [('plain','guided')]:
     if not (d/b/'job.json').is_file():continue
     u,v=[load(d/n/'job.json')['steps'] for n in (a,b)]
-    assert u[0]['v0']==v[0]['v0'] and all(i['changed']==0 for i in u)
-    active=[i for i in v if i['changed']]
+    assert u[0]['noise']==v[0]['noise']
+    assert u[1]['v0']==v[1]['v0'] and all(i['changed']==0 for i in u[1:-1])
+    active=[i for i in v[1:-1] if i['changed']]
     assert [i['step'] for i in active]==list(range(6,13)) and all(i['other_changed']==0 for i in active)
-    report[b]=dict(changed=[i['changed'] for i in active],max_cells=max(i['max_cells'] for i in active),
+    report[b]=dict(rgb=compare(a,b),changed=[i['changed'] for i in active],max_cells=max(i['max_cells'] for i in active),
                    outside_step_changes=0,visual='requires independent image review')
 (d/'feedback.json').write_text(json.dumps(report,indent=2)+'\n')
