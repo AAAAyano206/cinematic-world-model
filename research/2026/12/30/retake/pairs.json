@@ -1,4 +1,13 @@
 {
+  "arc": {
+    "width": 1344,
+    "height": 768,
+    "fps": 24,
+    "count": 96,
+    "normal": "917c5b7e08683e5fa96a839f48548599e6b54d2ac229136ddffdc716d721d98d",
+    "slow": "7dbaf34840c575077e6ef05068f225640aed6b16ca3c1e0bfb9829c86e1dbda8",
+    "packet_match": true
+  },
   "arc30": {
     "width": 1536,
     "height": 864,
@@ -96,6 +105,15 @@
     "packet_match": true,
     "seconds": 50.95645308494568,
     "camera": "da908d393f237c3bf0693ca2cff23997f295a31653f3bf9868a8283bf2167bec"
+  },
+  "optics": {
+    "width": 1536,
+    "height": 864,
+    "fps": 24,
+    "count": 96,
+    "normal": "6b3a85749adb0c998bf9a7383539333f2db262bf7596dae1ecd149b080b3fcdf",
+    "slow": "5f1b538830f8e6025471cf6704edb37349133120e51f1d778d7d980bc04e783f",
+    "packet_match": true
   },
   "plain": {
     "width": 1344,
