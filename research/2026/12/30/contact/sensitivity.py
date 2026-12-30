@@ -25,7 +25,9 @@ def check():
     for s in [u,v]:
         assert [i['step'] for i in s[1:-1] if i['changed']]==list(range(6,13))
         assert not any(i.get('other_changed',0) for i in s)
-    return dict(guide=delta(['near.mp4','hazard.mp4'],96),output=delta(['focus/source.mp4','stripe/source.mp4'],96),
+    initial=[i for i,(x,y) in enumerate(zip(obj('near/render.json')['hashes'],obj('hazard/render.json')['hashes'])) if x!=y]
+    assert initial==list(range(169,245))
+    return dict(raw_first=initial[0],raw_last=initial[-1],guide=delta(['near.mp4','hazard.mp4'],96),output=delta(['focus/source.mp4','stripe/source.mp4'],96),
                 samples=[s[6+1]['changed'] for s in [u,v]])
 if __name__=='__main__':
     (d/'sensitivity.json').write_text(json.dumps(check(),indent=2)+'\n')
