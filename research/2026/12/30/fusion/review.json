@@ -1,0 +1,461 @@
+{
+  "1": {
+    "hz": 4800.0,
+    "motion_sha256": "b482863b2b8404f0cf2e26c2597ff09ca3624e80060a702e5346cc66dc5b50cf",
+    "decision": "review",
+    "failed": [],
+    "diagnostic_flags": [],
+    "events": {
+      "side": {
+        "first_frame": 109,
+        "first_s": 0.9083333333333333,
+        "peak_n": {
+          "frame": 212,
+          "time_s": 1.7666666666666666,
+          "value": 131052.93445197532
+        },
+        "positive_windows": [
+          [
+            109,
+            123
+          ],
+          [
+            130,
+            149
+          ],
+          [
+            212,
+            225
+          ]
+        ],
+        "reference_peak_n": 131648.8218682464,
+        "peak_ratio_to_reference": 0.9954736593323453,
+        "above_reference_screen_windows": []
+      },
+      "curb": {
+        "first_frame": 182,
+        "first_s": 1.5166666666666666,
+        "peak_n": {
+          "frame": 196,
+          "time_s": 1.6333333333333333,
+          "value": 1317803.2150612837
+        },
+        "positive_windows": [
+          [
+            182,
+            191
+          ],
+          [
+            195,
+            199
+          ]
+        ],
+        "reference_peak_n": 1317224.3072545086,
+        "peak_ratio_to_reference": 1.000439490680203,
+        "above_reference_screen_windows": []
+      },
+      "roof": {
+        "first_frame": 339,
+        "first_s": 2.825,
+        "peak_n": {
+          "frame": 342,
+          "time_s": 2.85,
+          "value": 170012.56809823582
+        },
+        "positive_windows": [
+          [
+            339,
+            480
+          ]
+        ],
+        "reference_peak_n": 164153.47832749842,
+        "peak_ratio_to_reference": 1.0356927543079415,
+        "above_reference_screen_windows": []
+      }
+    }
+  },
+  "2": {
+    "hz": 9600.0,
+    "motion_sha256": "94f8f53a8f9f2ec7bad07005a3eb6456e7326d301c525c015ad3e7e61ed52e7f",
+    "decision": "review",
+    "failed": [],
+    "diagnostic_flags": [],
+    "events": {
+      "side": {
+        "first_frame": 109,
+        "first_s": 0.9083333333333333,
+        "peak_n": {
+          "frame": 212,
+          "time_s": 1.7666666666666666,
+          "value": 131056.97994844678
+        },
+        "positive_windows": [
+          [
+            109,
+            123
+          ],
+          [
+            130,
+            149
+          ],
+          [
+            212,
+            225
+          ]
+        ],
+        "reference_peak_n": 131648.8218682464,
+        "peak_ratio_to_reference": 0.9955043887867685,
+        "above_reference_screen_windows": []
+      },
+      "curb": {
+        "first_frame": 182,
+        "first_s": 1.5166666666666666,
+        "peak_n": {
+          "frame": 196,
+          "time_s": 1.6333333333333333,
+          "value": 1318010.0185547215
+        },
+        "positive_windows": [
+          [
+            182,
+            191
+          ],
+          [
+            195,
+            199
+          ]
+        ],
+        "reference_peak_n": 1317224.3072545086,
+        "peak_ratio_to_reference": 1.0005964901314723,
+        "above_reference_screen_windows": []
+      },
+      "roof": {
+        "first_frame": 339,
+        "first_s": 2.825,
+        "peak_n": {
+          "frame": 342,
+          "time_s": 2.85,
+          "value": 169874.60657729738
+        },
+        "positive_windows": [
+          [
+            339,
+            480
+          ]
+        ],
+        "reference_peak_n": 164153.47832749842,
+        "peak_ratio_to_reference": 1.034852312044128,
+        "above_reference_screen_windows": []
+      }
+    }
+  },
+  "4": {
+    "hz": 19200.0,
+    "motion_sha256": "bbe657c05c7e98aab18d14023b5812b2c217d3ca381e28e7260a8d804dbe9cc7",
+    "decision": "review",
+    "failed": [],
+    "diagnostic_flags": [],
+    "events": {
+      "side": {
+        "first_frame": 109,
+        "first_s": 0.9083333333333333,
+        "peak_n": {
+          "frame": 212,
+          "time_s": 1.7666666666666666,
+          "value": 131058.44103958951
+        },
+        "positive_windows": [
+          [
+            109,
+            123
+          ],
+          [
+            130,
+            149
+          ],
+          [
+            212,
+            225
+          ]
+        ],
+        "reference_peak_n": 131648.8218682464,
+        "peak_ratio_to_reference": 0.9955154871856906,
+        "above_reference_screen_windows": []
+      },
+      "curb": {
+        "first_frame": 182,
+        "first_s": 1.5166666666666666,
+        "peak_n": {
+          "frame": 196,
+          "time_s": 1.6333333333333333,
+          "value": 1318109.8332954282
+        },
+        "positive_windows": [
+          [
+            182,
+            191
+          ],
+          [
+            195,
+            199
+          ]
+        ],
+        "reference_peak_n": 1317224.3072545086,
+        "peak_ratio_to_reference": 1.0006722667020664,
+        "above_reference_screen_windows": []
+      },
+      "roof": {
+        "first_frame": 339,
+        "first_s": 2.825,
+        "peak_n": {
+          "frame": 342,
+          "time_s": 2.85,
+          "value": 169627.68356754407
+        },
+        "positive_windows": [
+          [
+            339,
+            480
+          ]
+        ],
+        "reference_peak_n": 164153.47832749842,
+        "peak_ratio_to_reference": 1.033348091650694,
+        "above_reference_screen_windows": []
+      }
+    }
+  },
+  "8": {
+    "hz": 38400.0,
+    "motion_sha256": "f3c1817ff850a525909ba8bb737618f3649d9daed12200134d8fa3d20961ba58",
+    "decision": "review",
+    "failed": [],
+    "diagnostic_flags": [],
+    "events": {
+      "side": {
+        "first_frame": 109,
+        "first_s": 0.9083333333333333,
+        "peak_n": {
+          "frame": 212,
+          "time_s": 1.7666666666666666,
+          "value": 131059.46023187444
+        },
+        "positive_windows": [
+          [
+            109,
+            123
+          ],
+          [
+            130,
+            149
+          ],
+          [
+            212,
+            225
+          ]
+        ],
+        "reference_peak_n": 131648.8218682464,
+        "peak_ratio_to_reference": 0.9955232289358291,
+        "above_reference_screen_windows": []
+      },
+      "curb": {
+        "first_frame": 182,
+        "first_s": 1.5166666666666666,
+        "peak_n": {
+          "frame": 196,
+          "time_s": 1.6333333333333333,
+          "value": 1318162.365659027
+        },
+        "positive_windows": [
+          [
+            182,
+            191
+          ],
+          [
+            195,
+            199
+          ]
+        ],
+        "reference_peak_n": 1317224.3072545086,
+        "peak_ratio_to_reference": 1.0007121478091103,
+        "above_reference_screen_windows": []
+      },
+      "roof": {
+        "first_frame": 339,
+        "first_s": 2.825,
+        "peak_n": {
+          "frame": 342,
+          "time_s": 2.85,
+          "value": 169673.4340120153
+        },
+        "positive_windows": [
+          [
+            339,
+            480
+          ]
+        ],
+        "reference_peak_n": 164153.47832749842,
+        "peak_ratio_to_reference": 1.033626796950986,
+        "above_reference_screen_windows": []
+      }
+    }
+  },
+  "frame30": {
+    "peak_mm": [
+      109.93238830566406,
+      90.50750732421875,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "roof_min_mm": -29.57886505126953,
+    "roof_frame": 341,
+    "roof_car": "A",
+    "roof_negative_frames": 140,
+    "events": [
+      109,
+      182,
+      339
+    ],
+    "slide_m": 22.102631017287067,
+    "final_dent_mm": 9.952482223510742,
+    "frozen_from": 114,
+    "blocked": [
+      "roof_centers",
+      "independent_contact"
+    ]
+  },
+  "fail30": {
+    "peak_mm": [
+      110.6183853149414,
+      86.74240112304688,
+      0.0,
+      2.58636474609375,
+      0.0,
+      0.0
+    ],
+    "roof_min_mm": -12.465476989746094,
+    "roof_frame": 479,
+    "roof_car": "A",
+    "roof_negative_frames": 1,
+    "events": [
+      110,
+      183,
+      null
+    ],
+    "slide_m": 0.0,
+    "final_dent_mm": 9.571381568908691,
+    "frozen_from": 115,
+    "blocked": [
+      "event_time",
+      "slide_regression",
+      "roof_centers",
+      "rubber_centers",
+      "independent_contact"
+    ]
+  },
+  "intact30": {
+    "peak_mm": [
+      109.9318618774414,
+      90.4998779296875,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "roof_min_mm": -29.62404441833496,
+    "roof_frame": 343,
+    "roof_car": "A",
+    "roof_negative_frames": 140,
+    "events": [
+      109,
+      182,
+      339
+    ],
+    "slide_m": 22.317733841686312,
+    "final_dent_mm": 9.943906784057617,
+    "frozen_from": 114,
+    "blocked": [
+      "roof_centers",
+      "independent_contact"
+    ]
+  },
+  "union30": {
+    "peak_mm": [
+      109.9318618774414,
+      90.4998779296875,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "roof_min_mm": -29.62404441833496,
+    "roof_frame": 343,
+    "roof_car": "A",
+    "roof_negative_frames": 140,
+    "events": [
+      109,
+      182,
+      339
+    ],
+    "slide_m": 22.31779794212821,
+    "final_dent_mm": 9.943906784057617,
+    "frozen_from": 114,
+    "blocked": [
+      "roof_centers",
+      "independent_contact"
+    ]
+  },
+  "eye30": {
+    "peak_mm": [
+      109.9318618774414,
+      90.4998779296875,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "roof_min_mm": -29.62404441833496,
+    "roof_frame": 343,
+    "roof_car": "A",
+    "roof_negative_frames": 140,
+    "events": [
+      109,
+      182,
+      339
+    ],
+    "slide_m": 22.31779794212821,
+    "final_dent_mm": 9.943906784057617,
+    "frozen_from": 114,
+    "blocked": [
+      "roof_centers",
+      "independent_contact"
+    ]
+  },
+  "safe30": {
+    "peak_mm": [
+      109.9318618774414,
+      90.4998779296875,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "roof_min_mm": -29.62404441833496,
+    "roof_frame": 343,
+    "roof_car": "A",
+    "roof_negative_frames": 140,
+    "events": [
+      109,
+      182,
+      339
+    ],
+    "slide_m": 22.31779794212821,
+    "final_dent_mm": 9.943906784057617,
+    "frozen_from": 114,
+    "blocked": [
+      "roof_centers",
+      "independent_contact"
+    ]
+  }
+}

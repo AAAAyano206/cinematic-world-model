@@ -1,0 +1,1510 @@
+{
+  "name": "memory",
+  "mode": "load",
+  "algorithm": "field",
+  "delay": 0,
+  "steps": [
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12
+  ],
+  "bound": 0.22,
+  "strength": 0.85,
+  "trajectory": "b482863b2b8404f0cf2e26c2597ff09ca3624e80060a702e5346cc66dc5b50cf",
+  "events": [
+    {
+      "kind": "wheel",
+      "token": 11,
+      "frame": 175,
+      "window": [
+        35,
+        39
+      ],
+      "sample_frame": 183,
+      "xy": [
+        29.82647932992662,
+        16.877475855148475
+      ],
+      "vector": [
+        -0.08933998128538434,
+        0.023199837799324996
+      ],
+      "weight": 1.0,
+      "wheel": 1,
+      "signed_gap_m": -0.02677364811569305,
+      "curb_face": 3,
+      "vehicle": "A",
+      "component": "A/front-right-tire",
+      "anchor": "A/front-right-tire/curb-patch",
+      "phase": "contact"
+    },
+    {
+      "kind": "wheel",
+      "token": 11,
+      "frame": 175,
+      "window": [
+        35,
+        39
+      ],
+      "sample_frame": 190,
+      "xy": [
+        30.170193952464764,
+        14.02965180364938
+      ],
+      "vector": [
+        -0.16691057877810778,
+        -0.2737026789772088
+      ],
+      "weight": 1.0,
+      "wheel": 0,
+      "signed_gap_m": -0.09217466764111037,
+      "curb_face": 0,
+      "vehicle": "A",
+      "component": "A/front-left-tire",
+      "anchor": "A/front-left-tire/curb-patch",
+      "phase": "contact"
+    },
+    {
+      "kind": "door",
+      "token": 17,
+      "frame": 280,
+      "window": [
+        56,
+        60
+      ],
+      "sample_frame": 280,
+      "xy": [
+        22.262136441838948,
+        12.350255242597703
+      ],
+      "vector": [
+        -0.017328068482242998,
+        -0.036079109197075354
+      ],
+      "weight": 0.65,
+      "node": 1,
+      "side": "left",
+      "frozen_m": 0.009943907149136066,
+      "witness_frame": 110,
+      "panel_center_m": [
+        -1.1602004339784378,
+        0.84,
+        0.5807462063098978
+      ],
+      "panel_point_m": [
+        -1.1602004339784378,
+        0.84,
+        0.5807462063098978
+      ],
+      "vehicle": "A",
+      "component": "A/left-door",
+      "anchor": "A/left-door/point-1",
+      "phase": "frozen"
+    },
+    {
+      "kind": "door",
+      "token": 17,
+      "frame": 280,
+      "window": [
+        56,
+        60
+      ],
+      "sample_frame": 280,
+      "xy": [
+        22.70189839811184,
+        12.457968408179994
+      ],
+      "vector": [
+        -0.011119424189491411,
+        -0.02296205360979542
+      ],
+      "weight": 0.65,
+      "node": 2,
+      "side": "left",
+      "frozen_m": 0.009943907149136066,
+      "witness_frame": 110,
+      "panel_center_m": [
+        -1.1602004339784378,
+        0.84,
+        0.5807462063098978
+      ],
+      "panel_point_m": [
+        -0.9202004339784378,
+        0.84,
+        0.5807462063098978
+      ],
+      "vehicle": "A",
+      "component": "A/left-door",
+      "anchor": "A/left-door/point-2",
+      "phase": "frozen"
+    },
+    {
+      "kind": "door",
+      "token": 18,
+      "frame": 300,
+      "window": [
+        60,
+        64
+      ],
+      "sample_frame": 300,
+      "xy": [
+        23.656048147447052,
+        10.805098856928957
+      ],
+      "vector": [
+        -0.022583323171485148,
+        -0.005855636796294306
+      ],
+      "weight": 0.65,
+      "node": 0,
+      "side": "left",
+      "frozen_m": 0.009943907149136066,
+      "witness_frame": 110,
+      "panel_center_m": [
+        -1.1602004339784378,
+        0.84,
+        0.5807462063098978
+      ],
+      "panel_point_m": [
+        -1.4002004339784377,
+        0.84,
+        0.5807462063098978
+      ],
+      "vehicle": "A",
+      "component": "A/left-door",
+      "anchor": "A/left-door/point-0",
+      "phase": "frozen"
+    },
+    {
+      "kind": "door",
+      "token": 18,
+      "frame": 300,
+      "window": [
+        60,
+        64
+      ],
+      "sample_frame": 300,
+      "xy": [
+        24.054947466073337,
+        11.02269437970779
+      ],
+      "vector": [
+        -0.03424031853740317,
+        -0.008941533881040797
+      ],
+      "weight": 0.65,
+      "node": 1,
+      "side": "left",
+      "frozen_m": 0.009943907149136066,
+      "witness_frame": 110,
+      "panel_center_m": [
+        -1.1602004339784378,
+        0.84,
+        0.5807462063098978
+      ],
+      "panel_point_m": [
+        -1.1602004339784378,
+        0.84,
+        0.5807462063098978
+      ],
+      "vehicle": "A",
+      "component": "A/left-door",
+      "anchor": "A/left-door/point-1",
+      "phase": "frozen"
+    },
+    {
+      "kind": "door",
+      "token": 18,
+      "frame": 300,
+      "window": [
+        60,
+        64
+      ],
+      "sample_frame": 300,
+      "xy": [
+        24.461023882078546,
+        11.237531181958525
+      ],
+      "vector": [
+        -0.02194499043977416,
+        -0.005769165066640269
+      ],
+      "weight": 0.65,
+      "node": 2,
+      "side": "left",
+      "frozen_m": 0.009943907149136066,
+      "witness_frame": 110,
+      "panel_center_m": [
+        -1.1602004339784378,
+        0.84,
+        0.5807462063098978
+      ],
+      "panel_point_m": [
+        -0.9202004339784378,
+        0.84,
+        0.5807462063098978
+      ],
+      "vehicle": "A",
+      "component": "A/left-door",
+      "anchor": "A/left-door/point-2",
+      "phase": "frozen"
+    },
+    {
+      "kind": "door",
+      "token": 19,
+      "frame": 320,
+      "window": [
+        64,
+        68
+      ],
+      "sample_frame": 320,
+      "xy": [
+        24.256893241495927,
+        12.366756062135838
+      ],
+      "vector": [
+        -0.02399924167226075,
+        -0.0008838078652910752
+      ],
+      "weight": 0.65,
+      "node": 0,
+      "side": "left",
+      "frozen_m": 0.009943907149136066,
+      "witness_frame": 110,
+      "panel_center_m": [
+        -1.1602004339784378,
+        0.84,
+        0.5807462063098978
+      ],
+      "panel_point_m": [
+        -1.4002004339784377,
+        0.84,
+        0.5807462063098978
+      ],
+      "vehicle": "A",
+      "component": "A/left-door",
+      "anchor": "A/left-door/point-0",
+      "phase": "frozen"
+    },
+    {
+      "kind": "door",
+      "token": 19,
+      "frame": 320,
+      "window": [
+        64,
+        68
+      ],
+      "sample_frame": 320,
+      "xy": [
+        24.55312037494619,
+        12.32635708410413
+      ],
+      "vector": [
+        -0.03624836481315086,
+        -0.0013134361612241463
+      ],
+      "weight": 0.65,
+      "node": 1,
+      "side": "left",
+      "frozen_m": 0.009943907149136066,
+      "witness_frame": 110,
+      "panel_center_m": [
+        -1.1602004339784378,
+        0.84,
+        0.5807462063098978
+      ],
+      "panel_point_m": [
+        -1.1602004339784378,
+        0.84,
+        0.5807462063098978
+      ],
+      "vehicle": "A",
+      "component": "A/left-door",
+      "anchor": "A/left-door/point-1",
+      "phase": "frozen"
+    },
+    {
+      "kind": "door",
+      "token": 19,
+      "frame": 320,
+      "window": [
+        64,
+        68
+      ],
+      "sample_frame": 320,
+      "xy": [
+        24.861655863692572,
+        12.288565623213433
+      ],
+      "vector": [
+        -0.023145418634626935,
+        -0.0008256247743165801
+      ],
+      "weight": 0.65,
+      "node": 2,
+      "side": "left",
+      "frozen_m": 0.009943907149136066,
+      "witness_frame": 110,
+      "panel_center_m": [
+        -1.1602004339784378,
+        0.84,
+        0.5807462063098978
+      ],
+      "panel_point_m": [
+        -0.9202004339784378,
+        0.84,
+        0.5807462063098978
+      ],
+      "vehicle": "A",
+      "component": "A/left-door",
+      "anchor": "A/left-door/point-2",
+      "phase": "frozen"
+    },
+    {
+      "kind": "door",
+      "token": 20,
+      "frame": 340,
+      "window": [
+        68,
+        69
+      ],
+      "sample_frame": 340,
+      "xy": [
+        25.158950163340144,
+        15.83826202263733
+      ],
+      "vector": [
+        -0.024104162039627397,
+        -0.002074089609298113
+      ],
+      "weight": 0.65,
+      "node": 0,
+      "side": "left",
+      "frozen_m": 0.009943907149136066,
+      "witness_frame": 110,
+      "panel_center_m": [
+        -1.1602004339784378,
+        0.84,
+        0.5807462063098978
+      ],
+      "panel_point_m": [
+        -1.4002004339784377,
+        0.84,
+        0.5807462063098978
+      ],
+      "vehicle": "A",
+      "component": "A/left-door",
+      "anchor": "A/left-door/point-0",
+      "phase": "frozen"
+    },
+    {
+      "kind": "door",
+      "token": 20,
+      "frame": 340,
+      "window": [
+        68,
+        69
+      ],
+      "sample_frame": 340,
+      "xy": [
+        25.26268831511205,
+        15.384985797387772
+      ],
+      "vector": [
+        -0.03636071185205836,
+        -0.0030255058456543082
+      ],
+      "weight": 0.65,
+      "node": 1,
+      "side": "left",
+      "frozen_m": 0.009943907149136066,
+      "witness_frame": 110,
+      "panel_center_m": [
+        -1.1602004339784378,
+        0.84,
+        0.5807462063098978
+      ],
+      "panel_point_m": [
+        -1.1602004339784378,
+        0.84,
+        0.5807462063098978
+      ],
+      "vehicle": "A",
+      "component": "A/left-door",
+      "anchor": "A/left-door/point-1",
+      "phase": "frozen"
+    },
+    {
+      "kind": "door",
+      "token": 20,
+      "frame": 340,
+      "window": [
+        68,
+        69
+      ],
+      "sample_frame": 340,
+      "xy": [
+        25.38728391369028,
+        14.951655106439997
+      ],
+      "vector": [
+        -0.023186248885181726,
+        -0.001866145118137652
+      ],
+      "weight": 0.65,
+      "node": 2,
+      "side": "left",
+      "frozen_m": 0.009943907149136066,
+      "witness_frame": 110,
+      "panel_center_m": [
+        -1.1602004339784378,
+        0.84,
+        0.5807462063098978
+      ],
+      "panel_point_m": [
+        -0.9202004339784378,
+        0.84,
+        0.5807462063098978
+      ],
+      "vehicle": "A",
+      "component": "A/left-door",
+      "anchor": "A/left-door/point-2",
+      "phase": "frozen"
+    },
+    {
+      "kind": "door",
+      "token": 21,
+      "frame": 345,
+      "window": [
+        69,
+        73
+      ],
+      "sample_frame": 345,
+      "xy": [
+        25.372416747214544,
+        16.589129981494352
+      ],
+      "vector": [
+        -0.023925385371512675,
+        -0.0024713230387582996
+      ],
+      "weight": 0.65,
+      "node": 0,
+      "side": "left",
+      "frozen_m": 0.009943907149136066,
+      "witness_frame": 110,
+      "panel_center_m": [
+        -1.1602004339784378,
+        0.84,
+        0.5807462063098978
+      ],
+      "panel_point_m": [
+        -1.4002004339784377,
+        0.84,
+        0.5807462063098978
+      ],
+      "vehicle": "A",
+      "component": "A/left-door",
+      "anchor": "A/left-door/point-0",
+      "phase": "frozen"
+    },
+    {
+      "kind": "door",
+      "token": 21,
+      "frame": 345,
+      "window": [
+        69,
+        73
+      ],
+      "sample_frame": 345,
+      "xy": [
+        25.429098707753287,
+        16.06336408890385
+      ],
+      "vector": [
+        -0.036106514611372376,
+        -0.0036444551543866055
+      ],
+      "weight": 0.65,
+      "node": 1,
+      "side": "left",
+      "frozen_m": 0.009943907149136066,
+      "witness_frame": 110,
+      "panel_center_m": [
+        -1.1602004339784378,
+        0.84,
+        0.5807462063098978
+      ],
+      "panel_point_m": [
+        -1.1602004339784378,
+        0.84,
+        0.5807462063098978
+      ],
+      "vehicle": "A",
+      "component": "A/left-door",
+      "anchor": "A/left-door/point-1",
+      "phase": "frozen"
+    },
+    {
+      "kind": "door",
+      "token": 21,
+      "frame": 345,
+      "window": [
+        69,
+        73
+      ],
+      "sample_frame": 345,
+      "xy": [
+        25.508426246709345,
+        15.560021226396003
+      ],
+      "vector": [
+        -0.02303267737086756,
+        -0.0022726383411288964
+      ],
+      "weight": 0.65,
+      "node": 2,
+      "side": "left",
+      "frozen_m": 0.009943907149136066,
+      "witness_frame": 110,
+      "panel_center_m": [
+        -1.1602004339784378,
+        0.84,
+        0.5807462063098978
+      ],
+      "panel_point_m": [
+        -0.9202004339784378,
+        0.84,
+        0.5807462063098978
+      ],
+      "vehicle": "A",
+      "component": "A/left-door",
+      "anchor": "A/left-door/point-2",
+      "phase": "frozen"
+    },
+    {
+      "kind": "roof",
+      "token": 21,
+      "frame": 345,
+      "window": [
+        69,
+        73
+      ],
+      "sample_frame": 356,
+      "xy": [
+        20.816334062382765,
+        17.282781600352823
+      ],
+      "vector": [
+        0.011342904623084848,
+        -0.16429349015433914
+      ],
+      "weight": 0.7482182743321258,
+      "node": 0,
+      "total_m": 0.06203797612309187,
+      "set_m": 0.06203797612309187,
+      "impulse": 429.16904908678396,
+      "vehicle": "A",
+      "component": "A/roof-frame",
+      "anchor": "A/roof-frame/node-00",
+      "phase": "permanent",
+      "permanent_m": 0.06203797612309187,
+      "elastic_m": 0.0
+    },
+    {
+      "kind": "roof",
+      "token": 21,
+      "frame": 345,
+      "window": [
+        69,
+        73
+      ],
+      "sample_frame": 359,
+      "xy": [
+        21.540627636587377,
+        17.386616102968496
+      ],
+      "vector": [
+        0.017187477293070685,
+        -0.19640414451493982
+      ],
+      "weight": 0.8195577430686638,
+      "node": 1,
+      "total_m": 0.07394939091507836,
+      "set_m": 0.07394939091507836,
+      "impulse": 501.5622583798903,
+      "vehicle": "A",
+      "component": "A/roof-frame",
+      "anchor": "A/roof-frame/node-01",
+      "phase": "permanent",
+      "permanent_m": 0.07394939091507836,
+      "elastic_m": 0.0
+    },
+    {
+      "kind": "roof",
+      "token": 21,
+      "frame": 345,
+      "window": [
+        69,
+        73
+      ],
+      "sample_frame": 360,
+      "xy": [
+        20.93359761938728,
+        16.554467591270694
+      ],
+      "vector": [
+        0.017225907471150492,
+        -0.22339813699155187
+      ],
+      "weight": 0.8817223818297883,
+      "node": 4,
+      "total_m": 0.08523463346819025,
+      "set_m": 0.08523463346819025,
+      "impulse": 564.1534723746269,
+      "vehicle": "A",
+      "component": "A/roof-frame",
+      "anchor": "A/roof-frame/node-04",
+      "phase": "permanent",
+      "permanent_m": 0.08523463346819025,
+      "elastic_m": 0.0
+    },
+    {
+      "kind": "roof",
+      "token": 21,
+      "frame": 345,
+      "window": [
+        69,
+        73
+      ],
+      "sample_frame": 360,
+      "xy": [
+        20.979344331079755,
+        15.736465122463045
+      ],
+      "vector": [
+        0.009705351625619585,
+        -0.12634192229357666
+      ],
+      "weight": 0.7121821201407943,
+      "node": 8,
+      "total_m": 0.04890751380045275,
+      "set_m": 0.04890751380045275,
+      "impulse": 393.879453690195,
+      "vehicle": "A",
+      "component": "A/roof-frame",
+      "anchor": "A/roof-frame/node-08",
+      "phase": "permanent",
+      "permanent_m": 0.04890751380045275,
+      "elastic_m": 0.0
+    },
+    {
+      "kind": "roof",
+      "token": 22,
+      "frame": 365,
+      "window": [
+        73,
+        77
+      ],
+      "sample_frame": 365,
+      "xy": [
+        20.8956413827852,
+        17.42931190464989
+      ],
+      "vector": [
+        0.013366123506557415,
+        -0.16693654330546437
+      ],
+      "weight": 0.540205889880151,
+      "node": 0,
+      "total_m": 0.06203797612309187,
+      "set_m": 0.06203797612309187,
+      "impulse": 137.49731838054748,
+      "vehicle": "A",
+      "component": "A/roof-frame",
+      "anchor": "A/roof-frame/node-00",
+      "phase": "permanent",
+      "permanent_m": 0.06203797612309187,
+      "elastic_m": 0.0
+    },
+    {
+      "kind": "roof",
+      "token": 22,
+      "frame": 365,
+      "window": [
+        73,
+        77
+      ],
+      "sample_frame": 365,
+      "xy": [
+        21.604962624350456,
+        17.475537203720762
+      ],
+      "vector": [
+        0.018304683819543754,
+        -0.19868829707072777
+      ],
+      "weight": 0.6318969611559451,
+      "node": 1,
+      "total_m": 0.07394939091507836,
+      "set_m": 0.07394939091507836,
+      "impulse": 194.7495400478378,
+      "vehicle": "A",
+      "component": "A/roof-frame",
+      "anchor": "A/roof-frame/node-01",
+      "phase": "permanent",
+      "permanent_m": 0.07394939091507836,
+      "elastic_m": 0.0
+    },
+    {
+      "kind": "roof",
+      "token": 22,
+      "frame": 365,
+      "window": [
+        73,
+        77
+      ],
+      "sample_frame": 365,
+      "xy": [
+        20.929381251247698,
+        16.648316305181602
+      ],
+      "vector": [
+        0.017953504491991623,
+        -0.2255839434504665
+      ],
+      "weight": 0.46933251924119246,
+      "node": 4,
+      "total_m": 0.08523463346819025,
+      "set_m": 0.08523463346819025,
+      "impulse": 93.24374090924927,
+      "vehicle": "A",
+      "component": "A/roof-frame",
+      "anchor": "A/roof-frame/node-04",
+      "phase": "permanent",
+      "permanent_m": 0.08523463346819025,
+      "elastic_m": 0.0
+    },
+    {
+      "kind": "roof",
+      "token": 22,
+      "frame": 365,
+      "window": [
+        73,
+        77
+      ],
+      "sample_frame": 365,
+      "xy": [
+        20.91824752802281,
+        15.829124035626208
+      ],
+      "vector": [
+        0.009988146329586556,
+        -0.12751257924357873
+      ],
+      "weight": 0.36086675744630314,
+      "node": 8,
+      "total_m": 0.04890751380045275,
+      "set_m": 0.04890751380045275,
+      "impulse": 25.517344530762482,
+      "vehicle": "A",
+      "component": "A/roof-frame",
+      "anchor": "A/roof-frame/node-08",
+      "phase": "permanent",
+      "permanent_m": 0.04890751380045275,
+      "elastic_m": 0.0
+    },
+    {
+      "kind": "roof",
+      "token": 22,
+      "frame": 365,
+      "window": [
+        73,
+        77
+      ],
+      "sample_frame": 381,
+      "xy": [
+        25.003109403543885,
+        17.69794438000631
+      ],
+      "vector": [
+        0.022524669355522775,
+        -0.22475965859168312
+      ],
+      "weight": 0.43305532776792977,
+      "node": 3,
+      "total_m": 0.08068477030495975,
+      "set_m": 0.08068477030495975,
+      "impulse": 45.90309754715093,
+      "vehicle": "A",
+      "component": "A/roof-frame",
+      "anchor": "A/roof-frame/node-03",
+      "phase": "permanent",
+      "permanent_m": 0.08068477030495975,
+      "elastic_m": 0.0
+    },
+    {
+      "kind": "roof",
+      "token": 22,
+      "frame": 365,
+      "window": [
+        73,
+        77
+      ],
+      "sample_frame": 383,
+      "xy": [
+        23.940074358796405,
+        17.961672850540772
+      ],
+      "vector": [
+        0.015427224040923448,
+        -0.20678868812661122
+      ],
+      "weight": 0.333179827048991,
+      "node": 2,
+      "total_m": 0.07348164294149337,
+      "set_m": 0.07348164294149337,
+      "impulse": 5.571024148419608,
+      "vehicle": "A",
+      "component": "A/roof-frame",
+      "anchor": "A/roof-frame/node-02",
+      "phase": "permanent",
+      "permanent_m": 0.07348164294149337,
+      "elastic_m": 0.0
+    },
+    {
+      "kind": "roof",
+      "token": 23,
+      "frame": 385,
+      "window": [
+        77,
+        81
+      ],
+      "sample_frame": 385,
+      "xy": [
+        23.975655065609406,
+        17.96446090533926
+      ],
+      "vector": [
+        0.014124541268635937,
+        -0.2079513443054104
+      ],
+      "weight": 0.3322357748709023,
+      "node": 2,
+      "total_m": 0.07348164294149337,
+      "set_m": 0.07348164294149337,
+      "impulse": 5.571024148419608,
+      "vehicle": "A",
+      "component": "A/roof-frame",
+      "anchor": "A/roof-frame/node-02",
+      "phase": "permanent",
+      "permanent_m": 0.07348164294149337,
+      "elastic_m": 0.0
+    },
+    {
+      "kind": "roof",
+      "token": 23,
+      "frame": 385,
+      "window": [
+        77,
+        81
+      ],
+      "sample_frame": 385,
+      "xy": [
+        25.066142727533155,
+        17.674818347840645
+      ],
+      "vector": [
+        0.019053379950587868,
+        -0.22723337562861445
+      ],
+      "weight": 0.41748568930870894,
+      "node": 3,
+      "total_m": 0.08068477030495975,
+      "set_m": 0.08068477030495975,
+      "impulse": 44.38583865707394,
+      "vehicle": "A",
+      "component": "A/roof-frame",
+      "anchor": "A/roof-frame/node-03",
+      "phase": "permanent",
+      "permanent_m": 0.08068477030495975,
+      "elastic_m": 0.0
+    },
+    {
+      "kind": "roof",
+      "token": 23,
+      "frame": 385,
+      "window": [
+        77,
+        81
+      ],
+      "sample_frame": 386,
+      "xy": [
+        21.269435768995866,
+        18.059043385100686
+      ],
+      "vector": [
+        0.004402500783641017,
+        -0.17624218033709838
+      ],
+      "weight": 0.3209848542405167,
+      "node": 0,
+      "total_m": 0.06203797612309187,
+      "set_m": 0.06203797612309187,
+      "impulse": 0.4821425111645221,
+      "vehicle": "A",
+      "component": "A/roof-frame",
+      "anchor": "A/roof-frame/node-00",
+      "phase": "permanent",
+      "permanent_m": 0.06203797612309187,
+      "elastic_m": 0.0
+    },
+    {
+      "kind": "roof",
+      "token": 23,
+      "frame": 385,
+      "window": [
+        77,
+        81
+      ],
+      "sample_frame": 387,
+      "xy": [
+        21.995108760740592,
+        18.011274738580457
+      ],
+      "vector": [
+        0.007045958452021495,
+        -0.2101929696329563
+      ],
+      "weight": 0.33899251315025064,
+      "node": 1,
+      "total_m": 0.07394939091507836,
+      "set_m": 0.07394939091507836,
+      "impulse": 9.864564929147539,
+      "vehicle": "A",
+      "component": "A/roof-frame",
+      "anchor": "A/roof-frame/node-01",
+      "phase": "permanent",
+      "permanent_m": 0.07394939091507836,
+      "elastic_m": 0.0
+    },
+    {
+      "kind": "roof",
+      "token": 23,
+      "frame": 385,
+      "window": [
+        77,
+        81
+      ],
+      "sample_frame": 393,
+      "xy": [
+        21.07230245920154,
+        17.442862248802097
+      ],
+      "vector": [
+        0.003302163068408248,
+        -0.241741333380169
+      ],
+      "weight": 0.46683683924087355,
+      "node": 4,
+      "total_m": 0.08523463346819025,
+      "set_m": 0.08523463346819025,
+      "impulse": 93.91352655312603,
+      "vehicle": "A",
+      "component": "A/roof-frame",
+      "anchor": "A/roof-frame/node-04",
+      "phase": "permanent",
+      "permanent_m": 0.08523463346819025,
+      "elastic_m": 0.0
+    },
+    {
+      "kind": "roof",
+      "token": 24,
+      "frame": 405,
+      "window": [
+        81,
+        85
+      ],
+      "sample_frame": 405,
+      "xy": [
+        21.450084784336152,
+        18.37912552315707
+      ],
+      "vector": [
+        0.003638318403986318,
+        -0.18375683349312766
+      ],
+      "weight": 0.32,
+      "node": 0,
+      "total_m": 0.06203797612309187,
+      "set_m": 0.06203797612309187,
+      "impulse": 0.0,
+      "vehicle": "A",
+      "component": "A/roof-frame",
+      "anchor": "A/roof-frame/node-00",
+      "phase": "permanent",
+      "permanent_m": 0.06203797612309187,
+      "elastic_m": 0.0
+    },
+    {
+      "kind": "roof",
+      "token": 24,
+      "frame": 405,
+      "window": [
+        81,
+        85
+      ],
+      "sample_frame": 405,
+      "xy": [
+        22.142282988790907,
+        18.245413769875267
+      ],
+      "vector": [
+        0.006343469128264445,
+        -0.21814422565226366
+      ],
+      "weight": 0.32,
+      "node": 1,
+      "total_m": 0.07394939091507836,
+      "set_m": 0.07394939091507836,
+      "impulse": 0.0,
+      "vehicle": "A",
+      "component": "A/roof-frame",
+      "anchor": "A/roof-frame/node-01",
+      "phase": "permanent",
+      "permanent_m": 0.07394939091507836,
+      "elastic_m": 0.0
+    },
+    {
+      "kind": "roof",
+      "token": 24,
+      "frame": 405,
+      "window": [
+        81,
+        85
+      ],
+      "sample_frame": 405,
+      "xy": [
+        24.129561389862708,
+        18.004510925219922
+      ],
+      "vector": [
+        0.012017197068509233,
+        -0.21597119863821845
+      ],
+      "weight": 0.32,
+      "node": 2,
+      "total_m": 0.07348164294149337,
+      "set_m": 0.07348164294149337,
+      "impulse": 0.0,
+      "vehicle": "A",
+      "component": "A/roof-frame",
+      "anchor": "A/roof-frame/node-02",
+      "phase": "permanent",
+      "permanent_m": 0.07348164294149337,
+      "elastic_m": 0.0
+    },
+    {
+      "kind": "roof",
+      "token": 24,
+      "frame": 405,
+      "window": [
+        81,
+        85
+      ],
+      "sample_frame": 405,
+      "xy": [
+        25.120490867214123,
+        17.60729669318254
+      ],
+      "vector": [
+        0.0161254810733773,
+        -0.2351697195028244
+      ],
+      "weight": 0.32,
+      "node": 3,
+      "total_m": 0.08068477030495975,
+      "set_m": 0.08068477030495975,
+      "impulse": 0.0,
+      "vehicle": "A",
+      "component": "A/roof-frame",
+      "anchor": "A/roof-frame/node-03",
+      "phase": "permanent",
+      "permanent_m": 0.08068477030495975,
+      "elastic_m": 0.0
+    },
+    {
+      "kind": "roof",
+      "token": 24,
+      "frame": 405,
+      "window": [
+        81,
+        85
+      ],
+      "sample_frame": 405,
+      "xy": [
+        21.03609308108325,
+        17.670363801426728
+      ],
+      "vector": [
+        0.003481577864285157,
+        -0.24720553470568163
+      ],
+      "weight": 0.3315432821965394,
+      "node": 4,
+      "total_m": 0.08523463346819025,
+      "set_m": 0.08523463346819025,
+      "impulse": 8.202001541094335,
+      "vehicle": "A",
+      "component": "A/roof-frame",
+      "anchor": "A/roof-frame/node-04",
+      "phase": "permanent",
+      "permanent_m": 0.08523463346819025,
+      "elastic_m": 0.0
+    },
+    {
+      "kind": "roof",
+      "token": 25,
+      "frame": 425,
+      "window": [
+        85,
+        86
+      ],
+      "sample_frame": 425,
+      "xy": [
+        21.59064680278329,
+        18.770572302957895
+      ],
+      "vector": [
+        0.0035462112429058834,
+        -0.18367494974675225
+      ],
+      "weight": 0.32,
+      "node": 0,
+      "total_m": 0.06203797612309187,
+      "set_m": 0.06203797612309187,
+      "impulse": 0.0,
+      "vehicle": "A",
+      "component": "A/roof-frame",
+      "anchor": "A/roof-frame/node-00",
+      "phase": "permanent",
+      "permanent_m": 0.06203797612309187,
+      "elastic_m": 0.0
+    },
+    {
+      "kind": "roof",
+      "token": 25,
+      "frame": 425,
+      "window": [
+        85,
+        86
+      ],
+      "sample_frame": 425,
+      "xy": [
+        22.2343359000387,
+        18.55532808181223
+      ],
+      "vector": [
+        0.006134598524067059,
+        -0.21769540776070784
+      ],
+      "weight": 0.32,
+      "node": 1,
+      "total_m": 0.07394939091507836,
+      "set_m": 0.07394939091507836,
+      "impulse": 0.0,
+      "vehicle": "A",
+      "component": "A/roof-frame",
+      "anchor": "A/roof-frame/node-01",
+      "phase": "permanent",
+      "permanent_m": 0.07394939091507836,
+      "elastic_m": 0.0
+    },
+    {
+      "kind": "roof",
+      "token": 25,
+      "frame": 425,
+      "window": [
+        85,
+        86
+      ],
+      "sample_frame": 425,
+      "xy": [
+        24.122349407154726,
+        18.09149466491314
+      ],
+      "vector": [
+        0.01158840902029823,
+        -0.21449715079714693
+      ],
+      "weight": 0.32,
+      "node": 2,
+      "total_m": 0.07348164294149337,
+      "set_m": 0.07348164294149337,
+      "impulse": 0.0,
+      "vehicle": "A",
+      "component": "A/roof-frame",
+      "anchor": "A/roof-frame/node-02",
+      "phase": "permanent",
+      "permanent_m": 0.07348164294149337,
+      "elastic_m": 0.0
+    },
+    {
+      "kind": "roof",
+      "token": 25,
+      "frame": 425,
+      "window": [
+        85,
+        86
+      ],
+      "sample_frame": 425,
+      "xy": [
+        24.976987847764512,
+        17.582448798728343
+      ],
+      "vector": [
+        0.015229238043879434,
+        -0.2330460844415505
+      ],
+      "weight": 0.32,
+      "node": 3,
+      "total_m": 0.08068477030495975,
+      "set_m": 0.08068477030495975,
+      "impulse": 0.0,
+      "vehicle": "A",
+      "component": "A/roof-frame",
+      "anchor": "A/roof-frame/node-03",
+      "phase": "permanent",
+      "permanent_m": 0.08068477030495975,
+      "elastic_m": 0.0
+    },
+    {
+      "kind": "roof",
+      "token": 25,
+      "frame": 425,
+      "window": [
+        85,
+        86
+      ],
+      "sample_frame": 425,
+      "xy": [
+        20.957072578854337,
+        18.085342691166936
+      ],
+      "vector": [
+        0.00257218025301853,
+        -0.2475268875860408
+      ],
+      "weight": 0.32,
+      "node": 4,
+      "total_m": 0.08523463346819025,
+      "set_m": 0.08523463346819025,
+      "impulse": 0.0,
+      "vehicle": "A",
+      "component": "A/roof-frame",
+      "anchor": "A/roof-frame/node-04",
+      "phase": "permanent",
+      "permanent_m": 0.08523463346819025,
+      "elastic_m": 0.0
+    },
+    {
+      "kind": "roof",
+      "token": 26,
+      "frame": 430,
+      "window": [
+        86,
+        90
+      ],
+      "sample_frame": 430,
+      "xy": [
+        21.60775124202832,
+        18.872304533567043
+      ],
+      "vector": [
+        0.004152835586651804,
+        -0.18247321772049574
+      ],
+      "weight": 0.32,
+      "node": 0,
+      "total_m": 0.06203797612309187,
+      "set_m": 0.06203797612309187,
+      "impulse": 0.0,
+      "vehicle": "A",
+      "component": "A/roof-frame",
+      "anchor": "A/roof-frame/node-00",
+      "phase": "permanent",
+      "permanent_m": 0.06203797612309187,
+      "elastic_m": 0.0
+    },
+    {
+      "kind": "roof",
+      "token": 26,
+      "frame": 430,
+      "window": [
+        86,
+        90
+      ],
+      "sample_frame": 430,
+      "xy": [
+        22.235087265930794,
+        18.636177351573394
+      ],
+      "vector": [
+        0.006835605984051085,
+        -0.2162082144981845
+      ],
+      "weight": 0.32,
+      "node": 1,
+      "total_m": 0.07394939091507836,
+      "set_m": 0.07394939091507836,
+      "impulse": 0.0,
+      "vehicle": "A",
+      "component": "A/roof-frame",
+      "anchor": "A/roof-frame/node-01",
+      "phase": "permanent",
+      "permanent_m": 0.07394939091507836,
+      "elastic_m": 0.0
+    },
+    {
+      "kind": "roof",
+      "token": 26,
+      "frame": 430,
+      "window": [
+        86,
+        90
+      ],
+      "sample_frame": 430,
+      "xy": [
+        24.086930055062,
+        18.11697270521258
+      ],
+      "vector": [
+        0.01225051507643471,
+        -0.2128230218635423
+      ],
+      "weight": 0.32,
+      "node": 2,
+      "total_m": 0.07348164294149337,
+      "set_m": 0.07348164294149337,
+      "impulse": 0.0,
+      "vehicle": "A",
+      "component": "A/roof-frame",
+      "anchor": "A/roof-frame/node-02",
+      "phase": "permanent",
+      "permanent_m": 0.07348164294149337,
+      "elastic_m": 0.0
+    },
+    {
+      "kind": "roof",
+      "token": 26,
+      "frame": 430,
+      "window": [
+        86,
+        90
+      ],
+      "sample_frame": 430,
+      "xy": [
+        24.90296416669877,
+        17.579647010472172
+      ],
+      "vector": [
+        0.015852512778042893,
+        -0.23116443392882857
+      ],
+      "weight": 0.32,
+      "node": 3,
+      "total_m": 0.08068477030495975,
+      "set_m": 0.08068477030495975,
+      "impulse": 0.0,
+      "vehicle": "A",
+      "component": "A/roof-frame",
+      "anchor": "A/roof-frame/node-03",
+      "phase": "permanent",
+      "permanent_m": 0.08068477030495975,
+      "elastic_m": 0.0
+    },
+    {
+      "kind": "roof",
+      "token": 26,
+      "frame": 430,
+      "window": [
+        86,
+        90
+      ],
+      "sample_frame": 430,
+      "xy": [
+        20.921546148000377,
+        18.19007106483038
+      ],
+      "vector": [
+        0.0031575134572108254,
+        -0.24613348525126355
+      ],
+      "weight": 0.32,
+      "node": 4,
+      "total_m": 0.08523463346819025,
+      "set_m": 0.08523463346819025,
+      "impulse": 0.0,
+      "vehicle": "A",
+      "component": "A/roof-frame",
+      "anchor": "A/roof-frame/node-04",
+      "phase": "permanent",
+      "permanent_m": 0.08523463346819025,
+      "elastic_m": 0.0
+    }
+  ],
+  "identity": {
+    "contact_windows_physics": {
+      "curb": [
+        [
+          182,
+          191
+        ],
+        [
+          195,
+          199
+        ]
+      ],
+      "roof": [
+        [
+          339,
+          480
+        ]
+      ],
+      "pair": [
+        [
+          109,
+          123
+        ],
+        [
+          130,
+          149
+        ],
+        [
+          212,
+          225
+        ]
+      ]
+    },
+    "unsupported_increments": {
+      "left_door": 0,
+      "roof_nodes": 0
+    },
+    "source_config_events": 47,
+    "projected_candidates": 47,
+    "rejected": {
+      "other-vehicle": 1
+    },
+    "rejected_anchors": [
+      {
+        "anchor": "A/left-door/point-0",
+        "token": 17,
+        "reason": "other-vehicle"
+      }
+    ]
+  }
+}
